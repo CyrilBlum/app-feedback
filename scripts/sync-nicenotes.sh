@@ -1,0 +1,17 @@
+#!/bin/sh
+# Render the Nice Notes public changelog from its bundled English source.
+set -eu
+here=$(cd "$(dirname "$0")/.." && pwd)
+app=${NICENOTES_ROOT:-"$here/../NiceNotes"}
+python3 - "$app/NiceNotes/Resources/Changelog.json" "$here/docs/nice-notes/changelog.md" <<'PY'
+import json
+import sys
+from pathlib import Path
+source, destination = map(Path, sys.argv[1:])
+out = ['# Changelog', '', 'Entries describe the current development implementation. Availability depends on the build installed. Nice Notes has not yet shipped on the App Store.', '']
+for release in json.loads(source.read_text()):
+    out += [f"## {release['version']} (in development)", '']
+    out += [f"- {item['text']}" for item in release['notes']]
+    out.append('')
+destination.write_text('\n'.join(out))
+PY

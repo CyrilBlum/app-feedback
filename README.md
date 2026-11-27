@@ -17,6 +17,7 @@ To update changelogs from local app checkouts, run the relevant script:
 
 - `scripts/sync-betterbabybook.sh` (`BETTERBABYBOOK_ROOT`)
 - `scripts/sync-cycloputer.sh` (`CYCLOPUTER_ROOT`)
+- `scripts/sync-nicenotes.sh` (`NICENOTES_ROOT`)
 - `scripts/sync-pixelporter.sh` (`PIXELPORTER_ROOT`)
 - `scripts/sync-rapidreminders.sh` (`RAPIDREMINDERS_ROOT`)
 - `scripts/sync-screensnipstudio.sh` (`SCREENSNIPSTUDIO_ROOT`, defaults to `/Applications/ScreenSnipStudio`)
