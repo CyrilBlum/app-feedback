@@ -1,6 +1,6 @@
 # Features
 
-These real app captures show fictional demonstration notebooks in build 4. They do not show personal notes. Editor controls and privacy information were subsequently adjusted in build 5.
+These real app captures show fictional demonstration notebooks in build 5. They do not show personal notes.
 
 ## Library
 
