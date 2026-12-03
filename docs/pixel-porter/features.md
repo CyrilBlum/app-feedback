@@ -2,13 +2,13 @@
 
 Screenshots from the current build on a dedicated iPhone 17 Pro simulator with fictional demo data: synthetic artwork in the gallery, the reserved host `nas.example.invalid`, invented counts and file names. No real library, server or account.
 
-## Photos
+## Gallery
 
 <div class="screenshot-guide" markdown="1">
 
 <div class="screenshot-guide__image" markdown="1">
 
-![Photos tab](img/photos.webp){ width=260 }
+![Gallery tab](img/photos.webp){ width=260 }
 
 </div>
 
@@ -149,18 +149,16 @@ Further down: user name, password (Keychain), destination path, Bin path, connec
 
 | # | Element | Function |
 | --- | --- | --- |
-| 1 | Inbound | Files deleted on the server: re-upload, or delete from Apple Photos |
-| 2 | Outbound | Items deleted on the iPhone whose server copy still exists |
-| 3 | Preview | Loads the server copy |
-| 4 | Keep All on Server | Leave server copies untouched |
-| 5 | Move All to Bin | Move server copies to the dated Server Bin |
-| 6 | More | Delete directly without the Bin (confirmation required) |
+| 1 | Inbound Server Deletions | Files deleted on the server: re-upload, or delete from Apple Photos |
+| 2 | Outbound Pending Deletions | Items deleted on the iPhone whose server copy still exists: preview, Keep All on Server, Move All to Bin, or delete directly without the Bin (confirmation required) |
+| 3 | Offloaded Photos on Server | Items removed with Free Up Space: preview from the server, restore to Apple Photos. Items whose file is no longer on the server are marked and can be removed from the list |
+| 4 | Server Bin | Restore, purge, empty items older than the retention period |
 
 </div>
 
 </div>
 
-Further down: Offloaded Photos (restore to Apple Photos) and the Server Bin (restore, purge, empty items older than the retention period).
+All sections start collapsed and show their count. Tap a heading to open it; its actions sit above the items.
 
 
 ## Settings
@@ -180,14 +178,13 @@ Further down: Offloaded Photos (restore to Apple Photos) and the Server Bin (res
 | 1 | Risk notice | Permanent link to safety, liability and privacy notes |
 | 2 | Mirror iPhone Deletions | Off by default: server copies are only listed |
 | 3 | Require Manual Review | On by default: mirrored deletions wait for approval |
-| 4 | Max Auto-Deletions | Circuit breaker, absolute (default 20) |
-| 5 | Max Library Percentage | Circuit breaker, relative (default 10 %) |
+| 4 | Max Auto-Deletions | Circuit breaker, absolute (default 20); below it Max Library Percentage, relative (default 10 %) |
 
 </div>
 
 </div>
 
-Further down: Bin retention (default 30 days), weekly sync and review reminders, camera-model filter, inbound server sync, diagnostic log export, guide, What's New, reset.
+Further down: Gallery (Next Photo After Marking, On This Day), Bin retention (default 30 days), weekly sync and review reminders, camera-model filter, inbound server sync, diagnostic log export, guide, What's New, reset.
 
 
 ## What's New
