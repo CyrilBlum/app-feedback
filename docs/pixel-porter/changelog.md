@@ -6,6 +6,8 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### New
 
+- **Zoom into videos.** On iPhone, pinch or double-tap a video to zoom into the picture itself, while it plays or is paused. The controls keep their size and place. Drag to move around in the zoomed video. *(Photos tab)*
+- **Next photo after marking.** On iPhone, turn on Next Photo After Marking in Settings to move on to the next photo as soon as you mark one as reviewed or for deletion. Removing a mark stays on the photo. It is off by default. *(Settings)*
 - **On This Day.** Turn on On This Day in Settings to see the photos taken on today's date in earlier years. Once a day, if at least one of them is not reviewed yet, the app asks whether to sort them out now, with a preview of each year. The comparison view keeps every photo unless you mark it to discard, and deleting asks for confirmation. A card in Photos keeps them available for the rest of the day until all of them are reviewed. *(Photos tab)*
 - **Revert edits from the Mac.** When you revert an edit in Apple Photos on the Mac, a revert request is sent to the iPhone so the photo can be reverted in Apple Photos there as well. *(Sync tab)*
 - **Direct deletion review navigation.** Tap Review Deletions to jump straight to the review list without extra navigation. *(Deletions tab)*
@@ -49,6 +51,8 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Fixed
 
+- **Offloaded photos deleted on the server.** Photos deleted directly from the server no longer come back as offloaded photos that cannot be opened. Offloaded photos whose file is no longer on the server are marked, and opening one explains this and offers to remove it from the list.
+- **Edited videos fully backed up.** The edited version of an edited video is now uploaded under its own name. Before, only its still image reached the server; the next sync uploads the missing video.
 - **Swipe down to close a photo.** On iPhone, swipe down on a photo to return to the gallery. Zoomed photos still pan normally.
 - **Server actions fit small screens.** Server Bin cleanup labels stay readable. Server Additions actions leave room for files at large text sizes.
 - **Mac video previews and accessible settings.** Fixed a crash when opening video previews on the Mac. Server settings now label their text fields for assistive technologies.
