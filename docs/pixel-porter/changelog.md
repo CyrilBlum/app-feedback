@@ -2,13 +2,7 @@
 
 All changes to Pixel Porter, newest first. The same list is in the app under Settings › User Guide & Workflow › What's New.
 
-## 1.3.0 (2026-12-04)
-
-### Improved
-
-- **New app icon.** The app icon has a new, simpler look shared by all apps by Cyril Blum: a dark tile with a line drawing of a photo. Buttons, links and the selected tab now use the violet that marks reviewed photos.
-
-## 1.2.0 (2026-12-03)
+## 1.2.0 (2026-12-04)
 
 ### New
 
@@ -18,6 +12,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Improved
 
+- **New app icon.** The app icon has a new, simpler look shared by all apps by Cyril Blum: a dark tile with a line drawing of a photo. Buttons, links and the selected tab now use the violet that marks reviewed photos.
 - **Gallery instead of Photos.** On iPhone, the first tab is now called Gallery, because it shows videos as well as photos. It also no longer shares its name with Apple's Photos app. The related settings are under Settings › Gallery. *(Gallery tab)*
 - **Scroll while selecting.** In selection mode, dragging up or down scrolls even when the finger starts on a photo. Drag sideways across photos to select them, then continue in any direction, as in Apple Photos. *(Gallery tab)*
 
