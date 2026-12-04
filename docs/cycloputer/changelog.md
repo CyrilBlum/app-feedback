@@ -2,6 +2,38 @@
 
 The same changes are listed in the app under About › App Guide › What's New. Entries describe the app version shown; availability depends on the build installed.
 
+## 1.4 (2026-11-18)
+
+### Added
+
+- Recent places in search. Place search lists the places you picked before as long as the search field is empty. One tap shows a place on the map again, without a new search. Swipe to delete one, or clear the list. The list stays on your iPhone.
+- Open addresses from other apps. Where iOS lets you choose the navigation app (EU and Japan), you can pick Cycloputer: addresses tapped in Contacts, Calendar, Mail or Safari then open on the Cycloputer map, ready for "Route", and directions are proposed as a bicycle route. Elsewhere, Shortcuts can open cycloputer://place?address=... links.
+- Gravel for bicycle and speed pedelec. The route options have four gravel steps as icons for bicycle and speed pedelec: prefer gravel, gravel is fine, avoid gravel and no gravel. "No gravel" keeps offline routes on paved ways wherever one leads to the destination.
+- Hiking route magnet. When hiking, the route options have a hiking route magnet instead of the cycle route magnet: it keeps offline routes on signed hiking trails, the further up the more. It needs the offline routing data.
+- Route options for saved routes. A saved planned route has the route options too: travel mode, road preference, cycle route magnet and gradient. A change calculates the route again through its waypoints, and the saved file stays as it is until you save. Routes saved before this version are calculated again between start and destination.
+- Redo while drawing. The route builder has a redo button next to undo. It puts undone drawing steps back until you draw something new.
+- Follow cycle routes. Route options for bicycles and speed pedelecs have a cycle route magnet: a slider from ignoring signed cycle routes to staying on them as far as possible. It needs the offline routing data for Switzerland.
+
+### Changed
+
+- New app icon and colour. Cycloputer has a new app icon: a navigation arrow drawn as a line on a dark ground, with the gold dot that all apps by Cyril Blum share. Buttons, switches and highlights in the app are now red-brown instead of blue, in a lighter shade in dark mode. The cadence of a Bluetooth sensor is shown in teal, so it stays apart from the red heart rate. (Home screen, whole app)
+- Save a "Go to" route after riding it. When you end the navigation of a route that came from "Go to" and was not saved, Cycloputer asks whether to save it and lets you name it. Before, it was discarded without asking.
+- Larger route options. The route options open as a panel with large buttons instead of a menu. Travel mode, road preference, route magnet, gravel and gradient fit on one screen without scrolling, and the magnet slider is right there instead of in a sheet of its own.
+- Search in one tap. The search button is back at the top left, next to your position. It opens place search with the keyboard already up, so you can type at once.
+- One elevation profile at a time. The live climb card no longer shows the climb's and the whole route's profile one above the other: on a climb a switch chooses "Climb" or "Whole route", also while navigating. The grabber at the top of the route, climb and navigation cards hides the profile, also while drawing a route; swiping the card up or down does the same.
+- Cycle route magnet reacts earlier. The cycle route magnet now takes effect at lower settings, also for speed pedelecs, which before followed cycle routes only at about half strength or more. It is shown only for bicycle and speed pedelec.
+- Offline data updates itself. Downloaded offline map and routing data update in the background over Wi-Fi when a new version is available. Only changed files are downloaded.
+- Route overlays follow the travel mode. Choosing hiking shows hiking routes and hides cycle routes, choosing bicycle does the opposite. Speed pedelec and car leave the overlays as they are.
+- Better routes for every travel mode. Offline routing compares several routes and picks the one that suits the travel mode and your preferences. Walking routes keep to footpaths instead of main roads, and the road preference now also applies on foot. With "Prefer steep", bicycles and speed pedelecs take the direct way over a hill, with "Prefer flat" they go around it.
+
+### Fixed
+
+- World map with the offline map installed. With the offline map of Switzerland installed, the map showed only Switzerland. With a connection it now shows the whole world and uses the offline map only without a connection. Settings › General › Offline data has a new option "Use only the offline map" (off by default) for sending no map requests at all.
+- Map menu opens in its normal shape. The map menu sometimes opened as a stretched capsule with overly round corners and took a while to take its normal shape. It now opens directly as a rounded panel.
+- Readable "Done" in route options. The "Done" button of the route options is now a filled button, so it stays readable over the map.
+- Navigation after closing the app. A navigation continued after closing and reopening the app keeps its route; before, a recalculation could replace it with part of the route. Off the route, the way back is now calculated again as you ride on, and the climb profile stays inside the navigation bar.
+- "Prefer steep" takes the climb. With "Prefer steep", offline routes for bicycles and speed pedelecs now go over a hill when that is shorter, also when a slightly longer way round follows calmer roads or cycle routes.
+
 ## 1.3 (2026-11-13)
 
 ### Added
