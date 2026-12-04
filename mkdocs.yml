@@ -70,7 +70,7 @@ nav:
       - Changelog: rapid-reminders/changelog.md
       - Feedback and development: rapid-reminders/feedback.md
 
-  - ScreenSnipStudio:
+  - Screen Snip Studio:
       - Overview: screensnipstudio/index.md
       - Features: screensnipstudio/features.md
       - Projects, exports and privacy: screensnipstudio/projects-and-sharing.md

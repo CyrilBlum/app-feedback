@@ -24,7 +24,7 @@ Scrolling capture scrolls another window and stitches the captured frames. Check
 
 <div class="screenshot-guide__image" markdown="1">
 
-![ScreenSnipStudio editor native view with numbered controls](img/editor.webp)
+![Screen Snip Studio editor native view with numbered controls](img/editor.webp)
 
 </div>
 
@@ -76,7 +76,7 @@ Use trackpad pinch to zoom and **Command+1** to fit the image. **Command+0** ret
 
 <div class="screenshot-guide__image" markdown="1">
 
-![ScreenSnipStudio settings native view with numbered controls](img/settings.webp)
+![Screen Snip Studio settings native view with numbered controls](img/settings.webp)
 
 </div>
 
@@ -102,7 +102,7 @@ S3-compatible storage configuration is optional. Read [Projects, exports and pri
 
 <div class="screenshot-guide__image" markdown="1">
 
-![ScreenSnipStudio walkthrough native view with numbered controls](img/walkthrough.webp)
+![Screen Snip Studio walkthrough native view with numbered controls](img/walkthrough.webp)
 
 </div>
 
@@ -122,4 +122,4 @@ The menu bar offers **Walkthrough & Guide**, **What's New** and **Feedback & Dev
 
 Copy sends the composed image to the clipboard. Save writes a flattened image in the selected format. Save Project keeps the original and layers. GIF export reveals annotations step by step. [Projects, exports and privacy](projects-and-sharing.md) explains how to choose between them.
 
-ScreenSnipStudio stays in the menu bar after closing its windows. **Command+Q** closes a window or hides its Dock icon. Choose **Quit ScreenSnipStudio** in the menu bar item to terminate the app.
+Screen Snip Studio stays in the menu bar after closing its windows. **Command+Q** closes a window or hides its Dock icon. Choose **Quit Screen Snip Studio** in the menu bar item to terminate the app.

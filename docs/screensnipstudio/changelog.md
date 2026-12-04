@@ -2,6 +2,24 @@
 
 Generated from the app's canonical change history, also shown in the menu bar's What's New window. Entries describe implemented changes and do not announce distribution availability.
 
+## 1.1.0 (2026-12-04)
+
+### Improved
+
+- New icon, colour and name. Screen Snip Studio has a new icon in the look shared by all apps by Cyril Blum: two crop marks on a dark tile with a gold dot. Selections, the active tool and buttons use the app's new petrol blue, and the name is now written with spaces.
+
+## 1.0.3 (2026-12-02)
+
+### Improved
+
+- License keys from the new shop. The direct-download edition accepts the license keys sold in the cblum.ch shop through Stripe since December 2026. They are checked on the Mac itself, also without an internet connection, and are not limited to a number of Macs. Keys bought earlier through Lemon Squeezy keep working.
+
+## 1.0.2 (2026-11-14)
+
+### Improved
+
+- Daily license check. The direct-download edition revalidates the license daily while running, so refunded or deactivated keys stop working without needing a restart.
+
 ## 1.0.1 (2026-11-03)
 
 ### New

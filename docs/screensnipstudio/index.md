@@ -1,6 +1,6 @@
-# ScreenSnipStudio
+# Screen Snip Studio
 
-ScreenSnipStudio is a Mac menu bar app for capturing images and adding editable markup. Use arrows, text, shapes, step numbers and other tools to explain an image, then copy it or save an export. Save a project when you want to edit its layers later.
+Screen Snip Studio is a Mac menu bar app for capturing images and adding editable markup. Use arrows, text, shapes, step numbers and other tools to explain an image, then copy it or save an export. Save a project when you want to edit its layers later.
 
 | | |
 | --- | --- |
