@@ -6,7 +6,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Improved
 
-- **New app icon.** The app icon has a new, simpler look shared by all apps by Cyril Blum: a dark tile with a line drawing of a photo.
+- **New app icon.** The app icon has a new, simpler look shared by all apps by Cyril Blum: a dark tile with a line drawing of a photo. Buttons, links and the selected tab now use the same green.
 
 ## 1.2.0 (2026-12-03)
 
