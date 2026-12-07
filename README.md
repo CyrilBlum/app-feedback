@@ -53,6 +53,7 @@ Do not use floated images for these pairs.
 | App | Platform | Issues |
 | --- | --- | --- |
 | Better Baby Book | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Better+Baby+Book%22) |
+| Clever Calendar | iOS, iPadOS, macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Clever+Calendar%22) |
 | Cycloputer | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Cycloputer%22) |
 | More Muscle | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+More+Muscle%22) |
 | Nice Notes | iPadOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Nice+Notes%22) |
