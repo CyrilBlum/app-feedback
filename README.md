@@ -17,6 +17,7 @@ To update changelogs from local app checkouts, run the relevant script:
 
 - `scripts/sync-betterbabybook.sh` (`BETTERBABYBOOK_ROOT`)
 - `scripts/sync-cycloputer.sh` (`CYCLOPUTER_ROOT`)
+- `scripts/sync-moremuscle.sh` (`MOREMUSCLE_ROOT`)
 - `scripts/sync-nicenotes.sh` (`NICENOTES_ROOT`)
 - `scripts/sync-pixelporter.sh` (`PIXELPORTER_ROOT`)
 - `scripts/sync-rapidreminders.sh` (`RAPIDREMINDERS_ROOT`)
@@ -53,6 +54,7 @@ Do not use floated images for these pairs.
 | --- | --- | --- |
 | Better Baby Book | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Better+Baby+Book%22) |
 | Cycloputer | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Cycloputer%22) |
+| More Muscle | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+More+Muscle%22) |
 | Nice Notes | iPadOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Nice+Notes%22) |
 | Pixel Porter | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Pixel+Porter%22) |
 | Rapid Reminders | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Rapid+Reminders%22) |

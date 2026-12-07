@@ -51,6 +51,12 @@ nav:
       - Routing, offline data and recordings: cycloputer/routing-and-data.md
       - Changelog: cycloputer/changelog.md
       - Feedback and development: cycloputer/feedback.md
+  - More Muscle:
+      - Overview: moremuscle/index.md
+      - Features: moremuscle/features.md
+      - Account, sync and data: moremuscle/account-and-data.md
+      - Changelog: moremuscle/changelog.md
+      - Feedback and development: moremuscle/feedback.md
   - Nice Notes:
       - Overview: nice-notes/index.md
       - Features: nice-notes/features.md

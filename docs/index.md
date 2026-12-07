@@ -8,6 +8,7 @@ pages, screenshots and privacy policies are on
 | --- | --- | --- |
 | Better Baby Book | iOS | [Overview](better-baby-book/index.md), [features](better-baby-book/features.md), [family sync](better-baby-book/family-sync.md), [changelog](better-baby-book/changelog.md) |
 | Cycloputer | iOS | [Overview](cycloputer/index.md), [features](cycloputer/features.md), [routing and offline data](cycloputer/routing-and-data.md), [changelog](cycloputer/changelog.md) |
+| More Muscle | iOS, in development | [Overview](moremuscle/index.md), [features](moremuscle/features.md), [account, sync and data](moremuscle/account-and-data.md), [changelog](moremuscle/changelog.md) |
 | Nice Notes | iPadOS, in development | [Overview](nice-notes/index.md), [features](nice-notes/features.md), [files and sync](nice-notes/files-and-sync.md), [changelog](nice-notes/changelog.md) |
 | Pixel Porter | iOS | [Overview](pixel-porter/index.md), [features](pixel-porter/features.md), [sync model](pixel-porter/sync-model.md), [changelog](pixel-porter/changelog.md) |
 | Rapid Reminders | iOS | [Overview](rapid-reminders/index.md), [features](rapid-reminders/features.md), [sync and sharing](rapid-reminders/sync-and-data.md), [changelog](rapid-reminders/changelog.md) |

@@ -1,0 +1,27 @@
+#!/bin/sh
+# Render the More Muscle public changelog from the app's bundled English version log.
+set -eu
+here=$(cd "$(dirname "$0")/.." && pwd)
+app=${MOREMUSCLE_ROOT:-"$here/../MoreMuscle"}
+python3 - "$app/App/Resources/VersionLog.json" "$here/docs/moremuscle/changelog.md" <<'PY'
+import json
+import sys
+from pathlib import Path
+source, destination = map(Path, sys.argv[1:])
+releases = json.loads(source.read_text(encoding="utf-8"))["log"]
+headings = {"new": "New", "improved": "Improved", "fixed": "Fixed"}
+lines = ["# Changelog", "", "The same changes are listed in More › What's New. These entries describe the current implementation and do not confirm App Store availability.", ""]
+for release in releases:
+    lines += [f"## {release['release']}", ""]
+    unknown = {item["what"] for item in release["items"]} - set(headings)
+    if unknown:
+        raise ValueError(f"Unknown changelog categories: {unknown}")
+    for kind, heading in headings.items():
+        items = [item for item in release["items"] if item["what"] == kind]
+        if items:
+            lines += [f"### {heading}", ""]
+            lines += [f"- **{item['title']}.** {item['note']}" for item in items]
+            lines += [""]
+destination.write_text("\n".join(lines), encoding="utf-8")
+print("Updated docs/moremuscle/changelog.md")
+PY
