@@ -16,6 +16,7 @@ with MkDocs; `scripts/sync-*.sh` copy each app's changelog here).
 To update changelogs from local app checkouts, run the relevant script:
 
 - `scripts/sync-betterbabybook.sh` (`BETTERBABYBOOK_ROOT`)
+- `scripts/sync-clevercalendar.sh` (`CLEVERCALENDAR_ROOT`)
 - `scripts/sync-cycloputer.sh` (`CYCLOPUTER_ROOT`)
 - `scripts/sync-moremuscle.sh` (`MOREMUSCLE_ROOT`)
 - `scripts/sync-nicenotes.sh` (`NICENOTES_ROOT`)

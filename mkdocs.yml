@@ -45,6 +45,13 @@ nav:
       - Backup and deletion: better-baby-book/backup-and-deletion.md
       - Changelog: better-baby-book/changelog.md
       - Feedback and development: better-baby-book/feedback.md
+  - Clever Calendar:
+      - Overview: clevercalendar/index.md
+      - Features: clevercalendar/features.md
+      - Account, sync and sharing: clevercalendar/sync-and-sharing.md
+      - Troubleshooting: clevercalendar/troubleshooting.md
+      - Changelog: clevercalendar/changelog.md
+      - Feedback and development: clevercalendar/feedback.md
   - Cycloputer:
       - Overview: cycloputer/index.md
       - Features: cycloputer/features.md
