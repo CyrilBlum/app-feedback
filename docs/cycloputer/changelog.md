@@ -2,6 +2,33 @@
 
 The same changes are listed in the app under About › App Guide › What's New. Entries describe the app version shown; availability depends on the build installed.
 
+## 1.5 (2026-12-08)
+
+### Added
+
+- Mountain panorama. Map menu › Panorama, or the mountain button on a place's card, names the peaks you see: a drawing of the ridges around you, computed on the iPhone from the map's own elevation data up to 250 km away. Areas you have looked at are kept on the iPhone, so they open quickly and also work offline, like downloaded areas. Hold the iPhone up to follow the compass, or show the camera image behind the drawing and move it into place with a finger. Pinch to zoom in on small peaks, list the visible peaks and turn to one, fly from peak to peak or rise above the ground. Sun and moon paths show for any date and time, with rise and set times on the horizon and behind the mountains.
+- Select several pins. Tap «Select» in Saved Pins to pick several or all pins, move them into a folder, share them as one GPX file of waypoints for other apps, or delete them with one confirmation.
+
+### Changed
+
+- Sync waits calmly for the connection. Without a connection, during a time-out or while the server restarts, Account & Backup now says that your changes wait and are sent automatically, instead of showing an error. Cycloputer tries again by itself, as soon as the network is back and whenever you return to the app, so changes from your other devices also arrive without a restart.
+- Panorama cache in Offline data. Settings › Offline data shows how much space the terrain and peaks kept for the panorama use, and "Clear Panorama Cache" removes them.
+
+### Fixed
+
+- Clearer panorama, deletions and feedback. The panorama says when terrain or peaks could not be loaded, keeps sun and moon on the clock while it stays open, and no longer turns the camera on after you left camera mode during the permission question. Delete confirmations say that a deletion also reaches your account backup and your other devices. Deleting a folder asks first. The feedback form keeps your text until it is sent, About links the Cycloputer page on cblum.ch, and imported GPX files with impossible values (such as an infinite height) are read without those values.
+
+## 1.4.1 (2026-12-07)
+
+### Added
+
+- Strong account passwords. New account passwords need an estimated strength of at least 128 bits, shown live as you type. "Generate Passphrase" creates ten random words (about 129 bits) for your password manager. The strong passwords iOS suggests have about 71 bits and are not accepted. If you sign in with a weaker password, Account & Backup suggests a change. Your routes and your recovery key stay as they are.
+
+### Fixed
+
+- Complete licence texts. Map data & licences now includes the full licence texts of MapLibre, Valhalla, PMTiles and the common-password list, and the complete attribution of the EFF wordlist.
+- Stricter checks for synced data. With account sync, every route, pin and folder downloaded from the server must decrypt to the item it was listed as. A copy that belongs to another item is refused, so it cannot overwrite your data. Recovery keys are generated with CryptoKit's random number generator.
+
 ## 1.4 (2026-11-18)
 
 ### Added
@@ -28,6 +55,7 @@ The same changes are listed in the app under About › App Guide › What's New.
 
 ### Fixed
 
+- Route options at large text sizes. At the largest text sizes the title and headings of the route options no longer push the options off the sheet, and the "Done" button stays on one line. The sheet for a new folder closes with ✕, so its title fits on small iPhones.
 - World map with the offline map installed. With the offline map of Switzerland installed, the map showed only Switzerland. With a connection it now shows the whole world and uses the offline map only without a connection. Settings › General › Offline data has a new option "Use only the offline map" (off by default) for sending no map requests at all.
 - Map menu opens in its normal shape. The map menu sometimes opened as a stretched capsule with overly round corners and took a while to take its normal shape. It now opens directly as a rounded panel.
 - Readable "Done" in route options. The "Done" button of the route options is now a filled button, so it stays readable over the map.

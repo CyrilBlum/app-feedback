@@ -42,6 +42,22 @@ The position control cycles the map's follow mode. The compass returns the map t
 
 Open Search in the map menu for place/address search or nearby categories such as toilets and shops. Place/address search uses Apple. Nearby search uses Cycloputer's map data and works with the downloaded map. Tap a map symbol to inspect its name and kind. Public transport stops in Switzerland and supported railway stations abroad can show departures and a national railway link, which require a connection.
 
+### Mountain panorama
+
+Available from version 1.5. Open Map menu › Panorama, or tap the mountain button on a place's «Go to» card. The panorama is a line drawing of the ridges around the viewpoint. The iPhone computes it from the map's own elevation data up to 250 km away, taking Earth curvature and refraction into account. Peak names and heights come from OpenStreetMap. Pinch to zoom in on small or distant peaks.
+
+| Control | Function |
+| --- | --- |
+| View mode | Turn the drawing with a finger, follow the compass by holding the iPhone up, or show the back camera image behind the drawing and drag the drawing into place |
+| Peaks | List and search the visible peaks; «Show me» turns the view to a peak |
+| Peak card | Height, distance, direction and a line-of-sight profile; show the peak on the map, save it as a pin, search Wikipedia or fly there |
+| Height | Raise the viewpoint above the ground, up to 8000 m |
+| Sun & moon | Sun and moon paths for a chosen date and time, with rise and set on the horizon and behind the mountains |
+
+The viewpoint is your GPS position, a place on the map or a peak you flew to. Saved pins appear in the panorama. The panorama says when terrain or peaks could not be loaded. Areas you have looked at are kept on the iPhone (up to 400 MB), so they open quickly and also work offline, as do downloaded offline areas. The camera image is neither stored nor sent; a picture is made only when you tap Share picture.
+
+The drawing is computed from elevation data and can differ from what you see. Peaks hidden by nearby trees, buildings or weather are still drawn.
+
 ### 3D terrain
 
 <div class="screenshot-guide" markdown="1">
@@ -178,6 +194,10 @@ Without an elevation profile the time is the distance at the set speed. Stops, t
 </div>
 
 </div>
+
+### Saved pins
+
+Long-press anywhere on the map, or tap a map symbol such as a peak or stop, and save the place as a pin from its «Go to» card. Pins appear on the map in their folder's colour and are listed in Map menu › Saved pins, grouped by the same folders as saved routes. From version 1.5, Select in Saved pins picks several or all pins to move them into a folder, share them as one GPX file of waypoints, or delete them with one confirmation.
 
 Recorded rides show distance, moving time and climb. Routes appear on the map in their folder's colour. Importing another file with the same name creates a separate copy. Sharing GPX or KML creates a readable file containing location information. Deleting a saved route asks for confirmation and cannot be undone. Deleting a folder keeps its routes. The active recording cannot be renamed or deleted.
 

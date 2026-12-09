@@ -10,19 +10,24 @@ The elevation profile uses elevations from the GPX file or Cycloputer's terrain 
 
 ## Offline data
 
-Open Settings › General › Offline data. Map of Switzerland and Routing for Switzerland are separate downloads. Download them over Wi-Fi before departure and wait for Installed. The app checks downloaded files before installation. Update appears when a newer package is available.
+Open Settings › General › Offline data. Offline areas lets you tap squares of a grid over the map anywhere in the world and download them: map, relief, contour lines, one-way arrows and elevations of these squares then work without a connection, and the rest of the map loads online. Map of Switzerland and Routing for Switzerland are separate downloads. Download them over Wi-Fi before departure and wait for Installed. The app checks downloaded files before installation. Installed packages and areas update in the background over Wi-Fi when a newer version is available.
+
+With a connection, the map shows the online world map even when the Swiss map is installed. The package is used without a connection, or always when "Use only the offline map" is on, which then sends no map requests.
+
+From version 1.5, Offline data also shows the space used by the panorama cache (terrain and peaks of places where you opened the panorama, up to 400 MB). Clear Panorama Cache removes it.
 
 | Function | With downloaded data |
 | --- | --- |
 | Flat map, nearby category search, street names and terrain elevations | Use the installed map package |
-| Local route calculation | Uses the routing package when it can produce a route |
+| Local route calculation | Uses the Swiss routing package when it can produce a route |
+| Mountain panorama | Works in downloaded areas and in areas where it was opened before |
 | 3D view and map legend | Still need a connection |
 | Apple place/address search | Still needs a connection |
 | Public transport departures and timetable links | Still need a connection |
 
 The map package serves its map content locally instead of requesting those map areas from the tile server. It does not disable the online features above. Removing a package asks for confirmation. After removal, the app uses online data again until you download the package anew.
 
-Map coverage is Switzerland only. The data can be incomplete or out of date. Try the functions needed for your ride before setting off without a connection.
+The data can be incomplete or out of date. Try the functions needed for your ride before setting off without a connection.
 
 ## Recording and interruption recovery
 
@@ -37,7 +42,7 @@ After an interruption, the app attempts to reopen the recording file and restore
 
 ## Privacy and storage
 
-Routes, recordings and settings are stored locally. No Cycloputer account is required. Online map and elevation requests go to Cycloputer's map server, which can see the requested map areas. Apple place searches include the search text and map area. When a stop's departures are opened, the transport service receives that public stop's coordinates and identifier.
+Routes, recordings and settings are stored locally. No Cycloputer account is required. Online map and elevation requests go to Cycloputer's map server, which can see the requested map areas. The mountain panorama requests terrain and peak tiles around the viewpoint in the same way. Apple place searches include the search text and map area. When a stop's departures are opened, the transport service receives that public stop's coordinates and identifier.
 
 The app does not encrypt GPX or KML files. Recordings can include precise coordinates, elevations and timestamps. Share them only with people or services you intend to give that information to. There is no automatic route-retention expiry in the app.
 
@@ -47,4 +52,4 @@ The app's About screen contains the full safety and liability notice and a link 
 
 ## Optional encrypted backup
 
-Settings › Account & Backup offers an optional account for routes, pins and folders. Content is encrypted on the device before upload. Keep the recovery key. The account can be deleted in the app, keeping local data by default. See the [privacy policy](https://cblum.ch/en/projects/cycloputer/privacy/) for processing and retention.
+Settings › Account & Backup offers an optional account for routes, pins and folders. Content is encrypted on the device before upload. Keep the recovery key. New passwords need an estimated strength of at least 128 bits, shown as you type; Generate Passphrase creates ten random words for your password manager. Without a connection, Account & Backup says that changes wait and are sent automatically when the network is back. The account can be deleted in the app, keeping local data by default. See the [privacy policy](https://cblum.ch/en/projects/cycloputer/privacy/) for processing and retention.

@@ -1,14 +1,14 @@
 # Cycloputer
 
-Cycloputer is an iPhone app for planning routes, following them and recording rides as GPX files. Its topographic map covers Switzerland, with relief, contour lines and cycle routes. No map is shown outside Switzerland.
+Cycloputer is an iPhone app for planning routes, following them and recording rides as GPX files. Its topographic map from Cycloputer's own server covers the whole world except Antarctica, with relief, contour lines and cycle routes. From version 1.5, a mountain panorama names the peaks you see.
 
 | | |
 | --- | --- |
 | Platform | iPhone, iOS 26 or later |
 | Languages | English and German, following the iPhone language |
-| Account | No Cycloputer account required |
-| Storage | Routes and recordings stay in the app on this iPhone |
-| Without a connection | Downloadable Swiss map and routing packages, with [some online-only features](routing-and-data.md#offline-data) |
+| Account | Not required; an optional account backs up routes, pins and folders with end-to-end encryption |
+| Storage | Routes, pins and recordings are stored in the app on this iPhone |
+| Without a connection | Offline areas anywhere, the Swiss map and routing packages, with [some online-only features](routing-and-data.md#offline-data) |
 
 This guide describes the current app implementation. An installed App Store or TestFlight build may differ. Check [What's New](changelog.md) and the version available to you.
 
@@ -27,7 +27,7 @@ Location access is requested when you follow your position, navigate or record. 
 
 ## Pages
 
-- [Features](features.md) explains the map, route tools, files, navigation and settings.
+- [Features](features.md) explains the map, the mountain panorama, route tools, files, pins, navigation and settings.
 - [Routing, offline data and recordings](routing-and-data.md) explains network use, recovery and data risks.
-- [Changelog](changelog.md) lists changes in English and German.
+- [Changelog](changelog.md) lists the changes of each version.
 - [Feedback and development](feedback.md) explains how to report problems or suggest changes.
