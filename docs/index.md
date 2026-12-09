@@ -16,7 +16,7 @@ pages, screenshots and privacy policies are on
 | Screen Snip Studio | macOS | [Overview](screensnipstudio/index.md), [features](screensnipstudio/features.md), [projects and sharing](screensnipstudio/projects-and-sharing.md), [changelog](screensnipstudio/changelog.md) |
 | Time Tracking Tool | iOS, macOS implementation | [Overview](timetrackingtool/index.md), [iPhone features](timetrackingtool/features.md), [Mac workflow](timetrackingtool/mac.md), [data and sync](timetrackingtool/data-and-sync.md), [changelog](timetrackingtool/changelog.md) |
 | Vocab Vault | iOS | [Overview](vocab-vault/index.md), [features](vocab-vault/features.md), [scanning and CSV](vocab-vault/import-and-data.md), [changelog](vocab-vault/changelog.md) |
-| WeWeight | iOS | [Overview](weweight/index.md), [features](weweight/features.md), [data and exports](weweight/data-and-exports.md), [changelog](weweight/changelog.md) |
+| We Weight | iOS | [Overview](weweight/index.md), [features](weweight/features.md), [data and exports](weweight/data-and-exports.md), [changelog](weweight/changelog.md) |
 
 Guides describe the current implementation; the build installed on your device may differ.
 

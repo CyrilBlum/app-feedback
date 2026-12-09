@@ -32,7 +32,7 @@ The docs site is
 English only. Better Baby Book's canonical changelog is German, so its script
 combines `docs/changelog/neuigkeiten.json` with the English texts in
 `scripts/better-baby-book-changelog.en.json` and stops while an entry is missing
-there or its German text changed. Cycloputer, Rapid Reminders and WeWeight read their
+there or its German text changed. Cycloputer, Rapid Reminders and We Weight read their
 canonical JSON directly without modifying the apps. A sync publishes every entry
 in the app's source, including unreleased ones; check the diff before pushing.
 
@@ -63,7 +63,7 @@ Do not use floated images for these pairs.
 | ScreenSnipStudio | macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+ScreenSnipStudio%22) |
 | TimeTrackingTool | iOS, macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+TimeTrackingTool%22) |
 | Vocab Vault | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Vocab+Vault%22) |
-| WeWeight | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+WeWeight%22) |
+| We Weight | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+WeWeight%22) |
 
 [Everything in progress right now](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22status%3A+in+progress%22)
 

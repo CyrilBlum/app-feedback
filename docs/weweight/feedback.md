@@ -4,6 +4,6 @@ Open **Settings › Send Feedback**, choose Problem, Suggestion or Question, and
 
 Do not include weights or other health details in a report. **Write E-Mail Instead** opens an e-mail to [apps@cblum.ch](mailto:apps@cblum.ch).
 
-[Open WeWeight issues](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+WeWeight%22) show reported problems and requested features. The tracker is public. Anyone can read it; posting needs a GitHub account. Do not post names, e-mail addresses, health information, repository credentials or screenshots containing personal data. Reports in German are welcome.
+[Open We Weight issues](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+WeWeight%22) show reported problems and requested features. The tracker is public. Anyone can read it; posting needs a GitHub account. Do not post names, e-mail addresses, health information, repository credentials or screenshots containing personal data. Reports in German are welcome.
 
 **Settings › Planned and in Progress** opens the tracker. **What's New** lists implemented changes, also available in the [changelog](changelog.md). A changelog entry does not confirm App Store availability.

@@ -108,7 +108,7 @@ nav:
       - Changelog: vocab-vault/changelog.md
       - Feedback and development: vocab-vault/feedback.md
 
-  - WeWeight:
+  - We Weight:
       - Overview: weweight/index.md
       - Features: weweight/features.md
       - Data and exports: weweight/data-and-exports.md

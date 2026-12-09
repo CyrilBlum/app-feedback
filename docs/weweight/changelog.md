@@ -2,6 +2,29 @@
 
 The same changes are listed in Settings › What's New. These entries describe implemented changes and do not confirm App Store availability.
 
+## 1.3.1 (2026-12-09)
+
+### New
+
+- **Export and delete all data.** Settings › Your data exports every measurement with its source and the goal phases as two CSV files through the share sheet, and deletes all measurements and phases on this iPhone after one confirmation. Data in Health and the GitHub connection stay.
+- **Select several.** Weight data and Goal history have Select: mark several manual measurements or phases, or all of them, and delete them with one confirmation.
+
+### Improved
+
+- **Feedback kept.** A feedback message you have not sent yet is still there when you come back to the form, and Send says how many characters are missing.
+- **Clear reasons and links.** Save in the weight and phase editors says why it is disabled. Settings and Help also link the product page.
+
+### Fixed
+
+- **Readable labels.** The chart legend, the measurement source and the What's New badges are readable in light and dark mode, and the last month on the chart axis is no longer cut off.
+- **Numbers and large text.** The 7-day average and today's target use the decimal separator of your region, and phase names no longer break inside the word at the largest text sizes.
+
+## 1.3 (2026-12-04)
+
+### Improved
+
+- **New name and icon.** The app is now called We Weight and has a new icon in the shared look of the apps by Cyril Blum. Buttons, links and highlights use its rose colour instead of blue; the phase colours in the chart are unchanged.
+
 ## 1.2.1 (2026-11-14)
 
 ### New
@@ -13,6 +36,7 @@ The same changes are listed in Settings › What's New. These entries describe i
 
 - **Persistent chart range.** Your selected zoom range on the weight trend chart is remembered across launches.
 - **Ergonomic CSV actions.** CSV import and download controls use prominent bordered buttons with symbols and wrap cleanly on compact screens.
+- **Chart app icon.** A new W-shaped app icon combines symmetrical coloured target bands with the same measurement chart as the app.
 
 ### Fixed
 
@@ -29,7 +53,7 @@ The same changes are listed in Settings › What's New. These entries describe i
 
 ### New
 
-- **Import progress.** Importing from Apple Health runs one import at a time and shows its progress on the button.
+- **Import progress.** Importing from Health runs one import at a time and shows its progress on the button.
 
 ### Improved
 
@@ -45,4 +69,4 @@ The same changes are listed in Settings › What's New. These entries describe i
 
 ### New
 
-- **WeWeight.** Plan weight phases with a goal and rate, record or import weights from Apple Health, see the trend with a rolling average and export to a GitHub repository.
+- **WeWeight.** Plan weight phases with a goal and rate, record or import weights from Health, see the trend with a rolling average and export to a GitHub repository.
