@@ -4,7 +4,7 @@ For a problem, question or feature request, use **Tools › Feedback** on iPhone
 
 The form accepts a message, optional reply address and optional version/device information. It returns a ticket number. Do not add private entries, calendar subscription URLs or credentials to the message.
 
-- [Open issues for TimeTrackingTool](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+TimeTrackingTool%22)
+- [Open issues for Time Tracking Tool](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+TimeTrackingTool%22)
 - [Work in progress](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+TimeTrackingTool%22+label%3A%22status%3A+in+progress%22)
 - [Changelog](changelog.md)
 

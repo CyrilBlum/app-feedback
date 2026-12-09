@@ -61,7 +61,7 @@ Do not use floated images for these pairs.
 | Pixel Porter | iOS, macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Pixel+Porter%22) |
 | Rapid Reminders | iOS, macOS, watchOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Rapid+Reminders%22) |
 | ScreenSnipStudio | macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+ScreenSnipStudio%22) |
-| TimeTrackingTool | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+TimeTrackingTool%22) |
+| TimeTrackingTool | iOS, macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+TimeTrackingTool%22) |
 | Vocab Vault | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Vocab+Vault%22) |
 | WeWeight | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+WeWeight%22) |
 

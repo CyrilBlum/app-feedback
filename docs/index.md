@@ -14,7 +14,7 @@ pages, screenshots and privacy policies are on
 | Pixel Porter | iOS, macOS | [Overview](pixel-porter/index.md), [features](pixel-porter/features.md), [sync model](pixel-porter/sync-model.md), [Mac app](pixel-porter/mac.md), [changelog](pixel-porter/changelog.md), [Mac changelog](pixel-porter/changelog-mac.md) |
 | Rapid Reminders | iOS; macOS and watchOS in testing | [Overview](rapid-reminders/index.md), [features](rapid-reminders/features.md), [Mac app](rapid-reminders/mac.md), [sync and sharing](rapid-reminders/sync-and-data.md), [changelog](rapid-reminders/changelog.md) |
 | Screen Snip Studio | macOS | [Overview](screensnipstudio/index.md), [features](screensnipstudio/features.md), [projects and sharing](screensnipstudio/projects-and-sharing.md), [changelog](screensnipstudio/changelog.md) |
-| TimeTrackingTool | iOS, macOS implementation | [Overview](timetrackingtool/index.md), [iPhone features](timetrackingtool/features.md), [Mac workflow](timetrackingtool/mac.md), [data and sync](timetrackingtool/data-and-sync.md), [changelog](timetrackingtool/changelog.md) |
+| Time Tracking Tool | iOS, macOS implementation | [Overview](timetrackingtool/index.md), [iPhone features](timetrackingtool/features.md), [Mac workflow](timetrackingtool/mac.md), [data and sync](timetrackingtool/data-and-sync.md), [changelog](timetrackingtool/changelog.md) |
 | Vocab Vault | iOS | [Overview](vocab-vault/index.md), [features](vocab-vault/features.md), [scanning and CSV](vocab-vault/import-and-data.md), [changelog](vocab-vault/changelog.md) |
 | WeWeight | iOS | [Overview](weweight/index.md), [features](weweight/features.md), [data and exports](weweight/data-and-exports.md), [changelog](weweight/changelog.md) |
 

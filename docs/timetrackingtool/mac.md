@@ -1,10 +1,10 @@
 # Mac workflow
 
-This page describes the Mac version 1.0 implementation in development. It requires macOS 14 or later. Check the version installed on your Mac. These instructions do not announce a public release.
+This page describes the Mac version 1.0 implementation in development. It requires macOS 15 or later. Check the version installed on your Mac. These instructions do not announce a public release.
 
 ## Menu bar and quick start
 
-Open TimeTrackingTool from its menu bar item. The panel shows running timers with Stop controls, a quick-start area and recent activities that can be started again. Expand a recent activity for its project path, dates, duration, tags, notes and source. Clicking an active project in the hierarchy starts a timer for it.
+Open Time Tracking Tool from its menu bar item. The panel shows running timers with Stop controls, a quick-start area and recent activities that can be started again. Expand a recent activity for its project path, dates, duration, tags, notes and source. Clicking an active project in the hierarchy starts a timer for it.
 
 The app appears only in the menu bar by default. **Settings › General › Show icon in the Dock** adds a Dock icon. **Open at login** starts the app when you sign in to the Mac.
 

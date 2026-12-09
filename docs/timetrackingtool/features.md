@@ -8,7 +8,7 @@ The screenshots below are real captures of version 1.4 (17), taken on 14.11.2026
 
 <div class="screenshot-guide__image" markdown="1">
 
-![TimeTrackingTool dashboard with numbered controls](img/dashboard.webp){ width=260 }
+![Time Tracking Tool dashboard with numbered controls](img/dashboard.webp){ width=260 }
 
 </div>
 
@@ -39,7 +39,7 @@ In **Running**, stop the entry to preserve its elapsed time. A swipe from the le
 
 <div class="screenshot-guide__image" markdown="1">
 
-![TimeTrackingTool entries with numbered controls](img/entries.webp){ width=260 }
+![Time Tracking Tool entries with numbered controls](img/entries.webp){ width=260 }
 
 </div>
 
@@ -72,7 +72,7 @@ Add tags within a project. In Settings, choose whether to use tag types when you
 
 <div class="screenshot-guide__image" markdown="1">
 
-![TimeTrackingTool monthly with numbered controls](img/monthly.webp){ width=260 }
+![Time Tracking Tool monthly with numbered controls](img/monthly.webp){ width=260 }
 
 </div>
 
@@ -99,7 +99,7 @@ Choose **Tools › Export as CSV** to export entries using the share sheet. Choo
 
 <div class="screenshot-guide__image" markdown="1">
 
-![TimeTrackingTool calendar with numbered controls](img/calendar.webp){ width=260 }
+![Time Tracking Tool calendar with numbered controls](img/calendar.webp){ width=260 }
 
 </div>
 

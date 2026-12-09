@@ -93,7 +93,7 @@ nav:
       - Changelog: screensnipstudio/changelog.md
       - Feedback and development: screensnipstudio/feedback.md
 
-  - TimeTrackingTool:
+  - Time Tracking Tool:
       - Overview: timetrackingtool/index.md
       - iPhone features: timetrackingtool/features.md
       - Calendars, sync and data: timetrackingtool/data-and-sync.md

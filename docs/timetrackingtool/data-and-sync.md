@@ -18,6 +18,14 @@ Projects, tags, tag categories and entries sync between signed-in devices. The a
 
 Changes sync after editing and while the app is active. **Sync Now** requests a sync explicitly. If the status shows an error or pause, keep your local data and check the connection and account state before deleting or reinstalling anything. Offline changes wait for a later sync. A newer edit can replace an older edit made on another device.
 
+## Optional AI connector
+
+From iPhone version 1.4 and Mac version 1.0, an AI app such as Claude can read and change your projects, timers, entries and reports through an optional connector. It is off by default and does nothing until you set it up and unlock it.
+
+The connector works as one more synced device of your account. Open **Settings › Account & Sync › AI Connector** while signed in and unlock it. On iOS 26 and macOS 26 or later, the app hands over your account key and sign-in token sealed with the post-quantum method X-Wing (ML-KEM-768 with X25519), so you do not type your password anywhere. On older systems you unlock it on the connector's web page with your e-mail address and password.
+
+While it is unlocked, the connector server can read everything in your account, and what the AI app reads is also processed by its provider. By default it keeps the key in memory only and locks after a restart or after 12 hours without use. **Stay Unlocked on the Server** (off by default, iOS 26 and macOS 26 or later) also stores the key on the server's disk so the connector keeps working after restarts. While that option is on, your data is no longer end-to-end encrypted towards the connector server. **Lock AI Connector**, or turning the option off, removes the server's copy. A copy taken from the server before that would stay usable, because the account key does not change. Changes made through the connector reach your devices with the next sync. The [privacy policy](https://cblum.ch/en/projects/timetrackingtool/privacy/) describes the connector in its own section.
+
 ## Recovery and account changes
 
 Keep the recovery key in a password manager or another safe place. **Recover** can set a new password using that key while keeping synced records. Without it, **E-mail Me a Reset Code** offers an account reset that deletes the server's synced data. The app explains that device copies remain and can be uploaded again. Preserve a device copy or backup before choosing a reset.
