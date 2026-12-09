@@ -2,7 +2,7 @@
 
 The same changes are listed in the app under About & Usage › What's New. These entries describe implemented changes and do not confirm App Store availability.
 
-## 1.3 (2026-12-03)
+## 1.3 (2026-12-08)
 
 ### New
 
@@ -10,6 +10,54 @@ The same changes are listed in the app under About & Usage › What's New. These
 - **Flags and priorities.** On the Mac, flag a reminder or give it a low, medium or high priority. Flagged reminders appear in the Flagged smart list. The iPhone app keeps both but does not show them yet.
 - **Completion history.** On the Mac, List › Completion History shows when each reminder of a list was completed and by whom (with an account).
 - **Local API for scripts and agents.** On the Mac, Settings › Scripts and Agents turns on a local interface that lets scripts, the rr command and AI agents on the same Mac read and change your lists, reminders, sections, tags and shares. It is off by default and needs a token.
+- **Overdue count on the app icon.** Like Apple Reminders, the app icon shows how many open reminders are overdue: past their due time, or all-day reminders from the day after. On iPhone the number also updates while the app is closed, if you allow badges.
+- **Links to single reminders.** Other apps, such as Clever Calendar, can open a reminder directly in Rapid Reminders to see and edit it.
+- **Instant changes from Clever Calendar.** If Clever Calendar is on the same iPhone or Mac, Rapid Reminders gives it access to your account once you are signed in. A reminder you move or edit in Clever Calendar then reaches Rapid Reminders right away, instead of whenever the system syncs Apple Reminders access. Clever Calendar appears under My Profile › Device Tokens, where you can revoke it. Signing out ends it.
+- **End-to-end encrypted lists.** Encrypt List… in a list's menu encrypts its reminders, sections and name so that the server cannot read them. The keys are made on your devices with a post-quantum key exchange (ML-KEM-768 with X25519). A recovery key opens encrypted lists on a new device. Needs iOS 26 or macOS 26; encrypted lists are not part of the calendar feed, Apple Reminders access, the Claude connector or Clever Calendar.
+- **Recently Deleted.** Deleted lists, sections and reminders stay on the server for 30 days and can be restored under Account › Recently Deleted, also when they were deleted on another device.
+- **Widgets and controls.** Today, Scheduled and List widgets on the Home Screen and the Mac desktop, with a checkbox to tick reminders off. On the iPhone Lock Screen: the next due reminder above the clock, today's count and the next reminders. Controls for Control Center, the Lock Screen and the Action button (Mac: Control Center and menu bar from macOS 26) open a new reminder or Today. What the widgets show stays on the device. Reminders of encrypted lists are marked as private, so the system can hide them while the device is locked.
+- **Apple Watch complications.** A small Apple Watch app with complications for the watch face and the Smart Stack: Up Next shows today's and overdue reminders or the next ones, or the next due reminder as one line, and Due Today shows how many are due today. The iPhone app sends the watch only reminders with a date, never those of encrypted lists. Reminders are edited and ticked off on the iPhone.
+- **Link with Clever Calendar.** Choose Link Rapid Reminders in Clever Calendar's settings: Rapid Reminders asks whether Clever Calendar may read and change your reminders and names the signed-in account. Allow, and Clever Calendar sends its changes here at once. Its device token is listed under Account › Device Tokens, where you can revoke it. If you are not signed in, Rapid Reminders says so instead.
+
+### Improved
+
+- **Tidier reminder details.** On iPhone, the details of a reminder show the due date and time as plain values. The calendar and the time wheel open only when you tap them.
+- **No sample lists.** A new installation starts with an empty overview instead of sample lists and reminders, so there is nothing to delete after signing up. Create your first list with Add List.
+- **Quieter sync.** On iPhone, a sync shows a small indicator at the bottom of the overview, and only when it takes longer than a moment.
+- **Copy buttons.** After copying, "Copied" turns back into "Copy" after two seconds, so copying again is confirmed again.
+- **Delete a whole list.** On iPhone, Delete List… is now in the list's ⋯ menu and when you touch and hold a list on the overview. The confirmation names the list and how many reminders go with it.
+- **Clear deletion messages.** Deleting a reminder or list says plainly that it is also deleted on the server, and that without a connection the deletion is sent with the next sync.
+- **Placeholders in the Mac inspector.** Title, Subtitle and Notes in the Mac inspector are placeholders now: they show only while a field is empty and disappear as you type.
+- **Faster with many reminders.** Long lists, the smart lists, the overview and the Mac sidebar no longer go through every reminder for each row they draw. Typing a new reminder into a long list, switching lists and clicking rows on the Mac respond much faster with thousands of reminders.
+- **Today includes overdue reminders.** On iPhone, Today now also shows open reminders whose date has passed, as the Mac app and Apple Reminders do. The number on the tile counts them too.
+- **Privacy policy in English and on the Mac.** The Privacy Policy link opens the English page, and the Mac app has the link under Help › Usage Notice and Privacy.
+- **Deleting on the Mac.** The confirmation names the reminder and uses the same full text as on iPhone. Clear History asks first.
+- **Asks before many deletions.** When more than 25 lists, sections or reminders would be deleted on the server at once, the app asks first. Keep on Server brings them back.
+- **Password reset ends device access.** A password reset also ends device tokens, the Apple Reminders password, the Claude connector and the calendar link. Clever Calendar on the same device is connected again after Rapid Reminders' next sync.
+- **Quiet when the connection drops.** Losing the connection for a moment, a time-out or a server restart no longer shows Sync failed. Your changes stay on the device and are sent by themselves as soon as the server answers again, also after the Mac wakes up. Only when the server has been out of reach for a few minutes does the app say so, calmly.
+- **Saving no longer slows down long lists.** Every change is now written to the device in the background, so ticking and typing stay smooth with thousands of reminders. Nothing waiting is lost when you leave or quit the app.
+
+### Fixed
+
+- **Import from Apple Reminders.** Lists imported from Apple Reminders are no longer held aside as lists from another account, and completed reminders whose title appears again are left out so the upload does not stop on them.
+- **Clearer sync messages.** The sync counter shows the real total, and a title conflict names the reminder and its list.
+- **Mac list rows.** On the Mac, reminders in a list without tags were drawn too close together, and their second line (due date, subtitle) was cut off. Each list now measures its rows afresh.
+- **Completed reminders stay completed.** A reminder ticked just before a sync could come back into its list as completed but visible, on every device. It is now uploaded as hidden right away.
+- **Sync History without your own changes.** Sync History saved an earlier version of the whole list after almost every own change. It now records only changes that really came from the server and keeps the newest 20 saved versions.
+- **Every removed list stays recoverable.** When many lists disappear from the server in one sync, Sync History now keeps a saved version of each of them, not only the newest 20.
+- **Tags renamed by capitalisation.** On the Mac, renaming a tag only in its capitalisation (work to Work) removed the tag from the list and from every reminder. The tag is now renamed in place.
+- **Mac inspector keeps what you type.** A link typed without pressing Return, and text typed just before ticking Completed, Hidden or choosing a section, were dropped. Changes that arrive from a sync while you type no longer get overwritten, and text is saved when you quit.
+- **Command-Delete in text fields on the Mac.** ⌘⌫ in a text field deletes to the start of the line again instead of asking to delete the selected reminder.
+- **New Reminder always visible on the Mac.** New Reminder during a search, in Completed or with a tag filter created a reminder you could not see and blocked Return and Space. The app now shows the list with the new reminder.
+- **Restored lists keep everything.** A list restored from Sync History lost all-day dates, repeat rules, flags, priorities and completion times.
+- **Reminders moved to a list kept only on this device.** Such a reminder came back in its old list after the next sync and then existed twice. It is now removed from the server and stays once.
+- **End a repeat.** Every repeat, also Daily, Weekly or Monthly, can now end on a date or after a number of times. End Repeat sits below Repeat in the details on the iPhone and in the Mac inspector, and changing the repeat keeps the end. The end syncs, also in encrypted lists and with Apple Reminders, and ticking off the last time completes the reminder.
+- **Repeating reminders ticked off in other apps.** Ticking off a repeating reminder in Apple Reminders or Clever Calendar no longer leaves it open beside its completed copy: it moves on to its next date once, even when two apps report the same completion. Needs the server update.
+- **Invitations are not dropped.** Closing the share sheet with a user name typed but not invited now asks whether to send the invitation. On the Mac, Return in the invite code field sends the invitation instead of closing the sheet.
+- **Quick add under a tag filter.** On iPhone, a reminder added while a tag filter is on gets that tag, so it stays in view instead of disappearing.
+- **Hide on the Mac.** Hide in the Reminder menu now uses Control-Command-H. Option-Command-H stays Hide Others, as in every Mac app.
+- **Invite code.** The invite code settings say that a new code applies only after Save.
+- **Copying the recovery key.** A copied recovery key stays on this device (no Universal Clipboard), leaves the iPhone clipboard after ten minutes and is announced to VoiceOver.
 
 ## 1.2 (2026-12-03)
 
@@ -33,6 +81,7 @@ The same changes are listed in the app under About & Usage › What's New. These
 - **User names stay private.** The share form no longer lists other users' names while you type. Enter the exact user name of the person you want to invite.
 - **Password managers.** Sign-in and registration work with iCloud Passwords, Proton Pass and other password managers, including a suggested strong password when you register.
 - **Faster sync.** While the app is open, changes made on another device or the wall board appear within a few seconds.
+- **Smart list tiles.** Today, Scheduled, All and Completed look like in Apple Reminders: the whole tile in colour with a white symbol, count and title.
 - **New icon and colours.** A new app icon with a check mark on a dark tile, the same style as the other apps by Cyril Blum. Buttons and highlights use a deeper blue, and a light blue in dark mode. The Mac app has the same icon and colours. On the iPhone the name under the icon now reads Rapid Reminders.
 
 ### Fixed

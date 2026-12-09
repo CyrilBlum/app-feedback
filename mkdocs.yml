@@ -79,6 +79,7 @@ nav:
   - Rapid Reminders:
       - Overview: rapid-reminders/index.md
       - Features: rapid-reminders/features.md
+      - Mac app: rapid-reminders/mac.md
       - Sync, sharing and data: rapid-reminders/sync-and-data.md
       - Changelog: rapid-reminders/changelog.md
       - Feedback and development: rapid-reminders/feedback.md
