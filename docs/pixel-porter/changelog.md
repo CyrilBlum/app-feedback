@@ -2,6 +2,23 @@
 
 All changes to Pixel Porter, newest first. The same list is in the app under Settings › User Guide & Workflow › What's New.
 
+## 1.2.1 (2026-12-09)
+
+### Improved
+
+- **Warning without HTTPS.** When you turn off HTTPS in the server settings, Pixel Porter now warns that your password and photos travel unencrypted. *(Server tab)*
+- **Links to the guide and website.** Settings › User Guide & Workflow now opens the online guide (in English) and the Pixel Porter website. *(Settings)*
+
+### Fixed
+
+- **Sizes appear when sorting by size.** When the gallery is sorted by file size, the sizes now appear even while Photos keeps updating the library, for example during iCloud syncing. Before, they could stay at "…". *(Gallery tab)*
+- **Activity log stays small.** The diagnostic activity log on the device no longer grows without limit. Its file is replaced after about 4 MB, and the previous one is kept.
+- **Server file names in every calendar.** File names and Server Bin folders on the server now always use the Gregorian date, also when the device uses another calendar, such as the Japanese or Buddhist calendar.
+- **Singular for one item.** Date headings in the gallery and some messages now use the singular for a single item, for example 1 photo instead of 1 photos. *(Gallery tab)*
+- **Feedback text is kept.** If you leave the feedback form before sending, your text is still there when you open it again, until you quit Pixel Porter. The form also says when the message is still too short to send. *(Settings)*
+- **Easier to read buttons.** Sort Out in On This Day and the Restore buttons in previews now use the app's violet instead of orange or green, so their white text is easier to read.
+- **Readable status labels.** OK, Partly failed and Failed in Server History are easier to read in light mode, and on the Mac they now appear in your language.
+
 ## 1.2.0 (2026-12-04)
 
 ### New

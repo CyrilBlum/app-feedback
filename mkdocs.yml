@@ -74,7 +74,9 @@ nav:
       - Overview: pixel-porter/index.md
       - Features: pixel-porter/features.md
       - Sync model: pixel-porter/sync-model.md
+      - Mac app: pixel-porter/mac.md
       - Changelog: pixel-porter/changelog.md
+      - Mac changelog: pixel-porter/changelog-mac.md
       - Feedback and development: pixel-porter/feedback.md
   - Rapid Reminders:
       - Overview: rapid-reminders/index.md

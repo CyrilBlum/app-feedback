@@ -1,0 +1,70 @@
+# Mac changelog
+
+All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New. iPhone versions: [changelog](changelog.md).
+
+## 1.0.2 (2026-12-09)
+
+### New
+
+- **Zoom in the detail view.** Pinch on the trackpad or double-click a photo or video to zoom in, and double-click again to fit it to the window. ⌘+ and ⌘- zoom in steps and ⌘0 fits. Drag to move around in the zoomed picture. The video controls sit below the video and keep their size. *(Gallery tab)*
+- **Previous and next in the detail view.** Step through the gallery in its current order with the arrow buttons, the ← and → keys or a two-finger swipe on the trackpad. Mark the photo as reviewed (R) or for deletion (X) right there. The red button with the number of marked items then deletes them all at once, after Photos asks for confirmation. *(Gallery tab)*
+- **Next photo after marking.** Turn on Next Photo After Marking in Settings › General to move on to the next photo as soon as you mark one as reviewed or for deletion. Removing a mark stays on the photo. It is off by default. *(Settings)*
+
+### Improved
+
+- **What's New after an update.** After an update with new features, the Mac now shows them once, as the iPhone does. The full list stays under Help › What's New.
+- **Settings fields on the Mac.** On the Mac, the server settings fields start on the left, and their name shows as grey placeholder text that disappears while you type. *(Mac settings)*
+- **Warning without HTTPS.** When you turn off HTTPS in the server settings, Pixel Porter now warns that your password and photos travel unencrypted. *(Mac settings)*
+- **Links to the guide and website.** Settings › About now opens the online guide (in English) and the Pixel Porter website. *(Mac settings)*
+
+### Fixed
+
+- **Sizes appear when sorting by size.** When the gallery is sorted by file size, the sizes now appear even while Photos keeps updating the library, for example during iCloud syncing. Before, they could stay at "…".
+- **Activity log stays small.** The diagnostic activity log on the device no longer grows without limit. Its file is replaced after about 4 MB, and the previous one is kept.
+- **Server file names in every calendar.** File names and Server Bin folders on the server now always use the Gregorian date, also when the device uses another calendar, such as the Japanese or Buddhist calendar.
+- **Singular for one item.** Date headings in the gallery and some messages now use the singular for a single item, for example 1 photo instead of 1 photos.
+- **Feedback text is kept.** If you leave the feedback form before sending, your text is still there when you open it again, until you quit Pixel Porter. The form also says when the message is still too short to send.
+- **Easier to read buttons.** Sort Out in On This Day and the Restore buttons in previews now use the app's violet instead of orange or green, so their white text is easier to read.
+- **Readable status labels.** OK, Partly failed and Failed in Server History are easier to read in light mode, and on the Mac they now appear in your language.
+
+## 1.0.1 (2026-12-04)
+
+### New
+
+- **On This Day.** Turn on On This Day in Settings to see the photos taken on today's date in earlier years. Once a day, if at least one of them is not reviewed yet, the app asks whether to sort them out now, with a preview of each year. The comparison view keeps every photo unless you mark it to discard, and deleting asks for confirmation. A card in the Gallery tab keeps them available for the rest of the day until all of them are reviewed. *(Gallery tab)*
+
+### Improved
+
+- **New app icon.** The app icon has a new, simpler look shared by all apps by Cyril Blum: a dark tile with a line drawing of a photo. Buttons, links and the selected tab now use the violet that marks reviewed photos.
+
+### Fixed
+
+- **Offloaded photos deleted on the server.** Photos deleted directly from the server no longer come back as offloaded photos that cannot be opened. Offloaded photos whose file is no longer on the server are marked, and opening one explains this and offers to remove it from the list.
+- **Edited videos fully backed up.** The edited version of an edited video is now uploaded under its own name. Before, only its still image reached the server; the next sync uploads the missing video.
+
+## 1.0 (2026-11-14)
+
+### New
+
+- **Mac gallery actions and settings.** Compare local photos, mark favorites, hide or share files, and manage albums. Videos play in the detail window. Camera filters and Server Bin retention are available in Settings. The guide now explains the Mac interface.
+- **Revert edits for the iPhone.** Reverting an edited photo back to its original sends a revert request to the iPhone, keeping both libraries in sync. *(Photos)*
+- **Transfer speed on the Mac.** During synchronization, active uploads and downloads show the current transfer speed in real time. *(Sync)*
+- **Deletions and Server Bin in the sidebar.** A dedicated Deletions section in the sidebar lets you review pending deletions and manage photos stored in the Server Bin. *(Deletions)*
+- **Editing like on the iPhone.** Edit photos and videos on your Mac with adjustments, crop, rotation and filters just like on the iPhone. *(Photos)*
+- **Delete, add and edit for the iPhone.** Deleting an iPhone photo on the Mac moves it to the Server Bin and asks the iPhone to delete it too. New photos from this Mac and your edits of iPhone photos are offered on the iPhone. *(Photos)*
+- **Shared backup stays intact.** When the Mac shows your iPhone's backup, it no longer replaces the iPhone's record on the server. Photos you deleted on the iPhone appear as in the Server Bin, and a failed download shows its reason next to the button. *(Photos)*
+- **Pixel Porter for Mac.** Native macOS app with sidebar navigation, Apple Photos integration and full WebDAV synchronization. *(App-wide)*
+- **Menu bar extra.** Live sync progress, current transfer status and quick actions right in the macOS menu bar. *(Menu bar)*
+- **Launch at login.** Optionally start Pixel Porter automatically when logging into your Mac, running smoothly in the background. *(Settings)*
+
+### Improved
+
+- **Filters and review status like on the iPhone.** Filter menu with section headers, reset options and review seal badges matching the iPhone. *(Photos)*
+
+### Fixed
+
+- **Server actions fit small screens.** Server Bin cleanup labels stay readable. Server Additions actions leave room for files at large text sizes.
+- **Mac video previews and accessible settings.** Fixed a crash when opening video previews on the Mac. Server settings now label their text fields for assistive technologies.
+- **Readable feedback and safety notices.** The Mac feedback form fits its window. Safety notices now describe media transfers and optional feedback. Long navigation labels use shorter wording or scale to fit.
+- **Gallery updates stay responsive.** The gallery no longer freezes while Apple Photos imports or changes photos.
+- **Safer Server Bin and sync records.** Single-item Bin deletion checks every file and keeps failed items for retry. Damaged sync records are preserved. The Mac shows operation errors and asks before permanent deletion or large deletion batches. Feedback diagnostics are opt-in.

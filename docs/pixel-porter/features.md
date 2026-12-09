@@ -132,7 +132,7 @@ Each action asks for confirmation. Cleaned-up files can be restored to their ori
 
 </div>
 
-Further down: user name, password (Keychain), destination path, Bin path, connection test. The external port defaults to 5006 (Synology WebDAV HTTPS); set the port your router forwards.
+Further down: user name, password (Keychain), destination path, Bin path, connection test. The external port defaults to 5006 (Synology WebDAV HTTPS); set the port your router forwards. From version 1.2.1, turning HTTPS off shows a warning that the password and photos travel unencrypted.
 
 
 ## Deletions
@@ -184,7 +184,7 @@ All sections start collapsed and show their count. Tap a heading to open it; its
 
 </div>
 
-Further down: Gallery (Next Photo After Marking, On This Day), Bin retention (default 30 days), weekly sync and review reminders, camera-model filter, inbound server sync, diagnostic log export, guide, What's New, reset.
+Further down: Gallery (Next Photo After Marking, On This Day), Bin retention (default 30 days), weekly sync and review reminders, camera-model filter, inbound server sync, diagnostic log export, guide, What's New, reset. From version 1.2.1, Settings › User Guide & Workflow also links to this guide and to the product page.
 
 
 ## What's New
