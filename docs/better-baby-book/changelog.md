@@ -2,6 +2,25 @@
 
 The same list is in the app under Profil › Feedback und Entwicklung › Neuigkeiten. The app is in German, so locations are given with the app's German labels. Availability depends on the version installed.
 
+## 1.5.1 (2026-12-07)
+
+### Improved
+
+- **More protection for shared children.** The check value the server uses to detect changes is now protected with the family key, so the server can no longer infer anything about the content from it. If the family password is shorter than 12 characters, the app points this out and recommends a longer one. *(Profil › Familien-Sync)*
+- **Calmer sync during brief outages.** If the server is briefly unreachable or the connection drops, the status shows «Wartet» (waiting) instead of a red error. Your changes stay on the device and go out on their own, even when the app stays open for a long time. Syncing no longer makes the app stall. *(Sync-Status, Profil › Familien-Sync)*
+- **Smaller improvements.** A notice with a link to Settings when the microphone is not allowed. Zoomed photos can be moved around. Quick entry shows «Auswählen» and «Sofort» instead of English words, the ZIP button is easier to read, and delete dialogs say whether an entry also disappears on the family's devices. Under Über you find the app's web page and the guide. *(ganze App)*
+
+### Fixed
+
+- **Feedback on iOS 18.** On iOS 18 the app closed as soon as you typed your message in the feedback form. The form now also asks before unsent text is lost on closing, and says how many characters are still missing. *(Profil › Feedback und Entwicklung)*
+- **Complete backups.** If a photo cannot be copied into the ZIP archive, the export stops with a message instead of offering an incomplete archive. If photos are missing from a backup during import, the app tells you how many. *(Profil › Daten-Export & Sicherung)*
+
+## 1.5.0 (2026-12-04)
+
+### Improved
+
+- **New app icon and new colour.** The app icon shows an open book on a dark background, in the shared style of Cyril Blum's apps. Buttons, links and selections appear in green instead of blue. In dark mode the green is lighter, and filled buttons have dark text there. *(App-Symbol und ganze App)*
+
 ## 1.4.2 (2026-11-03)
 
 ### Added

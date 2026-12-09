@@ -186,4 +186,4 @@ Under "Profil › Gesundheit" you find "Wichtige Nummern" (Important numbers) an
 
 Under "Profil › App › Neuigkeiten" (Profile › App › What's new) you find the changes. After an update with new functions, the view opens once with those new functions. No update message is shown on first launch.
 
-"Profil › App › Feedback & Ideen senden" (Send feedback & ideas) prepares an e-mail. "Haftungsausschluss" (Disclaimer) keeps the notes on use and health available. The privacy policy is in the "Über" (About) section.
+"Profil › App › Feedback & Ideen senden" (Send feedback & ideas) sends a message to the developer, see [Feedback](feedback.md). "Haftungsausschluss" (Disclaimer) keeps the notes on use and health available. The privacy policy is in the "Über" (About) section. From version 1.5.1, "Über" also links the app's web page ("Webseite der App") and this guide ("Anleitung (Englisch)").

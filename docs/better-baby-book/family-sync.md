@@ -47,6 +47,8 @@ Changes to shared children start a sync automatically. Changes made offline stay
 
 Simultaneous changes are merged per entry. When the same entry was edited on several devices, the most recent change wins. This is no edit history and no replacement for an independent backup. Check important entries after conflicting changes.
 
+From version 1.5.1, brief problems such as no connection, a time-out or a server that is briefly unavailable show the status "Wartet" (Waiting) instead of an error. The changes stay pending on the device and the app retries on its own after about 1, 2, 4 and 8 minutes and then about every 15 minutes while the device is online. Other server errors show an error message with the HTTP status.
+
 If an error occurs, check the connection and the error message. The "Cloud-Server" button opens the connection diagnostics, which show the connection status and local data sizes, among other things.
 
 ## Access and sharing

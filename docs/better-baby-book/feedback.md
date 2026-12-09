@@ -20,9 +20,9 @@
 
 </div>
 
-Further down you can select diagnostic details and prepare the e-mail.
+Further down you can include diagnostic details and send the message.
 
-Under "Profil › App › Feedback & Ideen senden" (Profile › App › Send feedback & ideas) you write a message and select diagnostic details if needed. The app prepares an e-mail to [apps@cblum.ch](mailto:apps@cblum.ch). The message is only sent when you send it in your mail app. Diagnostic details are the app version, operating system and device type.
+Under "Profil › App › Feedback & Ideen senden" (Profile › App › Send feedback & ideas) you write a message and include diagnostic details if needed. "Feedback senden" (Send feedback) sends it to the developer's server in Germany, and the app shows a ticket number. If you give an address, you get a confirmation by e-mail; the address is deleted 90 days after your feedback is closed. Problems and requests go into the public tracker without your e-mail address. "Stattdessen E-Mail schreiben" (Write an e-mail instead) prepares an e-mail to [apps@cblum.ch](mailto:apps@cblum.ch), which is only sent when you send it in your mail app. Diagnostic details are the app version, operating system and device type. Children's data is never sent along. See the [privacy policy](https://cblum.ch/en/projects/betterbabybook/privacy/).
 
 Describe the affected screen, your steps and what you saw. You can give a contact address for follow-up questions. Only send details or photos of your child when they are needed to clarify the problem. Messages in English or German are welcome.
 
