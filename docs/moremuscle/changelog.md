@@ -2,6 +2,39 @@
 
 The same changes are listed in More › What's New. These entries describe the current implementation and do not confirm App Store availability.
 
+## 1.0.1
+
+### New
+
+- **Last time above the sets.** Above the sets you see what you did in the two latest workouts with the exercise, without opening the info.
+- **Reorder exercises by dragging.** Press and hold an exercise in the strip at the top of a workout and drag it to a new place.
+- **Tap the time to pause.** Tap the time at the top of a workout to pause it. The time turns grey while paused, and another tap resumes it.
+- **Apple Watch.** A watch app with widgets for the watch face and the Smart Stack shows the running workout with exercise, set, next weight, rest and duration, or your last workout.
+- **Live Activity.** During a workout, the Lock Screen and the Dynamic Island show the exercise with its picture, the set, the time and the rest. A tap brings you back to the exercise.
+- **Import from another workout app.** Choose the Excel file that another workout app exports for a program. Workouts, sets, rep ranges, RIR, rest, cycles and deload are taken over. Exercises with another name are matched to the closest one in the library, and exercises the library does not have become your own.
+- **AI connector.** Under More › Account › AI Connector you can let an assistant such as Claude read your training and, if you allow it, create and change workouts, programs, own exercises, gyms, measurements and settings. You connect it with a one-time code and can disconnect it at any time. While the connector is off, your data stays end-to-end encrypted.
+- **Two new machine exercises.** The calf raise on the incline calf machine and the diverging lat pulldown with two separate handles, each with a 3D demonstration and instructions.
+
+### Improved
+
+- **Weight carries over to the next sets.** A weight you type for a set becomes the default for the following sets of the exercise.
+- **RIR as a badge.** Reps in reserve appear as a small coloured badge on the reps field, which leaves more room for weight and reps.
+- **Running workout reopens.** A workout that was running when the app was closed or updated opens again when you start the app.
+- **Better exercise search.** The search field is at the bottom, also when you swap an exercise. Filter by muscle, kind of equipment and type, and see the results grouped into free weights, machines, cable, body weight and bands.
+- **Next set stays visible.** After you tick off a set, the next set moves up so the keypad no longer covers it.
+- **Sync problems are shown.** When an automatic sync runs into a problem, a short notice appears at the top. More › Account lists the problems with what to do: confirm or keep held removals, records this iPhone could not read and changes replaced by a newer version from another device.
+- **Exercise library grouped like the workout search.** The exercise library groups the results by kind of equipment with counts, keeps your filters while the app runs and offers Reset Filters when nothing matches.
+- **What's New after an update.** After an update, More Muscle shows once what is new in the version.
+- **Deleting data asks once less.** When you are signed in, deleting all data or one kind of data no longer asks a third time before the sync, and the questions say that the deletion also reaches your account and your other devices.
+- **Clearer sync status and copy confirmation.** The sync status in Account shows a symbol next to "not synced" and "Failed", the training calendar closes with the close button, and copying the AI connector's address is confirmed.
+
+### Fixed
+
+- **3D view stays above the floor.** The 3D demonstration can no longer be turned or moved below the floor.
+- **Deleted Health entries stay deleted.** Body weights and steps from Apple Health that you delete no longer come back after a sync, also on your other iPhones.
+- **Imported programs with odd numbers.** A program file with impossible values such as an infinite rest time no longer closes the app or stops it from saving; such values are limited or left out.
+- **Singular and plural.** Counts such as "1 set" or "1 workout per week" use the singular in English and German, also on the Apple Watch.
+
 ## 1.0
 
 ### New

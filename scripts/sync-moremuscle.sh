@@ -9,15 +9,15 @@ import sys
 from pathlib import Path
 source, destination = map(Path, sys.argv[1:])
 releases = json.loads(source.read_text(encoding="utf-8"))["log"]
-headings = {"new": "New", "improved": "Improved", "fixed": "Fixed"}
+headings = {"new": "New", "improved": "Improved", "better": "Improved", "fixed": "Fixed"}
 lines = ["# Changelog", "", "The same changes are listed in More › What's New. These entries describe the current implementation and do not confirm App Store availability.", ""]
 for release in releases:
     lines += [f"## {release['release']}", ""]
     unknown = {item["what"] for item in release["items"]} - set(headings)
     if unknown:
         raise ValueError(f"Unknown changelog categories: {unknown}")
-    for kind, heading in headings.items():
-        items = [item for item in release["items"] if item["what"] == kind]
+    for heading in dict.fromkeys(headings.values()):
+        items = [item for item in release["items"] if headings[item["what"]] == heading]
         if items:
             lines += [f"### {heading}", ""]
             lines += [f"- **{item['title']}.** {item['note']}" for item in items]

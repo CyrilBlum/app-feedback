@@ -19,6 +19,10 @@ Sync runs a few seconds after a change, when the app comes to the foreground, an
 !!! warning "Keep your recovery key"
     Without your password and recovery key, nobody can read your synced data again, not even the server's operator. Sync is not a backup: a deletion on one device is also carried out on your other devices. Export important data regularly.
 
+### Sync problems
+
+From version 1.0.1, a short notice appears at the top of the app when an automatic sync runs into a problem. **More › Account** lists the problems with what to do: confirm or keep held removals, records this iPhone could not read, and changes that were replaced by a newer version from another device. The Account screen also shows the date of the last sync.
+
 ### Password and recovery
 
 Signed in, the Account screen can show the recovery key again and change the password. Other devices then sign in again with the new password.
@@ -31,6 +35,20 @@ If you forgot the password, choose **Forgot Password?**:
 ### Sign out and delete the account
 
 **Sign Out** keeps all data on this iPhone. Changes not yet synced are uploaded when you sign in again. **Delete Account…** asks for your password and deletes the account and everything stored in it from the server at once. Other iPhones signed in to it stop syncing. The data on this iPhone stays.
+
+## AI connector
+
+From version 1.0.1, signed-in users can let an AI assistant such as Claude work with their training under **More › Account › AI Connector**. The connector is off by default.
+
+1. Sync the account once, then tap **Turn On…** and confirm.
+2. Choose the **Access**: **View Only** lets the assistant read your training. **View and Edit** also lets it create and change workouts, programs, own exercises, gyms, measurements and settings.
+3. Tap **Copy Address** and add the address as a connector in the assistant.
+4. When the assistant asks for it, tap **Show Connection Code** and enter the code there. A code is valid once, for 10 minutes.
+
+**Connected Assistants** lists each assistant with the time it was last used. **Disconnect** removes one of them. **Turn Off AI Connector…** ends every assistant's access at once.
+
+!!! warning "What changes while the connector is on"
+    To answer an assistant, the sync server must be able to read your records. Turning the connector on gives the server a key for your account. While the connector is on, the server can decrypt your records when a connected assistant asks and passes the requested data to it. The assistant's provider processes what it receives under its own privacy policy. Turning the connector off, deleting or resetting the account deletes the server's key. While the connector is off, the server cannot read your data. See the [privacy policy](https://cblum.ch/en/projects/moremuscle/privacy/).
 
 ## Export
 

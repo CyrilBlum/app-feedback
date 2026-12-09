@@ -1,16 +1,16 @@
 # More Muscle
 
-More Muscle is a workout log for iPhone. You log sets with weight, reps and reps in reserve (RIR), plan training programs in cycles, follow your progress and watch each of the 887 exercises as a moving 3D figure. It works without an account. An optional account syncs your data between devices with end-to-end encryption.
+More Muscle is a workout log for iPhone. You log sets with weight, reps and reps in reserve (RIR), plan training programs in cycles, follow your progress and watch each exercise of the library (887 in version 1.0, 889 from version 1.0.1) as a moving 3D figure. It works without an account. An optional account syncs your data between devices with end-to-end encryption.
 
 | Item | Behaviour |
 | --- | --- |
-| Platform | iPhone, iOS 26 or later, portrait |
+| Platform | iPhone, iOS 26 or later, portrait. From version 1.0.1 also an Apple Watch app with widgets (watchOS 26 or later), which shows what the iPhone sends it. |
 | Languages | English and German |
 | Account | Optional. Without one, everything stays on the iPhone. |
 | Storage | One data file on the iPhone. Progress photos in a separate folder on the iPhone, never synced or exported. |
 | Offline | Everything except sync, account actions, sending feedback and the links to this guide and the tracker |
 
-This guide describes the current implementation of version 1.0. More Muscle has not yet been released on the App Store, and the build installed on your device may differ. Screenshots are real captures of version 1.0 (4) from a new iOS simulator with the app's fictional demo data, taken on 08.12.2026.
+This guide describes the current implementation, version 1.0.1. Version 1.0 is on the [App Store](https://apps.apple.com/ch/app/muscle-monitor/id6844282335). Functions marked "from version 1.0.1" arrive with the next update, and the build installed on your device may differ. Screenshots are real captures of version 1.0 (4) from a new iOS simulator with the app's fictional demo data, taken on 08.12.2026.
 
 ## Before you start
 

@@ -52,7 +52,7 @@ Sections you do not want to see can be switched off under **More › Data Visibi
 | 1 | Toolbar | Calendar (week and month), new program, and the menu with the program library, exercises, gyms and all workouts. |
 | 2 | Week strip | Planned and trained days. The arrows show other weeks. |
 | 3 | Active program | The current cycle and the next workout day, or **Create program**. |
-| 4 | Exercise library | All 887 exercises with their 3D demonstrations. |
+| 4 | Exercise library | All exercises with their 3D demonstrations (887 in version 1.0, 889 from version 1.0.1). |
 | 5 | Workout library | Finished workouts. **Expand** shows more. |
 
 </div>
@@ -65,6 +65,7 @@ Sections you do not want to see can be switched off under **More › Data Visibi
 - **Generate for me**: answer questions about goal (build muscle, get stronger, stay fit), experience, training days, time per workout and gym. The app suggests a complete plan that you can change before you save it.
 - **Start from scratch**: add days and exercises yourself. Tap an exercise to change sets, reps, RIR target and rest. Swipe to remove it, hold and drag to reorder. A day without exercises is a rest day. If you leave with unsaved changes, the app asks before discarding them.
 - **Import a file**: load a program from a CSV or Excel file (.xlsx), for example one exported from this app. English and German column headers and exercise names are recognised. Rows the app cannot match are listed so you can add those exercises in the editor.
+- **Import from MacroFactor Workouts** (from version 1.0.1): choose the Excel file that MacroFactor Workouts exports for a program. Workouts, sets, rep ranges, RIR, rest, cycles and deload are taken over. Exercises with another name are matched to the closest one in the library, and exercises the library does not have become your own exercises.
 
 A cycle is the list of days in the program, done once. The program ends after the last cycle. Optional settings:
 
@@ -147,6 +148,12 @@ A paused workout does not count the time while paused. **Finish** saves only set
 The estimated one-rep maximum (1RM) uses the Epley and Brzycki formulas, with RIR counted as extra reps. It is an estimate.
 
 Finished workouts open from the workout library or **+ › Workout History**. There you can repeat a workout, delete it, or edit sets, weights, reps, RIR, notes and exercises.
+
+### Lock Screen and Apple Watch
+
+From version 1.0.1, a Live Activity on the Lock Screen and in the Dynamic Island shows the running workout with the exercise and its picture, the set, the time and the rest. A tap brings you back to the exercise.
+
+If the More Muscle app is installed on your paired Apple Watch, the iPhone sends it the running workout (exercise, set, next weight, rest and duration) or, without a running workout, your last workout. The watch app and its widgets for the watch face and the Smart Stack only show this summary. You log sets on the iPhone. The data goes directly through Apple's watch connection, not through the sync server.
 
 ## Exercise library and 3D
 
