@@ -10,7 +10,7 @@ Vocab Vault is an iPhone vocabulary trainer for your own word pairs. Build a lib
 | Storage | Vocabulary and scheduling data in the local app database, learning preferences and XP on the device |
 | Offline | Library editing and practice work offline. Scan recognition runs on the device. Selected cloud files, system features and feedback can need a connection |
 
-This guide describes the current implementation of version 1.0. Your installed App Store or TestFlight build may differ. The screenshots show development build 10, captured on 14.11.2026 using fictional vocabulary. Check [What's New](changelog.md) against the version in **Settings › About**.
+This guide describes the current implementation of version 1.1.1. Version 1.1 is on the App Store; functions marked «from version 1.1.1» arrive with that update. Your installed App Store or TestFlight build may differ. The screenshots show version 1.1, captured on 04.12.2026 using fictional vocabulary. Check [What's New](changelog.md) against the version in **Settings › About**.
 
 ## Quick start
 
@@ -18,7 +18,7 @@ This guide describes the current implementation of version 1.0. Your installed A
 2. Add any tags and an example sentence that help you recognise the word later.
 3. Open **Learn**, choose the learning direction and start a session. Review the answer and use the available difficulty controls or answer feedback.
 4. Return for due words. Correct answers move their next review further away. A mistake brings a word back sooner.
-5. Open **Settings** to adjust your daily target or export vocabulary as CSV. Read the [CSV limitations](import-and-data.md#csv-transfer) before relying on an export.
+5. Open **Settings** to adjust your daily target or export vocabulary as CSV. Read the [CSV limitations](import-and-data.md#csv-transfer) before relying on an export. From version 1.1.1, **Settings › All Data** exports [all data as JSON](import-and-data.md#all-data).
 
 !!! warning "Check learning content"
     OCR, meanings, generated examples, pronunciation and answer feedback can be wrong. Check important content against reliable sources. Scores do not certify proficiency, and learning or examination results are not guaranteed. Keep independent backups. CSV transfer does not restore all vocabulary metadata or progress. Use is at your own risk, with liability limited only where legally permitted and mandatory rights and liability preserved.

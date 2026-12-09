@@ -1,6 +1,6 @@
 # Features
 
-These are real app captures of version 1.0 (10), taken on 14.11.2026 in a new iPhone 17 Pro simulator running iOS 26.5. The English/Spanish word pairs, progress and tags are fictional. No camera, photo library or personal vocabulary was used. Orange numbers match the explanations beside each screen.
+These are real app captures of version 1.1, taken on 04.12.2026 in a new iPhone 17 Pro simulator running iOS 26.5 (first captured with version 1.0 (10) on 14.11.2026, retaken in the new colours). The English/Spanish word pairs, progress and tags are fictional. No camera, photo library or personal vocabulary was used. Orange numbers match the explanations beside each screen.
 
 ## Learn dashboard
 
@@ -53,7 +53,9 @@ The dashboard shows your daily target and due words. Choose the learning directi
 
 Open **Words › Add Word** to enter known and target languages, the pair, tags and an example. The example generator uses local templates. Check the result yourself, especially where grammar or meaning matters.
 
-Search matches vocabulary and example text. Use language, tag and status filters to narrow the list, and choose a sort order. Open a word's available actions to practise, edit or delete it. Deletion asks for confirmation.
+Search matches vocabulary and example text. Use the language and status filters to narrow the list, and choose a sort order. From version 1.1.1, the **Tags** filter next to the status filters shows only the words of one tag. Open a word's available actions to practise, edit or delete it. Deletion asks for confirmation.
+
+From version 1.1.1, adding, editing, deleting and importing words can be undone by shaking the iPhone (Shake to Undo), as long as the app stays open. Practice answers are not undone.
 
 Speaker controls use Apple's system voices for pronunciation. **Settings › Audio & Speech › Test Speech Pronunciation** helps check output. Pronunciation quality and available voices depend on the system.
 
@@ -118,4 +120,4 @@ Spaced repetition schedules another review from your answer and difficulty. Corr
 
 Open **Scan** to use the camera or a chosen photo, then review the recognised word pairs. [Scanning, CSV and data](import-and-data.md) explains corrections, unfinished drafts and duplicate handling.
 
-**Settings › About › What's New** lists the release history. Updates with new features show their highlights once. **Settings › Feedback & Development** contains the form and public tracker. [Feedback and development](feedback.md) explains what to include in a report.
+**Settings › About › What's New** lists the release history. Updates with new features show their highlights once. From version 1.1.1, **Settings › About › About Vocab Vault** shows an overview of the app's functions with the usage and liability notice, and **User Guide** opens this guide. **Settings › Feedback & Development** contains the form and public tracker. [Feedback and development](feedback.md) explains what to include in a report.

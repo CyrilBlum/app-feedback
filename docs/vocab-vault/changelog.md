@@ -2,6 +2,30 @@
 
 Generated from the app's update history, also shown in Settings › About › What's New. Entries describe implemented changes and do not confirm App Store availability.
 
+## 1.1.1 (2026-12-09)
+
+### New
+
+- Filter by tag. The word list has a Tags filter next to the status filters, so you can show only the words of one tag. (Words tab)
+- Shake to undo. Adding, editing, deleting and importing words can be undone by shaking the iPhone, also Delete All Data. Practice answers are not undone. (Whole app)
+- Export and delete all data. Export every word with languages, tags, examples and progress, plus XP and streaks, as a JSON file, and import it again. Delete All Data removes your library after a confirmation. (Settings › All Data)
+
+### Improved
+
+- Example sentences in your languages. Generated example sentences use the languages you chose for the word: the sentence in the target language and its translation in your known language. (Add Word, Edit Word, Scan)
+- Easier to read. Green, orange and red texts are darker in light mode, practice cards and large titles adapt to large text sizes, and permission questions and count texts are translated into every app language. Settings › About Vocab Vault shows an overview of the app. (Whole app)
+
+### Fixed
+
+- Sentence exercise no longer shows the answer. In the directions Target → Known and Mixed, the sentence exercise showed the missing word as its meaning. It now always shows the known word. (Learn › Sentence Cloze)
+- Save problems are reported. If a word, an edit, an import or a practice answer cannot be saved, the app now says so instead of continuing silently. Reviewed scan pairs stay when their import fails, and a typed feedback message stays when you go back. (Whole app)
+
+## 1.1 (2026-12-04)
+
+### Improved
+
+- New app icon and colour. Vocab Vault has a new icon: a book in amber on a dark tile, with the gold dot shared by all apps by Cyril Blum. Buttons, selections and progress use the matching amber, in dark mode a lighter amber with dark labels so they stay readable. (Home Screen and whole app)
+
 ## 1.0 (2026-11-03)
 
 ### New
@@ -21,3 +45,4 @@ Generated from the app's update history, also shown in Settings › About › Wh
 ### Fixed
 
 - Standard close button in informational sheets. Informational sheets (About, What's New, Storage Details) now use the standard close button instead of text buttons. (About, What's New, Storage Problem)
+- Form keyboard avoidance, swipe deletion and contrast polish. Score and word editors provide keyboard dismissal and interactive scrolling. Swipe to delete no longer removes rows before confirmation, copied support addresses are confirmed visibly, and status icons feature improved contrast. (Words tab & Settings tab)
