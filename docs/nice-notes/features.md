@@ -1,6 +1,6 @@
 # Features
 
-These real app captures show fictional demonstration notebooks in build 5. They do not show personal notes.
+These real app captures show fictional demonstration notebooks in build 8. They do not show personal notes.
 
 ## Library
 
@@ -22,7 +22,7 @@ These real app captures show fictional demonstration notebooks in build 5. They 
 </div>
 </div>
 
-Open a notebook by tapping its cover. The context menu offers rename, cover changes, favourites, moves and trash. Search matches notebook titles and indexed page content. Sort the current library with the sort control. Open a folder to view its contents. Trashed items can be restored, permanently deleted or removed together after confirmation.
+Open a notebook by tapping its cover. The context menu offers rename, cover changes, favourites, moves and trash. Search matches notebook titles and indexed page content. Sort the current library with the sort control. Open a folder to view its contents. Select (from build 8) lets you mark several notebooks and folders to move them or put them in the trash at once. Trashed items can be restored, permanently deleted or removed together after confirmation.
 
 ## Writing and page tools
 
@@ -56,8 +56,8 @@ Outline and Search lets you name pages, follow the outline and add links to anot
 
 Audio Notes starts a microphone recording after permission. Stop offers save or discard. Closing the notebook, backgrounding or interruption stops recording. Playback and scrubbing show stored ink states and can jump to the matching page. This replays saved drawing snapshots; it does not animate every pen point. Later editing does not rewrite those snapshots.
 
-Export the notebook as PDF or the current page as an image. Export reports missing image/PDF resources instead of deliberately leaving them out. Check the output before relying on it.
+Export the notebook as PDF or the current page as an image. Exports show their progress and can be cancelled (from build 8). Export reports missing image/PDF resources instead of deliberately leaving them out. Check the output before relying on it.
 
 ## Settings and help
 
-Settings controls Apple Pencil drawing, eraser behaviour, default paper and library selection. Help includes the feature overview and What's New. About includes the usage notice and, from build 5, the complete offline privacy policy. Feedback offers optional message attachments and a link to current work. See [Feedback](feedback.md) for the pending service activation.
+Settings controls Apple Pencil drawing, eraser behaviour, default paper and library selection. Help includes the feature overview, What's New and, from build 8, a link to this guide. About includes the usage notice and, from build 5, the complete offline privacy policy. Feedback offers optional message attachments and a link to current work. See [Feedback](feedback.md) for the pending service activation.

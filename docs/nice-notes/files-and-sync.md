@@ -4,7 +4,7 @@
 
 A notebook is a file package containing metadata, page drawings, imported images and PDFs, a cover and optional audio files. Local storage is available through Files, On My iPad, Nice Notes. With an available iCloud account, Settings can switch between the local and iCloud Drive libraries. Switching does not move or delete existing notebooks. Open the library where you originally saved the notebook.
 
-Cloud delivery depends on Apple's account, storage and network availability. The developer does not operate a notebook sync server. Real multi-device iCloud delivery has not yet been verified for this development build.
+Notebooks that iCloud has not downloaded to this iPad yet appear in the library and download when needed, with a note in the sidebar (from build 8). Cloud delivery depends on Apple's account, storage and network availability. The developer does not operate a notebook sync server. Real multi-device iCloud delivery has not yet been verified for this development build.
 
 ## Saves and conflicts
 

@@ -16,7 +16,7 @@ Open the library's plus menu and choose New Notebook. Enter a title and choose i
 
 The back arrow returns to the library. Notes save automatically. For a separate copy, export a notebook as PDF or a page as an image from Share and Export.
 
-Read [Features](features.md), [Files and sync](files-and-sync.md), [Feedback](feedback.md) and the [Changelog](changelog.md).
+Read [Features](features.md), [Files and sync](files-and-sync.md), [Feedback](feedback.md) and the [Changelog](changelog.md). The [product page](https://cblum.ch/en/projects/nice-notes/) shows screenshots, and the [privacy policy](https://cblum.ch/en/projects/nice-notes/privacy/) describes what data the app handles.
 
 !!! warning "Keep independent copies"
     Device failure, sync problems and app errors can lose files. Export and check important notes and keep an independent backup. A conflict copy requires comparison. Respect the rights to imported documents and recordings.
