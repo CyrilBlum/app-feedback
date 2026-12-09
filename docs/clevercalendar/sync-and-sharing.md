@@ -91,11 +91,11 @@ The server can read the calendars you give to the connector, so that the assista
 
 ## Export and delete
 
-- **Export as .ics** in a calendar's settings saves or shares the calendar as an iCalendar file. Repeat this for each important calendar.
+- **Export as .ics** in a calendar's settings saves or shares the calendar as an iCalendar file.
+- **Export All Calendars** under **Settings › Your Data**, in the Account sheet, in the calendar list and in the **More** menu (Mac: **File › Export All Calendars**, ⇧⌘E) exports several calendars at once. Your own calendars and those shared with you are chosen, subscriptions can be added. Choose one .ics file per calendar or all of them in one .zip file. A progress bar shows how far the export is, and **Cancel** stops it. Then send the files by mail, save them to Files or pass them on with AirDrop; on the Mac, **Save…** puts them into a folder. Calendars of your account are exported decrypted, because the files are your own copy, so keep them safe.
+- **Delete All Data** under **Settings › Your Data** and in the Account sheet removes your calendars and their events, on this device and in your account, and your subscriptions. It lists what goes and what stays, offers to export first and, when you are signed in, asks for your password. Calendars of your account can be restored for 30 days under **Account › Recently Deleted**. Calendars shared with you, the Birthdays calendar, the accounts on this device, your account and your settings stay.
 - **Delete Account…** in the Account sheet asks for your password and removes the account, the calendars it owns (also for the people they were shared with), its memberships and everything else stored for it on the server. The calendars on your devices stay.
 - Signing out asks whether to keep copies of the account calendars on the device or remove them.
-
-<!-- TODO: Export All and Delete All Data are being built for build 66. Describe them here once they are in the code. -->
 
 ## Privacy in short
 

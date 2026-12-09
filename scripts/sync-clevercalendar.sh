@@ -13,6 +13,8 @@ if not lines or lines[0].strip() != "# Changelog":
     raise ValueError("docs/CHANGELOG.md must start with '# Changelog'")
 out = ["# Changelog", "", "These entries describe the current implementation and do not confirm App Store availability. Clever Calendar is in development and distributed through TestFlight only.", ""]
 for line in lines[1:]:
+    if re.match(r"\s+- Deutsch: ", line):
+        continue  # German translation for the app; the guide is English only
     match = re.match(r"^- (New|Fixed|Changed|Improved)( \([^)]*\))?: (.*)$", line)
     if match:
         kind, scope, text = match.groups()

@@ -5,7 +5,7 @@ Clever Calendar is a calendar for iPhone, iPad and Mac. It shows events and remi
 | Item | Behaviour |
 | --- | --- |
 | Platform | iPhone and iPad with iOS 26 or iPadOS 26 or later, Mac with macOS 26 or later |
-| Languages | English interface |
+| Languages | English and German, following the device's language |
 | Account | Optional. Without one, everything stays on the device. |
 | Storage | One data file on each device. With an account, encrypted copies on the sync server in Germany. |
 | Offline | Everything except sync, sharing, invitations, subscriptions, location suggestions, the AI connector and the Rapid Reminders link. Changes made offline are sent at the next sync. |
@@ -25,6 +25,8 @@ This guide describes the current implementation of version 1.0. Clever Calendar 
 4. Allow notifications when the app asks, so that alerts can reach you.
 
 On the iPhone the toolbar at the bottom has **Today** on the left, the calendars in the middle and **More** on the right; search is at the top right. On the iPad the view picker at the top switches between Day, Week, Month, Year and List. On the Mac the sidebar holds a mini month, the calendar list and the sync status.
+
+This guide names the English labels. On a device set to German the app shows German ones, for example **Einstellungen** (Settings), **Mehr** (More), **Ihre Daten** (Your Data), **Zuletzt gelöscht** (Recently Deleted) and **Info und Hinweise** (About and Notices).
 
 Read [Features](features.md), [Account, sync and sharing](sync-and-sharing.md), [Troubleshooting](troubleshooting.md), [Feedback](feedback.md) and the [Changelog](changelog.md).
 
