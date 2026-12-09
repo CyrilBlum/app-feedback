@@ -27,12 +27,12 @@ Blur and pixelation can leave information recognisable. Do not rely on them as a
 
 ## Optional upload
 
-Configure an S3-compatible destination in **Settings › S3 Cloud** before using upload. It needs the destination and access credentials. Use access limited to the intended bucket or task, and keep the keys private.
+Configure an S3-compatible destination in **Settings › Cloud Storage** before using upload. It needs the destination and access credentials. Use access limited to the intended bucket or task, and keep the keys private. From version 1.1.1 the secret access key is kept in the macOS Keychain instead of the settings file, and a warning appears when an endpoint starts with http://, because the image then travels unencrypted.
 
 Choosing the upload action sends the composed image to that configured storage and returns its URL. Whether a link is public, how long it remains available and how deletion works depend on the destination's configuration. Review these details before uploading private material. A local file deletion does not remove an uploaded copy.
 
 ## Accounts and licences
 
-Local capture and editing do not require an app account. The direct-download edition asks for a licence key and contacts the licence service for activation and validation. Previously confirmed licences support offline launches. Licence settings provide deactivation. These details differ from the App Store edition.
+Local capture and editing do not require an app account. The direct-download edition asks for a licence key. Keys from the cblum.ch shop are checked on the Mac itself, also without a connection. While the Mac is online, the app asks the licence service at most once a day whether the licence was revoked and sends only the licence ID. Keys bought earlier through Lemon Squeezy are checked with Lemon Squeezy's licence server. Licence settings provide deactivation. These details differ from the App Store edition.
 
 See the [privacy policy](https://cblum.ch/en/projects/screensnipstudio/#privacy) for local processing, optional uploads, feedback and licence-service data. Store projects and exports securely when they contain private material. Keep independent backups of files you rely on.

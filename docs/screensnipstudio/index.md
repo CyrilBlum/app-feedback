@@ -5,12 +5,12 @@ Screen Snip Studio is a Mac menu bar app for capturing images and adding editabl
 | | |
 | --- | --- |
 | Platform | Mac, macOS 14 or later |
-| Interface languages | English, German, French, Spanish, Japanese, Simplified Chinese, Traditional Chinese, Italian, Brazilian Portuguese and Korean |
+| Interface languages | English and German throughout. Tool names, the menu bar menu and some messages also in French, Spanish, Japanese, Simplified Chinese, Traditional Chinese, Italian, Brazilian Portuguese and Korean, the rest in English |
 | Account | No app account for local editing. The direct-download edition requires licence activation. S3 upload is optional |
 | Storage | Captures, annotations and saved projects are handled locally unless you choose an upload or another sharing destination |
 | Offline | Local editing, project files and exports work offline. Upload, feedback and licence activation need a connection |
 
-This guide describes the version 1.0.1 implementation. An installed build may differ. See the [changelog](changelog.md). Local app captures and native view snapshots below use fictional content, with their provenance stated in the feature guide.
+This guide describes version 1.1.1. Version 1.1.0 is the one currently available, and functions added in 1.1.1 are marked as such. An installed build may differ. See the [changelog](changelog.md). Local app captures and native view snapshots below use fictional content, with their provenance stated in the feature guide.
 
 ## Quick start
 

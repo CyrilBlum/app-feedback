@@ -2,6 +2,21 @@
 
 Generated from the app's canonical change history, also shown in the menu bar's What's New window. Entries describe implemented changes and do not announce distribution availability.
 
+## 1.1.1 (2026-12-09)
+
+### Improved
+
+- S3 key in the Keychain. The secret access key for S3 uploads is now kept in the macOS Keychain instead of the settings file, and the S3 settings are saved as you type. A warning appears when an endpoint uses http://.
+- German throughout. The editor's controls, the layers, the backdrop, the crop bar, the text recognition window, the View and Edit menus, the messages and the screen recording permission prompt are now in German in the German interface.
+- Usage notice in About. Settings › About now shows the usage and liability notice, including that blur and pixelation do not guarantee that covered content cannot be recovered.
+
+### Fixed
+
+- Quit asks about unsaved markup. Quitting from the menu bar, logging out or restarting the Mac now asks about every editor with unsaved markup, as closing a window already did.
+- No longer the default PNG app without asking. Screen Snip Studio no longer makes itself the default app for PNG images at every start. If you want it, choose Settings › General › Set as Default for PNGs.
+- File name and format settings take effect. The filename prefix, export format, JPEG quality, Retina downscaling and the OCR line break option in Settings › General now take effect. Saving into the chosen folder never replaces an existing file.
+- Text editing, saving and messages. Cut, Paste, Delete, Undo and Redo work in text fields again. A failed save shows a message instead of looking like Cancel, Instant OCR leaves the clipboard alone when it finds no text and shows a short confirmation, an unsent feedback message is kept when its window is closed, and damaged project files no longer close the app.
+
 ## 1.1.0 (2026-12-04)
 
 ### Improved

@@ -92,7 +92,7 @@ Use trackpad pinch to zoom and **Command+1** to fit the image. **Command+0** ret
 
 </div>
 
-Open **Settings** from the menu bar or **Command+,**. General settings include language, the default image-viewer action, screen-capture permission access, a chosen save directory, naming and format options. A chosen destination controls later saves, so check it before exporting private material.
+Open **Settings** from the menu bar or **Command+,**. General settings include language, the default image-viewer action, **Set as Default for PNGs**, screen-capture permission access, a chosen save directory, naming and format options. **Shortcuts** lets you change the tool shortcuts. From version 1.1.1 **About** shows the usage and liability notice. A chosen destination controls later saves, so check it before exporting private material.
 
 S3-compatible storage configuration is optional. Read [Projects, exports and privacy](projects-and-sharing.md#optional-upload) before enabling it. The direct-download edition has licence activation settings. The App Store edition does not use that activation service.
 
@@ -122,4 +122,4 @@ The menu bar offers **Walkthrough & Guide**, **What's New** and **Feedback & Dev
 
 Copy sends the composed image to the clipboard. Save writes a flattened image in the selected format. Save Project keeps the original and layers. GIF export reveals annotations step by step. [Projects, exports and privacy](projects-and-sharing.md) explains how to choose between them.
 
-Screen Snip Studio stays in the menu bar after closing its windows. **Command+Q** closes a window or hides its Dock icon. Choose **Quit Screen Snip Studio** in the menu bar item to terminate the app.
+Screen Snip Studio stays in the menu bar after closing its windows. **Command+Q** closes a window or hides its Dock icon. Choose **Quit Screen Snip Studio** in the menu bar item to terminate the app. From version 1.1.1 quitting, logging out or restarting asks about every editor with unsaved markup.
