@@ -64,12 +64,12 @@ nav:
       - Account, sync and data: moremuscle/account-and-data.md
       - Changelog: moremuscle/changelog.md
       - Feedback and development: moremuscle/feedback.md
-  - Nice Notes:
-      - Overview: nice-notes/index.md
-      - Features: nice-notes/features.md
-      - Files and sync: nice-notes/files-and-sync.md
-      - Changelog: nice-notes/changelog.md
-      - Feedback and development: nice-notes/feedback.md
+  - Nifty Notes:
+      - Overview: nifty-notes/index.md
+      - Features: nifty-notes/features.md
+      - Files and sync: nifty-notes/files-and-sync.md
+      - Changelog: nifty-notes/changelog.md
+      - Feedback and development: nifty-notes/feedback.md
   - Pixel Porter:
       - Overview: pixel-porter/index.md
       - Features: pixel-porter/features.md

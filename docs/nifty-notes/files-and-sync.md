@@ -2,7 +2,7 @@
 
 ## Separate libraries
 
-A notebook is a file package containing metadata, page drawings, imported images and PDFs, a cover and optional audio files. Local storage is available through Files, On My iPad, Nice Notes. With an available iCloud account, Settings can switch between the local and iCloud Drive libraries. Switching does not move or delete existing notebooks. Open the library where you originally saved the notebook.
+A notebook is a file package containing metadata, page drawings, imported images and PDFs, a cover and optional audio files. Local storage is available through Files, On My iPad, Nifty Notes. With an available iCloud account, Settings can switch between the local and iCloud Drive libraries. Switching does not move or delete existing notebooks. Open the library where you originally saved the notebook.
 
 Notebooks that iCloud has not downloaded to this iPad yet appear in the library and download when needed, with a note in the sidebar (from build 8). Cloud delivery depends on Apple's account, storage and network availability. The developer does not operate a notebook sync server. Real multi-device iCloud delivery has not yet been verified for this development build.
 
@@ -20,4 +20,4 @@ Trash retains deleted notebooks until permanent deletion or emptying it after co
 
 ## Security and backup
 
-Nice Notes adds no separate encryption to notebook files or exports. Device security and the chosen storage provider's protections apply. Do not assume sync is an independent backup. Keep verified copies of important notes. Imported files and recorded conversations may contain private information; choose export recipients carefully.
+Nifty Notes adds no separate encryption to notebook files or exports. Device security and the chosen storage provider's protections apply. Do not assume sync is an independent backup. Keep verified copies of important notes. Imported files and recorded conversations may contain private information; choose export recipients carefully.
