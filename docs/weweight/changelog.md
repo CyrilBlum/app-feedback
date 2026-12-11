@@ -11,6 +11,7 @@ The same changes are listed in Settings › What's New. These entries describe i
 
 ### Improved
 
+- **New, lighter app icon.** The app icon shows the rose W and the gold full stop on a light rose background, in light and dark mode.
 - **Feedback kept.** A feedback message you have not sent yet is still there when you come back to the form, and Send says how many characters are missing.
 - **Clear reasons and links.** Save in the weight and phase editors says why it is disabled. Settings and Help also link the product page.
 

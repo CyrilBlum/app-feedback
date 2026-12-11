@@ -8,6 +8,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 - **Warning without HTTPS.** When you turn off HTTPS in the server settings, Pixel Porter now warns that your password and photos travel unencrypted. *(Server tab)*
 - **Links to the guide and website.** Settings › User Guide & Workflow now opens the online guide (in English) and the Pixel Porter website. *(Settings)*
+- **New, lighter app icon.** The app icon is now light grey and once again shows a NAS whose drive bays together show one photo.
 
 ### Fixed
 

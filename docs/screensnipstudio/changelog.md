@@ -6,6 +6,7 @@ Generated from the app's canonical change history, also shown in the menu bar's 
 
 ### Improved
 
+- New, lighter app icon. The app icon now shows the crop marks in teal on a light blue tile.
 - S3 key in the Keychain. The secret access key for S3 uploads is now kept in the macOS Keychain instead of the settings file, and the S3 settings are saved as you type. A warning appears when an endpoint uses http://.
 - German throughout. The editor's controls, the layers, the backdrop, the crop bar, the text recognition window, the View and Edit menus, the messages and the screen recording permission prompt are now in German in the German interface.
 - Usage notice in About. Settings › About now shows the usage and liability notice, including that blur and pixelation do not guarantee that covered content cannot be recovered.

@@ -6,6 +6,7 @@ The same list is in the app under Profil › Feedback und Entwicklung › Neuigk
 
 ### Improved
 
+- **New, lighter app icon.** The app icon now shows the open book in green on a light mint background instead of a dark one. *(App-Symbol)*
 - **More protection for shared children.** The check value the server uses to detect changes is now protected with the family key, so the server can no longer infer anything about the content from it. If the family password is shorter than 12 characters, the app points this out and recommends a longer one. *(Profil › Familien-Sync)*
 - **Calmer sync during brief outages.** If the server is briefly unreachable or the connection drops, the status shows «Wartet» (waiting) instead of a red error. Your changes stay on the device and go out on their own, even when the app stays open for a long time. Syncing no longer makes the app stall. *(Sync-Status, Profil › Familien-Sync)*
 - **Smaller improvements.** A notice with a link to Settings when the microphone is not allowed. Zoomed photos can be moved around. Quick entry shows «Auswählen» and «Sofort» instead of English words, the ZIP button is easier to read, and delete dialogs say whether an entry also disappears on the family's devices. Under Über you find the app's web page and the guide. *(ganze App)*

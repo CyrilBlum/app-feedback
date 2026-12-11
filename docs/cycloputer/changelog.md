@@ -6,6 +6,7 @@ The same changes are listed in the app under About › App Guide › What's New.
 
 ### Added
 
+- Rain radar and weather forecast. Map menu › Overlays › Rain radar shows the MeteoSwiss precipitation radar as a smooth layer on the map, from the last hour of measurements to six hours of forecast. Play it or drag the time bar at the bottom to see where the rain moves; snow shows in white. Map menu › Weather forecast, or the cloud button on a place's card, shows the local forecast of MeteoSwiss in Switzerland: the next days, an hourly chart with temperature, precipitation and its chance, wind, gusts and sunshine, and the current weather warnings.
 - Mountain panorama. Map menu › Panorama, or the mountain button on a place's card, names the peaks you see: a drawing of the ridges around you, computed on the iPhone from the map's own elevation data up to 250 km away. Areas you have looked at are kept on the iPhone, so they open quickly and also work offline, like downloaded areas. Hold the iPhone up to follow the compass, or show the camera image behind the drawing and move it into place with a finger. Pinch to zoom in on small peaks, list the visible peaks and turn to one, fly from peak to peak or rise above the ground. Sun and moon paths show for any date and time, with rise and set times on the horizon and behind the mountains.
 - Select several pins. Tap «Select» in Saved Pins to pick several or all pins, move them into a folder, share them as one GPX file of waypoints for other apps, or delete them with one confirmation.
 
@@ -13,6 +14,7 @@ The same changes are listed in the app under About › App Guide › What's New.
 
 - Sync waits calmly for the connection. Without a connection, during a time-out or while the server restarts, Account & Backup now says that your changes wait and are sent automatically, instead of showing an error. Cycloputer tries again by itself, as soon as the network is back and whenever you return to the app, so changes from your other devices also arrive without a restart.
 - Panorama cache in Offline data. Settings › Offline data shows how much space the terrain and peaks kept for the panorama use, and "Clear Panorama Cache" removes them.
+- New, lighter app icon. The app icon is light again: the red navigation arrow on a contour map, with the gold dot that all apps by Cyril Blum share. In the tinted Home Screen style the arrow stays a grey line. (Home screen)
 
 ### Fixed
 

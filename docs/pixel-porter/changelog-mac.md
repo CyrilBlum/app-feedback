@@ -16,6 +16,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 - **Settings fields on the Mac.** On the Mac, the server settings fields start on the left, and their name shows as grey placeholder text that disappears while you type. *(Mac settings)*
 - **Warning without HTTPS.** When you turn off HTTPS in the server settings, Pixel Porter now warns that your password and photos travel unencrypted. *(Mac settings)*
 - **Links to the guide and website.** Settings › About now opens the online guide (in English) and the Pixel Porter website. *(Mac settings)*
+- **New, lighter app icon.** The app icon is now light grey and once again shows a NAS whose drive bays together show one photo.
 
 ### Fixed
 

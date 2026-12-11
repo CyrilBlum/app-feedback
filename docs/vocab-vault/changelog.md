@@ -12,6 +12,7 @@ Generated from the app's update history, also shown in Settings › About › Wh
 
 ### Improved
 
+- New, lighter app icon. The app icon shows the book in amber on a light background instead of the dark tile. (Home Screen)
 - Example sentences in your languages. Generated example sentences use the languages you chose for the word: the sentence in the target language and its translation in your known language. (Add Word, Edit Word, Scan)
 - Easier to read. Green, orange and red texts are darker in light mode, practice cards and large titles adapt to large text sizes, and permission questions and count texts are translated into every app language. Settings › About Vocab Vault shows an overview of the app. (Whole app)
 

@@ -21,6 +21,7 @@ The same changes are listed in the app under About & Usage › What's New. These
 
 ### Improved
 
+- **New, lighter app icon.** The app icon now shows the blue check mark and list dots on a light blue background instead of the dark tile, on the iPhone, the Apple Watch and the Mac.
 - **Tidier reminder details.** On iPhone, the details of a reminder show the due date and time as plain values. The calendar and the time wheel open only when you tap them.
 - **No sample lists.** A new installation starts with an empty overview instead of sample lists and reminders, so there is nothing to delete after signing up. Create your first list with Add List.
 - **Quieter sync.** On iPhone, a sync shows a small indicator at the bottom of the overview, and only when it takes longer than a moment.
