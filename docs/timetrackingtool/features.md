@@ -1,6 +1,6 @@
 # iPhone features
 
-The screenshots below are real captures of version 1.4 (17), taken on 14.11.2026 in an isolated iPhone 17 Pro Max simulator with iOS 26.5. The projects, entries, notes and calendar address are fictional. Orange numbers identify the controls described beside each image.
+The screenshots below are real captures of version 1.4 (17), taken on 14.11.2026 in an isolated iPhone 17 Pro Max simulator with iOS 26.5. The first screenshot was retaken from version 1.4 (49) on 11.12.2026 to show the new app icon and name. The projects, entries, notes and calendar address are fictional. Orange numbers identify the controls described beside each image.
 
 ## Start and stop time
 

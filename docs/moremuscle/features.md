@@ -1,6 +1,6 @@
 # Features
 
-These real app captures show the fictional demo data of version 1.0 (4). They do not show personal data.
+These real app captures show the fictional demo data of version 1.0 (4). The About capture was retaken from version 1.0.1 (16) on 11.12.2026 to show the new app icon. They do not show personal data.
 
 ## Overview
 
