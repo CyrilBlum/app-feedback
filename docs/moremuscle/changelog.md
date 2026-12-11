@@ -27,6 +27,7 @@ The same changes are listed in More › What's New. These entries describe the c
 - **What's New after an update.** After an update, More Muscle shows once what is new in the version.
 - **Deleting data asks once less.** When you are signed in, deleting all data or one kind of data no longer asks a third time before the sync, and the questions say that the deletion also reaches your account and your other devices.
 - **Clearer sync status and copy confirmation.** The sync status in Account shows a symbol next to "not synced" and "Failed", the training calendar closes with the close button, and copying the AI connector's address is confirmed.
+- **New app icon.** The app icon shows a loaded barbell on a light petrol ground, also on the Apple Watch.
 
 ### Fixed
 
