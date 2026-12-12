@@ -1,6 +1,6 @@
 # Muscle Monitor
 
-Muscle Monitor (called Muscle Monitor until version 1.0.1) is a workout log for iPhone. You log sets with weight, reps and reps in reserve (RIR), plan training programs in cycles, follow your progress and watch each exercise of the library (887 in version 1.0, 890 from version 1.0.1) as a moving 3D figure. It works without an account. An optional account syncs your data between devices with end-to-end encryption.
+Muscle Monitor (called More Muscle until version 1.0.1) is a workout log for iPhone. You log sets with weight, reps and reps in reserve (RIR), plan training programs in cycles, follow your progress and watch each exercise of the library (887 in version 1.0, 890 from version 1.0.1) as a moving 3D figure. It works without an account. An optional account syncs your data between devices with end-to-end encryption.
 
 | Item | Behaviour |
 | --- | --- |
