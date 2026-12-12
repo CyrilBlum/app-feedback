@@ -2,7 +2,7 @@
 
 ## Without an account
 
-More Muscle stores workouts, programs, gyms, body data, custom exercises and settings in one file on the iPhone. Each save is written to a temporary file first and then replaces the old one, so an interrupted save does not damage the data. If the file cannot be read at launch, the app moves it aside, tells you and starts with empty data. It never writes over an unreadable file. Progress photos are kept in a separate folder on the iPhone. The app contains no advertising and no tracking.
+Muscle Monitor stores workouts, programs, gyms, body data, custom exercises and settings in one file on the iPhone. Each save is written to a temporary file first and then replaces the old one, so an interrupted save does not damage the data. If the file cannot be read at launch, the app moves it aside, tells you and starts with empty data. It never writes over an unreadable file. Progress photos are kept in a separate folder on the iPhone. The app contains no advertising and no tracking.
 
 ## Account and end-to-end encrypted sync
 
@@ -67,6 +67,6 @@ Deleting the account is a separate step under **Account › Delete Account…**.
 
 ## Apple Health
 
-More Muscle reads only body weight and steps, and only after you turn this on in the Overview and allow it. It writes nothing to Health.
+Muscle Monitor reads only body weight and steps, and only after you turn this on in the Overview and allow it. It writes nothing to Health.
 
 For the full details see the [privacy policy](https://cblum.ch/en/projects/moremuscle/privacy/).

@@ -1,6 +1,6 @@
-# More Muscle
+# Muscle Monitor
 
-More Muscle is a workout log for iPhone. You log sets with weight, reps and reps in reserve (RIR), plan training programs in cycles, follow your progress and watch each exercise of the library (887 in version 1.0, 889 from version 1.0.1) as a moving 3D figure. It works without an account. An optional account syncs your data between devices with end-to-end encryption.
+Muscle Monitor (called Muscle Monitor until version 1.0.1) is a workout log for iPhone. You log sets with weight, reps and reps in reserve (RIR), plan training programs in cycles, follow your progress and watch each exercise of the library (887 in version 1.0, 890 from version 1.0.1) as a moving 3D figure. It works without an account. An optional account syncs your data between devices with end-to-end encryption.
 
 | Item | Behaviour |
 | --- | --- |
@@ -14,10 +14,10 @@ This guide describes the current implementation, version 1.0.1. Version 1.0 is o
 
 ## Before you start
 
-At first launch the app shows a safety notice in full screen. Read it and confirm it with **I understand**. If the text of the notice changes in a later version, the app asks again. You can read it at any time under **More › About More Muscle**.
+At first launch the app shows a safety notice in full screen. Read it and confirm it with **I understand**. If the text of the notice changes in a later version, the app asks again. You can read it at any time under **More › About Muscle Monitor**.
 
 !!! warning "No medical advice, train at your own risk"
-    More Muscle is a training log. It is not a medical device and not a coach, and it gives no medical, therapeutic or training advice. Programs, exercise suggestions, estimated maximums and levels are calculated from general rules and your entries. They do not take your health, injuries or medication into account and can be wrong. The 3D demonstrations and exercise texts are illustrations and do not replace instruction by a qualified person.
+    Muscle Monitor is a training log. It is not a medical device and not a coach, and it gives no medical, therapeutic or training advice. Programs, exercise suggestions, estimated maximums and levels are calculated from general rules and your entries. They do not take your health, injuries or medication into account and can be wrong. The 3D demonstrations and exercise texts are illustrations and do not replace instruction by a qualified person.
 
     Strength training can cause injuries. Talk to a doctor before you start, after an injury, during pregnancy or if you have health concerns. Choose weights you can control, use safety equipment such as spotter arms or a training partner for heavy lifts, and check your equipment. Stop an exercise at once if you feel pain, dizziness or shortness of breath. In an emergency, call your local emergency number.
 

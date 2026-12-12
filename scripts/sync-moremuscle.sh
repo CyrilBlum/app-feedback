@@ -1,5 +1,5 @@
 #!/bin/sh
-# Render the More Muscle public changelog from the app's bundled English version log.
+# Render the Muscle Monitor public changelog from the app's bundled English version log.
 set -eu
 here=$(cd "$(dirname "$0")/.." && pwd)
 app=${MOREMUSCLE_ROOT:-"$here/../MoreMuscle"}

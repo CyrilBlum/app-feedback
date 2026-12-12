@@ -1,6 +1,6 @@
 # Features
 
-These real app captures show the fictional demo data of version 1.0 (4). The About capture was retaken from version 1.0.1 (16) on 11.12.2026 to show the new app icon. They do not show personal data.
+These real app captures show the fictional demo data of version 1.0 (4). The About capture was retaken from version 1.0.2 (18) on 12.12.2026 to show the new app icon and name. They do not show personal data.
 
 ## Overview
 
@@ -28,7 +28,7 @@ These real app captures show the fictional demo data of version 1.0 (4). The Abo
 
 Further down are body weight, body measurements, body fat, volume per muscle group and a list of exercises with their best values. Charts have a range and can average per day, week or month, with a trend line. Muscle group volume counts a set fully for the main muscle of an exercise and half for each assisting muscle. 1RM, 3RM and 10RM are estimates from your best set (Epley formula).
 
-**Apple Health:** the Apple Health card can read body weight and steps after you allow it. More Muscle writes nothing to Health. A value read from Health becomes your own entry if you change it, and Health no longer updates it. If no values arrive, check the access in the Health app under Profile › Privacy › Apps › More Muscle.
+**Apple Health:** the Apple Health card can read body weight and steps after you allow it. Muscle Monitor writes nothing to Health. A value read from Health becomes your own entry if you change it, and Health no longer updates it. If no values arrive, check the access in the Health app under Profile › Privacy › Apps › Muscle Monitor.
 
 Sections you do not want to see can be switched off under **More › Data Visibility** or **More › Feature Settings › Overview**. Hidden data stays saved, is exported and synced, and is still used for calculations.
 
@@ -132,7 +132,7 @@ Drop sets and myo-reps appear under the set they belong to and follow it without
 
 ### Rest timer
 
-The rest timer starts by itself after each ticked-off set, unless you turn off **Start rest timer after each set**. Default rest and rest after warm-up sets are set in the workout options or under **More › Feature Settings › Training**. An exercise can have its own rest time in a program or in the workout. Supersets alternate between their exercises without rest in between. The timer keeps running while the workout is minimised. If the rest ends while More Muscle is in the background, a notification tells you it is time for the next set, provided you allowed notifications.
+The rest timer starts by itself after each ticked-off set, unless you turn off **Start rest timer after each set**. Default rest and rest after warm-up sets are set in the workout options or under **More › Feature Settings › Training**. An exercise can have its own rest time in a program or in the workout. Supersets alternate between their exercises without rest in between. The timer keeps running while the workout is minimised. If the rest ends while Muscle Monitor is in the background, a notification tells you it is time for the next set, provided you allowed notifications.
 
 ### Calculators and swaps
 
@@ -153,7 +153,7 @@ Finished workouts open from the workout library or **+ › Workout History**. Th
 
 From version 1.0.1, a Live Activity on the Lock Screen and in the Dynamic Island shows the running workout with the exercise and its picture, the set, the time and the rest. A tap brings you back to the exercise.
 
-If the More Muscle app is installed on your paired Apple Watch, the iPhone sends it the running workout (exercise, set, next weight, rest and duration) or, without a running workout, your last workout. The watch app and its widgets for the watch face and the Smart Stack only show this summary. You log sets on the iPhone. The data goes directly through Apple's watch connection, not through the sync server.
+If the Muscle Monitor app is installed on your paired Apple Watch, the iPhone sends it the running workout (exercise, set, next weight, rest and duration) or, without a running workout, your last workout. The watch app and its widgets for the watch face and the Smart Stack only show this summary. You log sets on the iPhone. The data goes directly through Apple's watch connection, not through the sync server.
 
 ## Exercise library and 3D
 
@@ -226,12 +226,12 @@ Choose which shortcuts appear under **More › Feature Settings › Shortcuts**.
 <div class="screenshot-guide" markdown="1">
 <div class="screenshot-guide__image" markdown="1">
 <div style="position:relative;max-width:380px">
-<img src="../img/about.webp" alt="About More Muscle with the safety and liability notice, fictional demo data" style="width:100%;height:auto">
+<img src="../img/about.webp" alt="About Muscle Monitor with the safety and liability notice, fictional demo data" style="width:100%;height:auto">
 </div>
 </div>
 <div class="screenshot-guide__details" markdown="1">
 
-**About More Muscle** shows the version and build, the full safety and liability notice, a privacy summary with a link to the privacy policy, feedback and development, What's New and the copyright.
+**About Muscle Monitor** shows the version and build, the full safety and liability notice, a privacy summary with a link to the privacy policy, feedback and development, What's New and the copyright.
 
 </div>
 </div>
