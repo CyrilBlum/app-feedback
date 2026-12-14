@@ -6,8 +6,8 @@ The in-app form has the kinds Problem, Wish and Question. An e-mail address is o
 
 Problems and wishes may be added to the public tracker, without your e-mail address. **More › Planned and in Progress** opens it.
 
-- [Open Muscle Monitor issues](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22app%3A%20More%20Muscle%22)
-- [Work in progress](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22app%3A%20More%20Muscle%22%20label%3A%22status%3A%20in%20progress%22)
+- [Open Muscle Monitor issues](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22app%3A%20Muscle%20Monitor%22)
+- [Work in progress](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22app%3A%20Muscle%20Monitor%22%20label%3A%22status%3A%20in%20progress%22)
 - [Changelog](changelog.md)
 
 !!! note "The tracker is public"
