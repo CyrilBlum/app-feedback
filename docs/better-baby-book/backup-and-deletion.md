@@ -21,7 +21,7 @@
 
 </div>
 
-Open "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export" (Profile › Data export & backup › Full data export) for the active child.
+Open "Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your data › Export data; up to version 1.5.1 "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export") for the active child.
 
 | Output | Purpose and content |
 | --- | --- |
@@ -37,13 +37,13 @@ Sync also passes on deletions. Keep an independent backup as well for this reaso
 
 ## Importing a child
 
-Choose "Profil › Kind aus Datei importieren (.zip / .json)" (Profile › Import child from file) and open the backup. An import creates a new child profile so that no existing profile is overwritten. Check events and media afterwards before you remove an older copy.
+Choose "Einstellungen › Ihre Daten › Kind aus Datei importieren …" (Settings › Your data › Import child from file; up to version 1.5.1 "Profil › Kind aus Datei importieren (.zip / .json)") and open the backup. An import creates a new child profile so that no existing profile is overwritten. Check events and media afterwards before you remove an older copy.
 
 A JSON import contains no separately stored media. Use the ZIP archive for a backup with the available media. Only share an imported profile with the family again if you mean to.
 
 ## Unreadable data files
 
-If the app cannot read a local data file, it moves the file aside unchanged and shows a notice. Under "Profil › Gesicherte Datendateien" (Profile › Saved data files) you can inspect or share the copy. If the installed version can read it, the app offers "Wiederherstellen …" (Restore). The current file is then saved as well before it is replaced. Deleting such a copy cannot be undone.
+If the app cannot read a local data file, it moves the file aside unchanged and shows a notice. Under "Einstellungen › Ihre Daten › Gesicherte Datendateien" (Settings › Your data › Saved data files; up to version 1.5.1 "Profil › Gesicherte Datendateien") you can inspect or share the copy. If the installed version can read it, the app offers "Wiederherstellen …" (Restore). The current file is then saved as well before it is replaced. Deleting such a copy cannot be undone.
 
 ## What the delete actions do
 
@@ -56,6 +56,6 @@ Before deleting anything, back up the data you want to keep. Read in the confirm
 | "Familie verlassen …" (Leave family) | Removes your membership. If members remain, they keep the family and the shared content. For the last member, the family and its server content are deleted after confirmation. The account remains. |
 | "Familiengruppe für alle löschen …" (Delete family group for everyone) | Deletes the family and its shared child bundles on the server for all members. The user accounts remain. Any member can do this after entering the password again and confirming. |
 | "Konto löschen …" (Delete account) | Deletes your account and membership. Shared content stays with the other members. For the last member, the family and its server content are deleted too. Local children's data stays unless you also choose to delete it. |
-| "Alle Daten zurücksetzen" (Reset all data) | Resets the local app data. Do not use it instead of an explicitly confirmed deletion on the server. |
+| "Alle Daten löschen …" (Delete all data; up to version 1.5.1 "Alle Daten zurücksetzen") | Deletes the local app data after a confirmation. Do not use it instead of an explicitly confirmed deletion on the server. |
 
 Leaving or deleting a family also offers a separate choice to remove the affected local children. Copies on other devices, exports and device backups may remain. Data from the sync service may remain in server backups for a while after deletion. The [privacy policy](https://cblum.ch/en/projects/betterbabybook/privacy/) explains retention and the limits of deletion.

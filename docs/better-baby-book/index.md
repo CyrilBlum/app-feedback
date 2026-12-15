@@ -17,9 +17,9 @@ The app's interface is in German. Labels in quotation marks are written as they 
 ## Getting started
 
 1. Read the medical notice on first launch.
-2. Open "Profil" (Profile) and "Weiteres Kind / Baby hinzufügen" (Add another child / baby). Enter the child and save the profile. With several children, select the right child before you add entries.
+2. Open "Einstellungen" (Settings; up to version 1.5.1 "Profil") and "Weiteres Kind hinzufügen" (Add another child; up to version 1.5.1 "Weiteres Kind / Baby hinzufügen"). Enter the child and save the profile. With several children, select the right child before you add entries.
 3. On "Übersicht" (Overview), record a daily entry, or open "Meilensteine" (Milestones) to add a developmental step.
-4. Under "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export" (Profile › Data export & backup › Full data export) you create an independent backup.
+4. Under "Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your data › Export data; up to version 1.5.1 "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export") you create an independent backup.
 
 If other family members should edit the same entries, set up [family sync](family-sync.md) afterwards.
 

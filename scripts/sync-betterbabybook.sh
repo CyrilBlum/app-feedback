@@ -21,7 +21,7 @@ if missing:
     raise SystemExit("Missing or outdated English text in " + translations.name + ":\n- " + "\n- ".join(missing))
 labels = [("neu", "Added"), ("verbessert", "Improved"), ("behoben", "Fixed")]
 out = ["# Changelog", "",
-       "The same list is in the app under Profil › Feedback und Entwicklung › Neuigkeiten. The app is in German, so locations are given with the app's German labels. Availability depends on the version installed.", ""]
+       "The same list is in the app under Einstellungen › Feedback und Entwicklung › Neuigkeiten (up to version 1.5.1: Profil › Feedback und Entwicklung › Neuigkeiten). The app is in German, so locations are given with the app's German labels. Availability depends on the version installed.", ""]
 for release in releases:
     out += [f"## {release['version']} ({release['datum']})", ""]
     for kind, label in labels:

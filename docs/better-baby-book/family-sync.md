@@ -25,7 +25,7 @@ With family sync, several family members edit selected children on their own dev
 
 </div>
 
-1. Open "Profil › Familie & Cloud-Synchronisation › Familien-Synchronisation (E2EE)" (Profile › Family & cloud sync › Family sync).
+1. Open "Einstellungen › Konto und Synchronisation › Familien-Synchronisation (E2EE)" (Settings › Account and sync › Family sync; up to version 1.5.1 "Profil › Familie & Cloud-Synchronisation › Familien-Synchronisation (E2EE)").
 2. Create a user account or sign in.
 3. Choose "Neue Familie erstellen" (Create new family). Enter a family name and a strong family password. Keep it in a safe place.
 4. Under "Kinder mit Familie teilen & hochladen" (Share & upload children with family), switch on the children you want to share. Wait until the upload has finished without errors.
