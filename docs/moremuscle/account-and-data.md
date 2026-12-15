@@ -6,7 +6,7 @@ Muscle Monitor stores workouts, programs, gyms, body data, custom exercises and 
 
 ## Account and end-to-end encrypted sync
 
-The account is optional. Open **More › Account**.
+The account is optional. Open **Settings › Account & Sync › Account** (up to version 1.0.2: **More › Account**).
 
 1. Choose **Create Account** and enter your e-mail address and a password of at least 8 characters.
 2. The app shows your **recovery key**. Copy it into a password manager or another safe place and confirm with **I Have Saved It**.
@@ -21,7 +21,7 @@ Sync runs a few seconds after a change, when the app comes to the foreground, an
 
 ### Sync problems
 
-From version 1.0.1, a short notice appears at the top of the app when an automatic sync runs into a problem. **More › Account** lists the problems with what to do: confirm or keep held removals, records this iPhone could not read, and changes that were replaced by a newer version from another device. The Account screen also shows the date of the last sync.
+From version 1.0.1, a short notice appears at the top of the app when an automatic sync runs into a problem. **Settings › Account & Sync › Account** (up to version 1.0.2: **More › Account**) lists the problems with what to do: confirm or keep held removals, records this iPhone could not read, and changes that were replaced by a newer version from another device. The Account screen also shows the date of the last sync.
 
 ### Password and recovery
 
@@ -38,21 +38,21 @@ If you forgot the password, choose **Forgot Password?**:
 
 ## AI connector
 
-From version 1.0.1, signed-in users can let an AI assistant such as Claude work with their training under **More › Account › AI Connector**. The connector is off by default.
+From version 1.0.1, signed-in users can let an AI assistant such as Claude work with their training under **Settings › AI Assistants › AI Connector…** (up to version 1.0.2: **More › Account › AI Connector**). The connector is off by default.
 
 1. Sync the account once, then tap **Turn On…** and confirm.
 2. Choose the **Access**: **View Only** lets the assistant read your training. **View and Edit** also lets it create and change workouts, programs, own exercises, gyms, measurements and settings.
 3. Tap **Copy Address** and add the address as a connector in the assistant.
 4. When the assistant asks for it, tap **Show Connection Code** and enter the code there. A code is valid once, for 10 minutes.
 
-**Connected Assistants** lists each assistant with the time it was last used. **Disconnect** removes one of them. **Turn Off AI Connector…** ends every assistant's access at once.
+**Connected Assistants** lists each assistant with the time it was last used. **Disconnect…** removes one of them; from version 1.0.3 it asks first. **Turn Off AI Connector…** ends every assistant's access at once.
 
 !!! warning "What changes while the connector is on"
     To answer an assistant, the sync server must be able to read your records. Turning the connector on gives the server a key for your account. While the connector is on, the server can decrypt your records when a connected assistant asks and passes the requested data to it. The assistant's provider processes what it receives under its own privacy policy. Turning the connector off, deleting or resetting the account deletes the server's key. While the connector is off, the server cannot read your data. See the [privacy policy](https://cblum.ch/en/projects/moremuscle/privacy/).
 
 ## Export
 
-**More › Data Export** has two modes:
+**Settings › Your Data › Data Export** (up to version 1.0.2: **More › Data Export**) has two modes:
 
 - **Quick**: all sets of your finished workouts in a period, one row per set, as a CSV file for a spreadsheet.
 - **Detailed**: choose the kinds of data (workouts and sets, programs, body weight, body fat, body measurements, steps, gyms, custom exercises, settings), a period and the format. CSV writes one file per kind of data, JSON writes one file with everything chosen. The period applies to workouts and body data. Programs, gyms, custom exercises and settings are always exported in full.
@@ -61,9 +61,9 @@ Files open in the share sheet. Weights are in kilograms and lengths in centimetr
 
 ## Deletion
 
-**More › Delete Account and Data** deletes one kind of data or everything. Deleting everything removes workouts, the running workout, programs, gyms, body data, custom exercises and progress photos, and asks twice. Your settings stay. Deleting cannot be undone. When you are signed in, the data is also deleted from the server and from your other devices at the next sync. Export what you want to keep first.
+**Settings › Your Data › Delete Data…** (up to version 1.0.2: **More › Delete Account and Data**) deletes one kind of data or everything. Deleting everything removes workouts, the running workout, programs, gyms, body data, custom exercises and progress photos, and asks twice. Your settings stay. Deleting cannot be undone. When you are signed in, the data is also deleted from the server and from your other devices at the next sync. Export what you want to keep first.
 
-Deleting the account is a separate step under **Account › Delete Account…**.
+Deleting the account is a separate step under **Account › Delete Account…** (Settings › Account & Sync › Account).
 
 ## Apple Health
 

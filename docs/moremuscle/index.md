@@ -14,7 +14,7 @@ This guide describes the current implementation, version 1.0.1. Version 1.0 is o
 
 ## Before you start
 
-At first launch the app shows a safety notice in full screen. Read it and confirm it with **I understand**. If the text of the notice changes in a later version, the app asks again. You can read it at any time under **More › About Muscle Monitor**.
+At first launch the app shows a safety notice in full screen. Read it and confirm it with **I understand**. If the text of the notice changes in a later version, the app asks again. You can read it at any time under **Settings › About › Use at Your Own Risk** (up to version 1.0.2: **More › About Muscle Monitor**).
 
 !!! warning "No medical advice, train at your own risk"
     Muscle Monitor is a training log. It is not a medical device and not a coach, and it gives no medical, therapeutic or training advice. Programs, exercise suggestions, estimated maximums and levels are calculated from general rules and your entries. They do not take your health, injuries or medication into account and can be wrong. The 3D demonstrations and exercise texts are illustrations and do not replace instruction by a qualified person.
@@ -30,7 +30,9 @@ At first launch the app shows a safety notice in full screen. Read it and confir
 3. Tap **Finish** and then **Finish and save**. The workout appears in the workout library, the Overview and Levels.
 4. Tap **+** and **Log Weight** once, so that Levels can compare your lifts with your body weight.
 
-The tabs are **Overview**, **Training**, **+** (shortcuts), **Levels** and **More**. The + button opens a sheet and leaves you on the tab you were on.
+The tabs are **Overview**, **Training**, **+** (shortcuts), **Levels** and **Settings**. The + button opens a sheet and leaves you on the tab you were on.
+
+From version 1.0.3 the last tab is called **Settings** (gear symbol). Up to version 1.0.2 it is called **More**: where this guide says **Settings › …**, use **More › …** in those versions. Paths that changed in other ways are named with both versions.
 
 Read [Features](features.md), [Account, sync and data](account-and-data.md), [Feedback](feedback.md) and the [Changelog](changelog.md).
 

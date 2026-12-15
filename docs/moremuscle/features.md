@@ -30,7 +30,7 @@ Further down are body weight, body measurements, body fat, volume per muscle gro
 
 **Apple Health:** the Apple Health card can read body weight and steps after you allow it. Muscle Monitor writes nothing to Health. A value read from Health becomes your own entry if you change it, and Health no longer updates it. If no values arrive, check the access in the Health app under Profile › Privacy › Apps › Muscle Monitor.
 
-Sections you do not want to see can be switched off under **More › Data Visibility** or **More › Feature Settings › Overview**. Hidden data stays saved, is exported and synced, and is still used for calculations.
+Sections you do not want to see can be switched off under **Settings › Feature Settings › Data Visibility** (up to version 1.0.2: **More › Data Visibility**) or **Settings › Feature Settings › Overview**. Hidden data stays saved, is exported and synced, and is still used for calculations.
 
 ## Training and programs
 
@@ -76,7 +76,7 @@ A cycle is the list of days in the program, done once. The program ends after th
 
 ### Gyms
 
-Add gyms with their equipment and weights from the Training menu. Programs, generated plans and exercise swaps then suggest only exercises you can do there. Bodyweight exercises are always possible. The default gym is set under **More › Feature Settings › Training**.
+Add gyms with their equipment and weights from the Training menu. Programs, generated plans and exercise swaps then suggest only exercises you can do there. Bodyweight exercises are always possible. The default gym is set under **Settings › Feature Settings › Training**.
 
 ## The running workout
 
@@ -132,7 +132,7 @@ Drop sets and myo-reps appear under the set they belong to and follow it without
 
 ### Rest timer
 
-The rest timer starts by itself after each ticked-off set, unless you turn off **Start rest timer after each set**. Default rest and rest after warm-up sets are set in the workout options or under **More › Feature Settings › Training**. An exercise can have its own rest time in a program or in the workout. Supersets alternate between their exercises without rest in between. The timer keeps running while the workout is minimised. If the rest ends while Muscle Monitor is in the background, a notification tells you it is time for the next set, provided you allowed notifications.
+The rest timer starts by itself after each ticked-off set, unless you turn off **Start rest timer after each set**. Default rest and rest after warm-up sets are set in the workout options or under **Settings › Feature Settings › Training**. An exercise can have its own rest time in a program or in the workout. Supersets alternate between their exercises without rest in between. The timer keeps running while the workout is minimised. If the rest ends while Muscle Monitor is in the background, a notification tells you it is time for the next set, provided you allowed notifications.
 
 ### Calculators and swaps
 
@@ -177,7 +177,7 @@ If the Muscle Monitor app is installed on your paired Apple Watch, the iPhone se
 </div>
 </div>
 
-The library opens from the Training tab, from **+ › Learn**, from **More › Feature Settings › Exercises** and from pickers in programs and workouts. Search by English or German name and filter by muscle, equipment, category or the equipment of your gym. Program days, the program editor, pickers, Levels and the running workout show a picture of each exercise. Tap it to open the 3D demonstration.
+The library opens from the Training tab, from **+ › Learn**, from **Settings › Feature Settings › Exercises** and from pickers in programs and workouts. Search by English or German name and filter by muscle, equipment, category or the equipment of your gym. Program days, the program editor, pickers, Levels and the running workout show a picture of each exercise. Tap it to open the 3D demonstration.
 
 Every exercise has its own instructions in English and German: a summary, starting position, steps, tips and common mistakes.
 
@@ -219,9 +219,9 @@ The + button opens these shortcuts:
 - **Workout History**, **Up Next** (the next planned workout of the active program) and **Empty Workout**.
 - **New Program** and **Learn** (the exercise library).
 
-Choose which shortcuts appear under **More › Feature Settings › Shortcuts**.
+Choose which shortcuts appear under **Settings › Feature Settings › Shortcuts**.
 
-## More
+## Settings
 
 <div class="screenshot-guide" markdown="1">
 <div class="screenshot-guide__image" markdown="1">
@@ -231,16 +231,21 @@ Choose which shortcuts appear under **More › Feature Settings › Shortcuts**.
 </div>
 <div class="screenshot-guide__details" markdown="1">
 
-**About Muscle Monitor** shows the version and build, the full safety and liability notice, a privacy summary with a link to the privacy policy, feedback and development, What's New and the copyright.
+**About Muscle Monitor** (in the About section of Settings) shows the version and build, the full safety and liability notice, a privacy summary with a link to the privacy policy, feedback and development, What's New and the copyright.
 
 </div>
 </div>
 
-The More tab also has:
+From version 1.0.3 the Settings tab has these sections, in this order:
 
-- **Account** (see [Account, sync and data](account-and-data.md)).
 - **Units and Language**: kilograms or pounds, centimetres or inches. **Language** opens the app's page in the iOS Settings, where you choose English or German.
-- **Feature Settings**: which Overview sections appear, rest timer, first day of the week, default gym, shortcuts and exercises.
+- **Feature Settings**: which Overview sections appear, rest timer, first day of the week, default gym, shortcuts, exercises and **Data Visibility**.
 - **Appearance**: system, light or dark.
-- **Data Export**, **Data Visibility** and **Delete Account and Data**.
-- **User Guide** (this site), **Send Feedback**, **Planned and in Progress** (the public tracker) and **What's New**.
+- **Account & Sync**: **Account** (see [Account, sync and data](account-and-data.md)).
+- **AI Assistants**: **AI Connector…** (see [AI connector](account-and-data.md#ai-connector)).
+- **Your Data**: **Data Export** and **Delete Data…**.
+- **Help**: **User Guide** (this site).
+- **Feedback and Development**: **Send Feedback…**, **Planned and in Progress** (the public tracker) and **What's New**.
+- **About**: version and build, **Use at Your Own Risk**, **Privacy Policy**, **Website** and **About Muscle Monitor**.
+
+Up to version 1.0.2 the tab is called **More** and lists **Account**, **Units and Language**, **Feature Settings**, **Appearance**, **Data Export**, **Data Visibility**, **Delete Account and Data**, **User Guide**, **Send Feedback**, **Planned and in Progress**, **What's New** and **About Muscle Monitor**. The AI connector is under **More › Account › AI Connector** there.

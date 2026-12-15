@@ -1,6 +1,21 @@
 # Changelog
 
-The same changes are listed in More › What's New. These entries describe the current implementation and do not confirm App Store availability.
+The same changes are listed in Settings › Feedback and Development › What's New (up to version 1.0.2: More › What's New). These entries describe the current implementation and do not confirm App Store availability.
+
+## 1.0.3
+
+### New
+
+- **Settings tab.** The More tab is now called Settings and has a gear symbol. Your own settings come first, followed by account and sync, AI assistants, your data, help, feedback and About, where the version and build are shown.
+
+### Improved
+
+- **AI connector under Settings.** The AI connector is now under Settings › AI Assistants instead of Account. The screen shows first whether it is on, and disconnecting an assistant asks before it happens.
+- **Questions before deleting.** Deleting a program, a gym or a saved workout asks at the bottom of the screen, and buttons that ask first end in "…".
+
+### Fixed
+
+- **Planned and in progress.** Settings › Feedback and Development › Planned and in Progress shows this app's requests again after the label on the public tracker was renamed.
 
 ## 1.0.2
 

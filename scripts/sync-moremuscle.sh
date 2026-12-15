@@ -10,7 +10,7 @@ from pathlib import Path
 source, destination = map(Path, sys.argv[1:])
 releases = json.loads(source.read_text(encoding="utf-8"))["log"]
 headings = {"new": "New", "improved": "Improved", "better": "Improved", "fixed": "Fixed"}
-lines = ["# Changelog", "", "The same changes are listed in More › What's New. These entries describe the current implementation and do not confirm App Store availability.", ""]
+lines = ["# Changelog", "", "The same changes are listed in Settings › Feedback and Development › What's New (up to version 1.0.2: More › What's New). These entries describe the current implementation and do not confirm App Store availability.", ""]
 for release in releases:
     lines += [f"## {release['release']}", ""]
     unknown = {item["what"] for item in release["items"]} - set(headings)
