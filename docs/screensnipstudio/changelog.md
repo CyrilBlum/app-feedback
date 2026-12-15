@@ -2,6 +2,15 @@
 
 Generated from the app's canonical change history, also shown in the menu bar's What's New window. Entries describe implemented changes and do not announce distribution availability.
 
+## 1.1.2 (2026-12-14)
+
+### Improved
+
+- File name in the window title. An editor opened from a file now shows the file name in its title bar, and after Save As the name of the new file.
+- Settings in the standard Mac window. Settings now open in the standard macOS Settings window with ⌘, or from the menu bar. App menu › About Screen Snip Studio opens Settings › About.
+- Clearer About tab. Settings › About lists help, Send Feedback…, the planned work, What's New, the version, the usage notice, the privacy policy and the website in one place.
+- Menus named as in the other apps. ⌘Q is now called Hide Windows (it still keeps Screen Snip Studio in the menu bar), the Help menu offers Help, What's New and Send Feedback…, and Reset to Defaults for the tool keys asks before it replaces your keys. Headings and tool names such as Blur and Pixelate no longer use the & sign.
+
 ## 1.1.1 (2026-12-09)
 
 ### Improved

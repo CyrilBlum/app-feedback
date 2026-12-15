@@ -1,6 +1,6 @@
 # Feedback and development
 
-Open **Feedback & Development** from the menu bar or write to [apps@cblum.ch](mailto:apps@cblum.ch). Include the app version, the steps that led to the problem and the result you expected.
+Choose **Send Feedback…** in the menu bar menu or the Help menu (up to version 1.1.1: **Feedback & Development…** in the menu bar menu) or write to [apps@cblum.ch](mailto:apps@cblum.ch). Include the app version, the steps that led to the problem and the result you expected.
 
 The form accepts a message, an optional reply address and optional app, macOS and Mac-model details. It does not automatically attach screenshots or annotations. Read the message before sending and avoid personal content or credentials. A successful submission returns a ticket number. E-mail is available as a fallback.
 

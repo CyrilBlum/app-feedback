@@ -118,8 +118,8 @@ S3-compatible storage configuration is optional. Read [Projects, exports and pri
 
 </div>
 
-The menu bar offers **Walkthrough & Guide**, **What's New** and **Feedback & Development**. The walkthrough introduces capture and editing. Its reference manual explains tools and shortcuts.
+The menu bar offers **Walkthrough and User Guide**, **What's New** and **Send Feedback…** (up to version 1.1.1: **Walkthrough & User Guide…**, **What's New** and **Feedback & Development…**). From version 1.1.2 the Help menu has **Screen Snip Studio Help** (⌘?), **What's New in Screen Snip Studio** and **Send Feedback…**, and **Settings › About** collects help, feedback, the planned work, What's New, the version, the usage notice and the privacy policy. The walkthrough introduces capture and editing. Its reference manual explains tools and shortcuts.
 
 Copy sends the composed image to the clipboard. Save writes a flattened image in the selected format. Save Project keeps the original and layers. GIF export reveals annotations step by step. [Projects, exports and privacy](projects-and-sharing.md) explains how to choose between them.
 
-Screen Snip Studio stays in the menu bar after closing its windows. **Command+Q** closes a window or hides its Dock icon. Choose **Quit Screen Snip Studio** in the menu bar item to terminate the app. From version 1.1.1 quitting, logging out or restarting asks about every editor with unsaved markup.
+Screen Snip Studio stays in the menu bar after closing its windows. **Command+Q** closes a window or hides its Dock icon; from version 1.1.2 the menu item is called **Hide Windows**. Choose **Quit Screen Snip Studio** in the menu bar item to terminate the app. From version 1.1.1 quitting, logging out or restarting asks about every editor with unsaved markup.
