@@ -11,8 +11,8 @@ Pixel Porter for Mac is in the Mac App Store, in the same listing as the iPhone 
 | --- | --- |
 | Sidebar | Gallery, Sync & Backup, Pending Deletions, Server Bin and your albums |
 | Menu bar extra | Live sync status with progress, Sync Now or Stop Sync, Open Window, Settings…, Quit |
-| Sync menu | Start Sync, Rescan Only, Stop Sync |
-| Help menu | How Pixel Porter Works (the built-in guide), What's New, Send Feedback… |
+| Sync menu | Sync Now (⇧⌘R), Rescan Only (⌘R), Stop Sync. Up to Mac 1.0.2, Sync Now is called Start Sync. |
+| Help menu | From Mac 1.0.3: Pixel Porter Help (⌘?, the built-in guide), What's New in Pixel Porter, Send Feedback…. Up to Mac 1.0.2: How Pixel Porter Works, What's New, Send Feedback… |
 | Settings › General | Open at login, Dock icon, sync on Wi-Fi and Ethernet only, gallery options, camera models |
 
 ## Gallery
@@ -36,10 +36,10 @@ From Mac version 1.0.2:
 | --- | --- |
 | General | Open at login, Dock icon, sync on Wi-Fi and Ethernet only, Next Photo After Marking, On This Day, camera models |
 | Server | Local host, port, optional remote host and external port, user name, password, destination folder, Server Bin folder, Test Connection. HTTPS is on by default; self-signed certificates need an explicit toggle. From Mac 1.0.2, turning HTTPS off shows a warning |
-| Safety | Safety, liability and privacy notes, mirroring of local deletions, manual review, server changes, Server Bin retention, circuit breakers, checksum check before Free Up Space |
+| Safety | Safety, liability and privacy notes (from Mac 1.0.3 the liability notice Use at Your Own Risk is under About), mirroring of local deletions, manual review, server changes, Server Bin retention, circuit breakers, checksum check before Free Up Space |
 | Albums | Back up the album structure in the server manifest |
 | Diagnostics | Logs and transfer protocol, reset of the local sync database, wiping the remote backup (danger zone, asks first) |
-| About | Version, privacy policy; from Mac 1.0.2 also links to this guide and the product page |
+| About | Version, privacy policy; from Mac 1.0.2 also links to this guide and the product page. From Mac 1.0.3 it shows the version with its build number, Use at Your Own Risk (moved from Safety), the privacy policy and the website, and Pixel Porter › About Pixel Porter opens this tab |
 
 ## iCloud Photos and offloading
 

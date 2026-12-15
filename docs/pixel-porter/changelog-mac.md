@@ -1,6 +1,15 @@
 # Mac changelog
 
-All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New. iPhone versions: [changelog](changelog.md).
+All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New in Pixel Porter (up to Mac 1.0.2: Help › What's New). iPhone versions: [changelog](changelog.md).
+
+## 1.0.3 (2026-12-14)
+
+### Improved
+
+- **New About tab.** Settings › About now shows the version with its build number, Use at Your Own Risk (moved there from Safety), the privacy policy and the website. Pixel Porter › About Pixel Porter opens this tab. The Help menu lists Pixel Porter Help (⌘?), What's New in Pixel Porter and Send Feedback…. *(Settings)*
+- **Consistent wording.** Buttons and headings now say and instead of &, and buttons that ask before they act end with an ellipsis (…). Empty lists show a clear notice.
+- **Sync Now on ⇧⌘R.** Start Sync in the Sync menu is now called Sync Now and uses ⇧⌘R, so ⌘S stays free. Rescan Only keeps ⌘R.
+- **Confirmation before deleting.** Deleting, resetting and clearing the logs always ask first, in a dialog with a visible title. Clear Local Logs used to clear the log without asking.
 
 ## 1.0.2 (2026-12-09)
 

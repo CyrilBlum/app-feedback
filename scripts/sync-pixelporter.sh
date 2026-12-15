@@ -16,7 +16,7 @@ p = Path(sys.argv[1])
 lines = p.read_text(encoding="utf-8").split("\n")
 assert lines[0] == "# Changelog" and lines[2].startswith("All changes to Pixel Porter"), "unexpected render.py output"
 lines[0] = "# Mac changelog"
-lines[2] = "All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New. iPhone versions: [changelog](changelog.md)."
+lines[2] = "All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New in Pixel Porter (up to Mac 1.0.2: Help › What's New). iPhone versions: [changelog](changelog.md)."
 p.write_text("\n".join(lines), encoding="utf-8")
 PY
 echo "Updated docs/pixel-porter/changelog.md and changelog-mac.md"

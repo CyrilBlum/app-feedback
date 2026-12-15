@@ -184,7 +184,7 @@ All sections start collapsed and show their count. Tap a heading to open it; its
 
 </div>
 
-Further down: Gallery (Next Photo After Marking, On This Day), Bin retention (default 30 days), weekly sync and review reminders, camera-model filter, inbound server sync, diagnostic log export, guide, What's New, reset. From version 1.2.1, Settings › User Guide & Workflow also links to this guide and to the product page.
+Further down: Gallery (Next Photo After Marking, On This Day), Bin retention (default 30 days), weekly sync and review reminders, camera-model filter, inbound server sync, diagnostic log export, guide, What's New, reset. From version 1.2.1, Settings › User Guide & Workflow also links to this guide and to the product page. From version 1.2.2, Settings ends with **Help** (How Pixel Porter Works, Online Guide), **Feedback and Development** (Send Feedback…, Planned and in Progress, What's New) and **About** (version and build, Use at Your Own Risk, privacy policy, website).
 
 
 ## What's New
@@ -208,4 +208,4 @@ Further down: Gallery (Next Photo After Marking, On This Day), Bin retention (de
 
 </div>
 
-Settings › User Guide & Workflow › What's New lists every entry. After an update with new features, the sheet opens once and shows only those. The same data produces the [changelog](changelog.md).
+Settings › Feedback and Development › What's New (up to version 1.2.1: Settings › User Guide & Workflow › What's New) lists every entry. After an update with new features, the sheet opens once and shows only those. The same data produces the [changelog](changelog.md).
