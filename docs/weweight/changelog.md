@@ -2,6 +2,13 @@
 
 The same changes are listed in Settings › What's New. These entries describe implemented changes and do not confirm App Store availability.
 
+## 1.3.2 (2026-12-14)
+
+### Improved
+
+- **Tidier Settings.** Settings now ends with Your Data, Help, Feedback and Development, and a new About section with the version and build, Use at Your Own Risk, the privacy policy and the product page. Planned and in Progress opens the public list filtered to We Weight.
+- **Consistent wording.** Titles and buttons use title case, actions that ask first end in an ellipsis, and deleting several measurements or phases or replacing the goal history now asks with a dialog at the bottom of the screen.
+
 ## 1.3.1 (2026-12-09)
 
 ### New

@@ -6,9 +6,9 @@ Manual measurements and imported Health copies are kept locally. **Import Weight
 
 Imported measurements are read-only in We Weight. **Delete Imported Copies** asks for confirmation and removes the imported copies from We Weight, while keeping manual entries. It does not delete measurements from Health. Importing again can bring Health measurements back.
 
-Manual entries can be edited and deleted in **Weight data**, from version 1.3.1 also several at once with **Select**. Deletion asks for confirmation. A **Data storage** alert means saved data could not be read; the app preserves the unreadable data rather than silently replacing it. Keep the alert details when reporting the problem, without posting health information publicly.
+Manual entries can be edited and deleted in **Weight Data**, from version 1.3.1 also several at once with **Select**. Deletion asks for confirmation. A **Data storage** alert means saved data could not be read; the app preserves the unreadable data rather than silently replacing it. Keep the alert details when reporting the problem, without posting health information publicly.
 
-## Goal history CSV
+## Goal History CSV
 
 The main screen provides actions to import and download the goal history. Download a copy before replacing or deleting a plan. Import replaces the goal history when the file is valid; an invalid or empty file keeps the existing history and reports an error. Every row is checked first (header, real calendar dates, positive target weights), and **Replace goal history?** asks before the plan is replaced. A failed download is reported.
 
@@ -32,7 +32,7 @@ The weight CSV uses the header `Date,Weight (kg)` and ISO timestamps. The defaul
 
 ## Export and delete all data
 
-From version 1.3.1, **Settings › Your data** has two actions. **Export All Data** writes `weweight-measurements.csv` (every measurement with its source) and `weweight-phases.csv` (the goal phases) and opens the share sheet. The files are not encrypted, so store them where only you can read them. **Delete All Data** removes manual measurements, imported copies, goal phases and unsaved editor drafts from this iPhone after one confirmation. Data in Health, the GitHub connection and files exported earlier stay. Until the app is closed, shaking the iPhone offers to undo the deletion.
+From version 1.3.1, **Settings › Your Data** has two actions. **Export All Data** writes `weweight-measurements.csv` (every measurement with its source) and `weweight-phases.csv` (the goal phases) and opens the share sheet. The files are not encrypted, so store them where only you can read them. **Delete All Data** removes manual measurements, imported copies, goal phases and unsaved editor drafts from this iPhone after one confirmation. Data in Health, the GitHub connection and files exported earlier stay. Until the app is closed, shaking the iPhone offers to undo the deletion.
 
 ## Keeping copies and privacy
 

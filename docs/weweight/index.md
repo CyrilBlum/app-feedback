@@ -10,11 +10,11 @@ We Weight keeps a weight log and a plan of self-chosen bulk, cut and maintenance
 | Storage | Measurements and goal phases are stored locally. The GitHub token is stored in the iOS Keychain. |
 | Offline use | Local measurements, charts, goals and goal CSV files. GitHub actions and sending feedback need a connection. |
 
-This guide describes the current implementation. The App Store has version 1.3. Functions marked «from version 1.3.1» (Settings › Your data, Select, Shake to Undo) come with version 1.3.1. The build installed on your device may differ; see the [changelog](changelog.md). Screenshots show version 1.3.1, build 16, captured on 09.12.2026 with fictional data on an isolated iPhone simulator.
+This guide describes the current implementation. The App Store has version 1.3. Functions marked «from version 1.3.1» (Settings › Your Data, Select, Shake to Undo) come with version 1.3.1. The build installed on your device may differ; see the [changelog](changelog.md). Screenshots show version 1.3.1, build 16, captured on 09.12.2026 with fictional data on an isolated iPhone simulator.
 
 ## Getting started
 
-1. Open **Weight data**, then use **+** to add a measurement, or choose **Import Weight from Health** to read body-weight measurements after granting access.
+1. Open **Weight Data**, then use **+** to add a measurement, or choose **Import Weight from Health** to read body-weight measurements after granting access.
 2. On the main screen, choose a chart range or touch the chart to inspect a measurement.
 3. Open **View and edit goal history**, then **+** to create a phase with your own dates and target.
 4. Use the gear button for your data, optional repository exports, feedback and **What's New**. The **?** button opens help, which also links to this guide.

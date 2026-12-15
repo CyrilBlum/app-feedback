@@ -17,7 +17,7 @@ The screenshots show fictional demonstration data in We Weight 1.3.1 (16), captu
 | 1 | Settings | Open your data, repository settings, feedback and release notes. The ? button on the other side opens help. |
 | 2 | Summary | Latest measurement, trailing 7-day average and today’s target. No active phase means there is no target for today. |
 | 3 | Chart and range | Select the visible period with the range control. Touch the chart to inspect a measurement. Black marks are weights, orange is the average; goal phases have their own colours. |
-| 4 | Goal history | Open your saved phases to add, edit or delete a plan. |
+| 4 | Goal History | Open your saved phases to add, edit or delete a plan. |
 
 </div>
 </div>
@@ -27,7 +27,7 @@ The screenshots show fictional demonstration data in We Weight 1.3.1 (16), captu
 <div class="screenshot-guide" markdown="1">
 <div class="screenshot-guide__image" markdown="1">
 
-![Weight data with a fictional manual entry](img/measurements.webp){ width=260 }
+![Weight Data with a fictional manual entry](img/measurements.webp){ width=260 }
 
 </div>
 <div class="screenshot-guide__details" markdown="1">
@@ -42,12 +42,12 @@ The screenshots show fictional demonstration data in We Weight 1.3.1 (16), captu
 </div>
 </div>
 
-## Goal history
+## Goal History
 
 <div class="screenshot-guide" markdown="1">
 <div class="screenshot-guide__image" markdown="1">
 
-![Goal history containing fictional phases](img/goals.webp){ width=260 }
+![Goal History containing fictional phases](img/goals.webp){ width=260 }
 
 </div>
 <div class="screenshot-guide__details" markdown="1">
@@ -62,12 +62,12 @@ The screenshots show fictional demonstration data in We Weight 1.3.1 (16), captu
 
 ## Selecting several
 
-From version 1.3.1, Weight data and Goal history have **Select**. Imported Health copies cannot be selected; remove them with Delete Imported Copies.
+From version 1.3.1, Weight Data and Goal History have **Select**. Imported Health copies cannot be selected; remove them with Delete Imported Copies.
 
 <div class="screenshot-guide" markdown="1">
 <div class="screenshot-guide__image" markdown="1">
 
-![Goal history with two fictional phases selected](img/select.webp){ width=260 }
+![Goal History with two fictional phases selected](img/select.webp){ width=260 }
 
 </div>
 <div class="screenshot-guide__details" markdown="1">
@@ -108,24 +108,26 @@ The repository fields (owner, repository, fine-grained token, weight-file path) 
 <div class="screenshot-guide" markdown="1">
 <div class="screenshot-guide__image" markdown="1">
 
-![Settings with Your data, feedback and links](img/settings.webp){ width=260 }
+![Settings with Your Data, feedback and links](img/settings.webp){ width=260 }
 
 </div>
 <div class="screenshot-guide__details" markdown="1">
 
 | # | Element | Function |
 | --- | --- | --- |
-| 1 | Your data | From version 1.3.1: Export All Data and Delete All Data, see below. |
-| 2 | Send Feedback | Open the report form. Planned and in Progress opens the public tracker. |
+| 1 | Your Data | From version 1.3.1: Export All Data and Delete All Data, see below. |
+| 2 | Send Feedback… | Open the report form. Planned and in Progress opens the public tracker. From version 1.3.2 both are in the section Feedback and Development. |
 | 3 | What’s New | Read the release history. |
 | 4 | Links | Privacy policy, this guide and, from version 1.3.1, the product page. The health and liability notices follow below. |
 
 </div>
 </div>
 
+From version 1.3.2, Settings ends with the sections **Your Data**, **Help** (User Guide), **Feedback and Development** (Send Feedback…, Planned and in Progress, What's New) and **About**. About shows the version with its build number and opens **Use at Your Own Risk**, the **Privacy Policy** and the **Product Page**. The health notice stays under **Health and Responsible Use**. The screenshot above shows version 1.3.1.
+
 ## Exporting and deleting all data
 
-From version 1.3.1, **Settings › Your data › Export All Data** writes two CSV files, every measurement with its source and the goal phases, and opens the share sheet so you can save or send them. The files are not encrypted. **Delete All Data** removes manual measurements, imported copies, goal phases and unsaved editor drafts from this iPhone.
+From version 1.3.1, **Settings › Your Data › Export All Data** writes two CSV files, every measurement with its source and the goal phases, and opens the share sheet so you can save or send them. The files are not encrypted. **Delete All Data** removes manual measurements, imported copies, goal phases and unsaved editor drafts from this iPhone.
 
 <div class="screenshot-guide" markdown="1">
 <div class="screenshot-guide__image" markdown="1">
