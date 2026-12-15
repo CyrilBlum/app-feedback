@@ -60,4 +60,4 @@ Export the notebook as PDF or the current page as an image. Exports show their p
 
 ## Settings and help
 
-Settings controls Apple Pencil drawing, eraser behaviour, default paper and library selection. Help includes the feature overview, What's New and, from build 8, a link to this guide. About includes the usage notice and, from build 5, the complete offline privacy policy. Feedback offers optional message attachments and a link to current work. See [Feedback](feedback.md) for the pending service activation.
+Settings controls Apple Pencil drawing, eraser behaviour, default paper and library selection. From version 1.0.1, Settings ends with **Help** (the feature overview and a link to this guide), **Feedback and Development** (**Send Feedback…**, **Planned and in Progress** and **What's New**) and **About** (version with build, **Use at Your Own Risk**, the complete offline privacy policy and the Nifty Notes website). In version 1.0, What's New is under Help, the form is called **Notebook Feedback** and the notice **Usage Notice**. The feedback form offers optional message attachments. See [Feedback](feedback.md) for the pending service activation.

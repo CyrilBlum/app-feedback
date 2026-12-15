@@ -1,6 +1,6 @@
 # Feedback and development
 
-Write to [apps@cblum.ch](mailto:apps@cblum.ch) or use Settings, Feedback and Development. Reports in German are welcome. Explain what you tried, what happened and which build you used.
+Write to [apps@cblum.ch](mailto:apps@cblum.ch) or use **Settings › Feedback and Development › Send Feedback…** (version 1.0: **Notebook Feedback** in the same section). Reports in German are welcome. Explain what you tried, what happened and which build you used.
 
 The in-app form accepts a problem, suggestion or question. An e-mail address, selected screenshot and device details are optional. Device details are off initially and can be inspected before sending. No notebook is attached automatically. Selected images are re-encoded without original metadata; check the visible content for private information. Sending requires valid text and review consent. Errors keep the draft open.
 

@@ -2,6 +2,10 @@
 
 Entries describe the current development implementation. Availability depends on the build installed. Nifty Notes has not yet shipped on the App Store.
 
+## 1.0.1 (in development)
+
+- Settings now end with Help, Feedback and Development, and About, in that order. What’s New moved to Feedback and Development, one link shows what is planned and in progress, and About shows the version with its build and links the Nifty Notes website. Buttons that ask before they act end in “…”, and an empty recording list or search shows a clear notice.
+
 ## 1.0 (in development)
 
 - The app is now called Nifty Notes. Your notebooks, folders and settings stay where they are.
@@ -13,7 +17,7 @@ Entries describe the current development implementation. Availability depends on
 - Read the complete privacy policy in Settings, including notebook storage, optional feedback and retention. Editor navigation and colour selection scroll with larger text.
 - Unused imported images and PDFs are removed after a successful save when the notebook is reopened. Saved recording snapshots and undo history keep their media.
 - Saving, exports and library scans run in the background. Notebook moves update the open editor, and unavailable storage keeps unsaved edits open.
-- Open Notebook Feedback in Settings to write a message and preview optional screenshots and device details. Work in Progress opens the current Nifty Notes tracker list.
+- Open Send Feedback… in Settings to write a message and preview optional screenshots and device details. Planned and in Progress opens the Nifty Notes list in the tracker.
 - Choose the local or iCloud library in Settings without moving notebooks. Tabs retain undo, and larger text can scroll in the welcome screen.
 - Save or discard a recording when stopping it. Recording snapshots keep captured page content after later edits or deletion. Exports report unavailable images or PDFs, and improved saves preserve existing ink when writing fails.
 - You can cancel handwriting recognition. Late cancelled results cannot replace newer results, and unchanged pages keep their search index.
