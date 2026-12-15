@@ -1,12 +1,18 @@
 # Changelog
 
-The same changes are listed in the app under About › App Guide › What's New. Entries describe the app version shown; availability depends on the build installed.
+The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.5: About › App Guide › What's New). Entries describe the app version shown; availability depends on the build installed.
+
+## 1.5.1 (2026-12-14)
+
+### Changed
+
+- Settings reorganised. Settings now also hold Help (online guide, feature walkthrough, map legend), Feedback and Development (send feedback, the public list of planned work, What's New) and About, which also stays in the map menu. The account screen is called Account & Sync, with Sign In, Sign Out… and Sync Now. Settings close with Done, and after an update the What's New sheet closes with Continue.
 
 ## 1.5 (2026-12-08)
 
 ### Added
 
-- Rain radar and weather forecast. Map menu › Overlays › Rain radar shows the MeteoSwiss precipitation radar as a smooth layer on the map, from the last hour of measurements to six hours of forecast. Play it or drag the time bar at the bottom to see where the rain moves; snow shows in white. Map menu › Weather forecast, or the cloud button on a place's card, shows the local forecast of MeteoSwiss in Switzerland: the next days, an hourly chart with temperature, precipitation and its chance, wind, gusts and sunshine, and the current weather warnings.
+- Rain radar and weather forecast. Map menu › Overlays › Rain radar shows the MeteoSwiss precipitation radar on the map in the MeteoSwiss colours, with smooth outlines, from the last hour of measurements to six hours of forecast. Play it or drag the time bar at the bottom to see where the rain moves. Map menu › Weather forecast, or the cloud button on a place's card, shows the local forecast of MeteoSwiss in Switzerland: the next days, an hourly chart with temperature, precipitation and its chance, wind, gusts and sunshine, and the current weather warnings.
 - Mountain panorama. Map menu › Panorama, or the mountain button on a place's card, names the peaks you see: a drawing of the ridges around you, computed on the iPhone from the map's own elevation data up to 250 km away. Areas you have looked at are kept on the iPhone, so they open quickly and also work offline, like downloaded areas. Hold the iPhone up to follow the compass, or show the camera image behind the drawing and move it into place with a finger. Pinch to zoom in on small peaks, list the visible peaks and turn to one, fly from peak to peak or rise above the ground. Sun and moon paths show for any date and time, with rise and set times on the horizon and behind the mountains.
 - Select several pins. Tap «Select» in Saved Pins to pick several or all pins, move them into a folder, share them as one GPX file of waypoints for other apps, or delete them with one confirmation.
 
@@ -119,8 +125,8 @@ The same changes are listed in the app under About › App Guide › What's New.
 - Summit card after a climb. When you reach the top of a climb while navigating, a card shows the climb's figures: distance, elevation gain, average and maximum grade, time, average speed, VAM and, with sensors, average heart rate and power. (Navigation, Settings › Climb View)
 - Choose the navigation figures. Tap a figure in the navigation card to switch between arrival time, time and distance remaining, speed, average speed, elevation gain remaining, elevation, grade and more. Choose the figures of each pane in Settings › Navigation Display. (Navigation, Settings › Navigation Display)
 - Grade colours while navigating. The route line can show the grade colours of the climb view during any navigation, also to a place picked on the map. (Navigation)
-- Optional account with end-to-end encrypted backup. Back up your saved routes, pins and folders to a dedicated private server and synchronise them between devices. Everything is encrypted on your iPhone before transmission; the server cannot read your routes or places. (Settings › Account & Backup, Saved routes, Saved pins)
-- Password AutoFill for the account. When you register or sign in, iOS suggests a strong password and fills in saved credentials from Passwords or another password manager such as Proton Pass. (Settings › Account & Backup)
+- Optional account with end-to-end encrypted backup. Back up your saved routes, pins and folders to a dedicated private server and synchronise them between devices. Everything is encrypted on your iPhone before transmission; the server cannot read your routes or places. (Settings › Account & Sync, Saved routes, Saved pins)
+- Password AutoFill for the account. When you register or sign in, iOS suggests a strong password and fills in saved credentials from Passwords or another password manager such as Proton Pass. (Settings › Account & Sync)
 - Bluetooth sensors. Connect Bluetooth heart rate monitors and power meters, view live metrics in navigation and ride recording, and save them in GPX files. (Settings › Sensors, Navigation, Recording)
 - Saved pins. Long-press the map or tap a symbol on it, such as a peak, a landmark or a stop, and tap «Save Pin». Your pins stay on the map with their symbol and name, in the colour of their folder. Saved Pins in the map menu lists them in the same folders as your routes. (Map, Map menu › Saved pins)
 - Cycle route details. Tap a cycle route to see its name and number. The route is then shown with red dots and its elevation profile, which you can scrub like any route. Swiss routes open their SchweizMobil page, other routes in Europe their entry in Waymarked Trails. Route numbers are shown on the lines. (Map, Cycle routes)
@@ -141,13 +147,13 @@ The same changes are listed in the app under About › App Guide › What's New.
 - Go to a place. Press and hold a place on the map, or pick a search result, and tap «Route»: Cycloputer proposes routes from your position, with alternatives to pick. Drag the line to reshape it (a waypoint appears where you let go), then start navigating. The route is only saved when you tap Save; off the route a new one is calculated. (Main map)
 - Navigation on the Lock Screen. During navigation a Live Activity shows the next turn, its distance, the remaining distance and the arrival time on the Lock Screen and in the Dynamic Island. (Navigation)
 - Battery saver. A black map with only roads, street names and your route, which uses less power on iPhones with an OLED display. (Settings › General › Display, Map menu › Map style)
-- Feedback and development. A short form for problems, suggestions and questions that goes straight to the developer and answers with a ticket number (an e-mail stays possible), and a link to the public list of planned and ongoing work. (About › Feedback & Development)
-- What's New. This list of changes. After an update with new features, it opens once and shows only those. (About › App Guide)
+- Feedback and development. A short form for problems, suggestions and questions that goes straight to the developer and answers with a ticket number (an e-mail stays possible), and a link to the public list of planned and ongoing work. (Settings › Feedback and Development)
+- What's New. This list of changes. After an update with new features, it opens once and shows only those. (Settings › Feedback and Development › What's New)
 
 ### Changed
 
 - Taller map menu. The map menu (top right) now uses most of the screen height, so Settings, About and the map options are reachable without scrolling. (Map menu)
-- Copied recovery key is confirmed. After copying the recovery key, a message confirms that it is in the clipboard. (Settings › Account & Backup)
+- Copied recovery key is confirmed. After copying the recovery key, a message confirms that it is in the clipboard. (Settings › Account & Sync)
 - Stop button while recording. While a ride is recorded, the record button at the top becomes a stop button, also during navigation. (Map)
 - Map coverage for Europe. The topographic map now covers all of Europe with hillshading, contour lines and cycle routes. Lake depths and offline packages remain focused on Switzerland. (Map, Search)
 - New app icon and position arrow. A new app icon: a red arrow on a contour map. Your position on the map uses the same arrow and points in your direction of travel. Before the first movement it shows as a red dot. (Home screen, Map)
@@ -160,7 +166,7 @@ The same changes are listed in the app under About › App Guide › What's New.
 - Faster route preview. Simulating a route now starts at 300 km/h, so the preview is over quickly. The slider below changes the speed. (Route card › Simulate)
 - Search remembers your choices. The search opens again with the category, radius and other settings you used last, until the app is closed. It closes with ✕, can be lowered to half height so the map with the hits stays visible, says so when nothing is found, and moves the map to the hits when none of them is in view. (Search)
 - Cancelling a drawn route asks first. Cancel in the route builder now asks before it throws away a route with two or more points. (Route builder)
-- New welcome screens. The introduction shown at first launch now presents the app as it is today: map, route planning, navigation, riding and use without network. It also explains that routes are calculated on your iPhone when offline routing is installed. (First launch; About › App Guide)
+- New welcome screens. The introduction shown at first launch now presents the app as it is today: map, route planning, navigation, riding and use without network. It also explains that routes are calculated on your iPhone when offline routing is installed. (First launch; Settings › Help)
 - Drag the route and see it follow. While planning, put your finger on the route line and drag it: the route is recalculated through your finger as you move, so you see the new course before letting go. Where you release it, a new waypoint appears, already selected so you can delete it with the red button. (Route builder, proposed routes)
 - Riding time follows the terrain. Riding and arrival times now count climbs and descents from the elevation profile: by bicycle at constant pedalling effort, by speed pedelec with motor help on climbs, hikes by the DIN 33466 hiking rule. Hiking and car routes have their own speeds (Settings › Riding time estimate, defaults 4 and 50 km/h) instead of the bicycle speed. (Route card, navigation, Settings)
 - Turn instructions at the top. During navigation the next turn is shown at the top of the screen; remaining distance, arrival time and the controls stay at the bottom. (Navigation)
@@ -189,7 +195,7 @@ The same changes are listed in the app under About › App Guide › What's New.
 - No leftover climb card. After a navigation ends, no «Live climb» card or test route name («Furka») is left at the bottom; the badge appears only while you are on a climb. (Navigation, simulation)
 - Riding time instead of «ETA». The route card shows the estimated riding time («44 min»); in German it was wrongly labelled «Ankunft». (Route card)
 - Elevation profile to the end. The elevation profile now reaches the right edge; the crosshair on the map disappears when you lift your finger. (Route card)
-- Account synchronisation and keyboard handling. Synchronised folders retain their identifier reliably across devices, remote removals show a notice, and account forms can be dismissed smoothly on compact screens. (Settings › Account & Backup)
+- Account synchronisation and keyboard handling. Synchronised folders retain their identifier reliably across devices, remote removals show a notice, and account forms can be dismissed smoothly on compact screens. (Settings › Account & Sync)
 
 ## 1.0 (2026-11-04)
 

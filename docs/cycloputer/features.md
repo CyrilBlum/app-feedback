@@ -36,7 +36,7 @@ The numbered images are actual app screenshots from build 50, captured on a new 
 
 The map menu contains Map style and Overlays. Bicycle emphasises the cycle network and terrain. Car uses a road-map style. Appearance can be Bright, Dark or Auto, which follows the iPhone's appearance. Changing the map type also resets the default route overlays. Battery saver shows a black map with only roads, names and your route.
 
-Overlays control cycle routes, hiking routes, public transport stops and points of interest. Railway and tram lines remain part of the base map. About › App Guide › Map Legend explains the symbols for the selected style. Map data & licences is available from the map menu and the map's information control.
+Overlays control cycle routes, hiking routes, public transport stops and points of interest. Railway and tram lines remain part of the base map. Settings › Help › Map Legend (up to version 1.5: About › App Guide › Map Legend) explains the symbols for the selected style. Map data & licences is available from the map menu and the map's information control.
 
 The position control cycles the map's follow mode. The compass returns the map to north.
 
@@ -271,4 +271,4 @@ Settings › General offers metric or imperial units, the speeds for the riding 
 
 Settings › Sensors connects compatible Bluetooth heart rate, power and cadence sensors. Values appear during navigation and recording and can be included in recorded GPX files, encrypted account backups and shared exports. Cycloputer does not read Apple Health data.
 
-About contains Show Feature Walkthrough, Map Legend, What's New, Feedback & Development, contact and privacy information, and the safety and liability notice.
+From version 1.5.1, Settings › Help contains the online guide, Show Feature Walkthrough and Map Legend, and Settings › Feedback and Development contains Send Feedback…, Planned and in Progress and What's New. About (in Settings and in the map menu) contains contact and privacy information, the safety and liability notice and the version. Up to version 1.5, About contains Show Feature Walkthrough, Map Legend, What's New, Feedback & Development, contact and privacy information, and the safety and liability notice.

@@ -12,7 +12,7 @@ source, destination = map(Path, sys.argv[1:])
 releases = json.loads(source.read_text(encoding="utf-8"))["releases"]
 releases.sort(key=lambda release: tuple(map(int, release["app_version"].split("."))), reverse=True)
 labels = {"added": "Added", "changed": "Changed", "fixed": "Fixed"}
-out = ["# Changelog", "", "The same changes are listed in the app under About › App Guide › What's New. Entries describe the app version shown; availability depends on the build installed.", ""]
+out = ["# Changelog", "", "The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.5: About › App Guide › What's New). Entries describe the app version shown; availability depends on the build installed.", ""]
 # The docs site is English only; the app shows its German texts itself.
 for release in releases:
     out += [f"## {release['app_version']} ({release['date']})", ""]
