@@ -24,7 +24,7 @@ In Projects, create a hierarchy or drag a project to change its parent. A projec
 
 ## Backup and import
 
-Open **Settings › Data › Export Backup (JSON)…** to save projects, tag categories, tags and entries. The file is readable JSON and is not encrypted. Keep it in a protected location. **Export All Entries (CSV)…** provides a separate report of time entries.
+Open **Settings › Your Data › Export Backup (JSON)…** (up to version 1.0: **Settings › Data**) to save projects, tag categories, tags and entries. The file is readable JSON and is not encrypted. Keep it in a protected location. **Export All Entries (CSV)…** provides a separate report of time entries.
 
 **Import Backup (JSON)…** adds missing records by their identifiers and leaves existing records unchanged. It does not roll newer edits back to the backup's state. Running timers from an old backup are not restarted.
 
@@ -32,6 +32,6 @@ Open **Settings › Data › Export Backup (JSON)…** to save projects, tag cat
 
 ## Scripts and agents
 
-**Settings › General › Scripts and agents › Local API on this Mac** is off by default. When enabled, authorised local scripts can list projects, create sub-projects, start or stop timers and add completed entries. This can modify time records. Enable it only when you intend to use a local integration. Requests from web pages are refused. The companion command is called `ttt` where it has been installed separately.
+**Settings › Account & Sync › AI Assistants › Local API on This Mac** (up to version 1.0: **Settings › General › Scripts and agents**) is off by default. When enabled, authorised local scripts can list projects, create sub-projects, start or stop timers and add completed entries. This can modify time records. Enable it only when you intend to use a local integration. Requests from web pages are refused. The companion command is called `ttt` where it has been installed separately.
 
 Account setup, sync, sign-out and deletion work through **Settings › Account & Sync**. See [Calendars, sync and data](data-and-sync.md).

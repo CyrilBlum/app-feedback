@@ -120,4 +120,4 @@ Use **Tools › Calendars** to add subscriptions and review events. [Calendars, 
 
 ## Help and updates
 
-The first-launch welcome contains help. **Tools › Help** remains available later. **What's New** lists changes and opens once after an update with new features. **About** contains the use notice and privacy link. **Feedback** offers the message form and the public tracker. See [feedback and development](feedback.md).
+The first-launch welcome contains help. From iPhone version 1.4.1, Help, Feedback and Development (**Send Feedback…**, **Planned and in Progress**, **What's New**) and About (**Use at Your Own Risk**, privacy policy) are sections of **Settings**, the last row of the sidebar. Up to version 1.4 they are the sidebar rows **Help**, **What's New**, **Feedback** and **About**. **What's New** lists changes and opens once after an update with new features. The feedback form and the public tracker are described in [feedback and development](feedback.md).

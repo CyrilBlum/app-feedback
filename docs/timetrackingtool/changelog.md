@@ -2,10 +2,19 @@
 
 Generated from the iPhone app's release notes, also shown under Tools › What's New. Entries describe implemented changes and do not confirm App Store availability. Mac-specific features are documented separately in the Mac workflow.
 
+## 1.4.1 (2026-12-14)
+
+### Improved
+
+- AI Connector has its own screen. The optional AI connector moved from Account & Sync to its own screen under Settings › AI Assistants. Turn On… and Turn Off AI Connector… (before: Unlock and Lock AI Connector) now ask before they act, and the screen shows whether you last turned the connector on or off from this device. It says what a connected assistant can do with your account, shows the address to add in Claude or in a local client such as opencode, with Copy Address, and explains how to end an assistant's access. The server address and Stay unlocked on the server are under Advanced. (Settings › AI Assistants › AI Connector…)
+- Help, feedback and About in Settings. The sidebar now ends with Settings. Help, Send Feedback…, Planned and in Progress, What's New and About moved into Settings, after Account & Sync and AI Assistants, in the same order as in the other apps of the developer. About shows the version with its build number, and the risk notice opens from Use at Your Own Risk. (Settings)
+- Clearer recovery key button. The button below a new recovery key now reads I Have Saved It, and the account fields show their names inside the field. (Settings › Account & Sync)
+
 ## 1.4 (2026-11-12)
 
 ### New
 
+- Mark overlapping entries as OK. Each overlap under Potential Conflicts now has a Mark as OK button. Overlaps you mark move to a collapsed Approved Overlaps section at the top of Entries, where you can still open and edit both entries or take the mark back with Not OK. Their entries no longer show the orange conflict marker. The marks are kept on this iPhone only. (Entries › Potential Conflicts › Mark as OK)
 - Clever Calendar calendars. If Clever Calendar is on the same device and its setting Share With Time Tracking Tool is on, its own calendars (your account, calendars on that device and subscriptions) appear next to your other calendars in Time Tracking Tool, labelled Clever Calendar. You can show them in the calendar views, assign them to projects, track their events and log them automatically like any other calendar. Clever Calendar hands over the events of the last 60 and the next 14 days and updates them while it runs. The copy stays on the device. (Calendars, after turning on Settings › Time Tracking Tool in Clever Calendar)
 - AI connector: optionally stay unlocked. If you use the optional AI connector, you can now choose Stay Unlocked on the Server (iOS 26 and later, off by default). The server then keeps your account key on its disk, so Claude can reach your time tracking data after server restarts and without the 12-hour idle lock. While it does, the server can read all your data, so your data is no longer end-to-end encrypted towards it. Lock AI Connector, or turning the option off, removes the server's copy. The connector's tools are now named ttt_…, like those of Clever Calendar and Rapid Reminders, and only Claude can connect. (Settings › Account & Sync › AI Connector)
 - Reminder for work days with little tracked time. When a weekday has less than 20 % of your work day tracked, or nothing at all, a notification at 09:00 on the next weekday asks you to add what you did. It is on by default and can be turned off in Settings. (Settings › Reminders)
@@ -19,6 +28,7 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 
 ### Improved
 
+- Sub-projects fold under their parent. In New Entry and Edit Entry, sub-projects are now listed under their parent and open with the arrow next to it, instead of one long list of full paths. A closed parent shows how many of its sub-projects are selected, and parents of selected projects open by themselves. In Settings, the default projects menu shows sub-projects as submenus. (New Entry › Projects / Areas)
 - Apple Calendar is now Calendar. Browse Apple Calendar is now Browse Calendar, because the view also shows the calendars Clever Calendar shares. (Calendars › Browse Calendar)
 - New calendars shown, quick calendar ticks. Every calendar is now shown unless you hide it, so calendars you add later, such as those from Clever Calendar, appear by themselves. A new button with ticks next to the calendar view (and in the Mac's Week next to Show Calendar) shows how many calendars are shown and opens a list grouped by account: tick or untick single calendars, or a whole account at once, or use Show All and Hide All. Calendars you had hidden stay hidden. (Calendars, tick button)
 - Stronger account passwords. New account passwords need an estimated strength of at least 128 bits, shown live as you type. “Generate Passphrase” creates ten random words (about 129 bits) and copies them for two minutes only. The shorter strong passwords the system suggests are not enough. If your current password is weaker, the account screen suggests a change; nothing stops working. A password change now keeps this device signed in, also when the connection drops at the wrong moment. (Settings › Account & Sync)
@@ -31,6 +41,9 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 
 ### Fixed
 
+- Account & Sync row in Settings. The Account & Sync row in Settings showed only its icon and the sync status in a box several times too tall. It now shows its title on one normal row again. (Settings › Sync)
+- Load Sample Data removed. Settings no longer offers Load Sample Data. In test builds it added sample projects, tags and entries to your own data and synced them to your other devices, without a way back. (Settings)
+- New Activity control opens the app. Tapping the New Activity control in Control Center now opens Time Tracking Tool with the New Activity form. Before, the tap did nothing. (Control Center › New Activity)
 - Safer sync and saved changes. Stopped timers remain stopped when another device edits them. A first sync asks before replacing different local copies. Damaged sync history is kept, failed saves are reported, and the online user guide is linked from About.
 - Calmer sync status while offline. No connection, a restarting server or a short rate limit no longer shows as a sync failure. The status says that changes are kept and sent automatically, and the next sync sends them. (Settings › Account & Sync)
 - Reminders only for days you used the app. The reminder for work days with little tracked time no longer speaks about days before the app was first used. The system asks for permission to send notifications only once you have tracked something, not on the first screen. (Settings › Reminders)

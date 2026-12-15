@@ -1,6 +1,6 @@
 # Feedback and development
 
-For a problem, question or feature request, use **Tools › Feedback** on iPhone or **Send Feedback…** on Mac. You can also write to [apps@cblum.ch](mailto:apps@cblum.ch). Describe what you did, what you expected and what happened. Include the app version and platform.
+For a problem, question or feature request, use **Settings › Feedback and Development › Send Feedback…** on iPhone (up to version 1.4: **Tools › Feedback**) or **Send Feedback…** on Mac. You can also write to [apps@cblum.ch](mailto:apps@cblum.ch). Describe what you did, what you expected and what happened. Include the app version and platform.
 
 The form accepts a message, optional reply address and optional version/device information. It returns a ticket number. Do not add private entries, calendar subscription URLs or credentials to the message.
 
