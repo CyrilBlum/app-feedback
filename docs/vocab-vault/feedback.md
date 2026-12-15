@@ -1,6 +1,6 @@
 # Feedback and development
 
-Open **Settings › Feedback & Development › Send Feedback** to report a problem or suggest a change. You can also write to [apps@cblum.ch](mailto:apps@cblum.ch). Include the app version, the steps that led to the problem and the result you expected.
+Open **Settings › Feedback and Development › Send Feedback…** (up to version 1.1.1: **Settings › Feedback & Development › Send Feedback**) to report a problem or suggest a change. You can also write to [apps@cblum.ch](mailto:apps@cblum.ch). Include the app version, the steps that led to the problem and the result you expected.
 
 The form accepts your message, an optional reply address and optional version/device details. Vocabulary and learning progress are excluded from the automatic details. Review your message before sending and avoid adding personal material. A successful submission returns a ticket number. E-mail is available as a fallback.
 

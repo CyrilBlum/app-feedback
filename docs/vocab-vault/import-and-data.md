@@ -21,7 +21,7 @@ A draft is not a saved vocabulary entry until imported. A temporary unsaved sess
 
 ## CSV transfer
 
-Open **Settings › Data & Backup › Export Vocabulary to CSV** and choose a destination. The CSV contains native and foreign text, score and an example sentence. The file is readable, so protect it if the vocabulary contains private material.
+Open **Settings › Your Data › Export Vocabulary to CSV…** (up to version 1.1.1: **Settings › Data & Backup › Export Vocabulary to CSV**) and choose a destination. The CSV contains native and foreign text, score and an example sentence. The file is readable, so protect it if the vocabulary contains private material.
 
 **Import Vocabulary from CSV** reads word pairs from the first two columns. It accepts comma-separated rows with quoted fields and skips a native/foreign header. For example:
 
@@ -39,7 +39,7 @@ CSV is a transfer format for pairs. Import does not restore scores, scheduling, 
 
 ## All data
 
-From version 1.1.1, **Settings › All Data** has two actions.
+From version 1.1.1, **Settings › All Data** (from version 1.1.2: **Settings › Your Data**) has two actions.
 
 **Export All Data (JSON)** saves one JSON file with every word and its languages, tags, examples and learning progress, plus XP, streaks and achievements. Choose a destination. Vocab Vault does not encrypt the file. Importing it with **Import Vocabulary (CSV or JSON)** adds the words that are not in the library yet. XP and streaks are not restored.
 
