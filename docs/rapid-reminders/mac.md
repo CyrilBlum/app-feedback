@@ -38,15 +38,15 @@ Flag a reminder or give it a low, medium or high priority in the inspector or th
 | ⌥⌘0 to ⌥⌘3 | Priority None, Low, Medium, High |
 | ⌃⌘H | Hide the reminder (⌥⌘H stays the system's Hide Others) |
 | ⇧⌘E | Show List Info |
-| ⌘R | Sync Now |
+| ⇧⌘R | Sync Now (up to Mac 1.3: ⌘R) |
 | ⌘⌫ | Delete |
 
-The **List** menu also has Sections & Tags, Share, Calendar Feed, Leave List and Delete List. The **File** menu has Import from Apple Reminders and Export or Delete All Data. The **Account** menu signs in, registers or opens the account, including Recently Deleted, Device Tokens, Invite Code and Apple Reminders Access. The **Help** menu has What's New, the usage notice and privacy policy, and Feedback and Development.
+The **List** menu also has Sections & Tags, Share, Calendar Feed, Leave List and Delete List. The **File** menu has Import from Apple Reminders and Export or Delete All Data. The **Account** menu signs in, registers or opens the account, including Recently Deleted, Device Tokens, Invite Code and Apple Reminders Access. From Mac 1.4 the **Help** menu has Rapid Reminders Help, What's New in Rapid Reminders, Send Feedback… and Planned and in Progress; Settings has the tabs General, Account & Sync, Your Data and About, and Rapid Reminders › About opens the About tab with the usage notice and privacy policy. Up to Mac 1.3 the Help menu has What's New, the usage notice and privacy policy, and Feedback and Development.
 
 The Dock icon shows the number of overdue reminders. Widgets for the Mac desktop (Today, Scheduled and List, up to extra large) and the controls New Reminder and Open Today (Control Center and menu bar, from macOS 26) work as on the iPhone; see [Features](features.md#app-icon-widgets-and-apple-watch).
 
 ## Scripts and agents
 
-**Settings › Scripts and Agents** turns on a local interface on this Mac. Scripts and AI agents on the same Mac can then read and change your lists, reminders, sections, tags and shares with a token. It is off by default and listens only on the Mac itself; it refuses requests from web pages. Changes made through it are synced like changes made in the window.
+**Settings › Account & Sync › Local API on This Mac** (up to Mac 1.3: **Settings › Scripts and Agents**) turns on a local interface on this Mac. Scripts and AI agents on the same Mac can then read and change your lists, reminders, sections, tags and shares with a token. It is off by default and listens only on the Mac itself; it refuses requests from web pages. Changes made through it are synced like changes made in the window.
 
 Anyone with the token can change your lists, so do not share it. **Reset Token…** makes a new one; scripts that use the old token stop working.

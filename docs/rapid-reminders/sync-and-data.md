@@ -4,7 +4,7 @@
 
 Without an account, lists and reminders are stored locally in the app. The app reads Apple Reminders only when you use [Import from Apple Reminders](features.md#import-from-apple-reminders). Removing the app's local data can lose your lists, so keep separate copies of information you need.
 
-Use the account button on the main screen to **Create Account** or **Sign In**. Registration requires email activation. Signing in can upload existing local lists and reminders as well as fetch the account's server data. Review what is on the device before signing into an account. Sign in with the same account on the iPhone and the Mac to keep both in sync.
+Use **Settings › Account & Sync › Sign In…** (up to version 1.3: the account button on the main screen) to **Create Account** or **Sign In**. Registration requires email activation. Signing in can upload existing local lists and reminders as well as fetch the account's server data. Review what is on the device before signing into an account. Sign in with the same account on the iPhone and the Mac to keep both in sync.
 
 From version 1.2, **Forgot password?** on the sign-in sheet sends a single-use link that is valid for one hour. From version 1.3 a password reset also ends device tokens, the Apple Reminders password, connector access and the calendar link.
 
@@ -61,7 +61,7 @@ Participants can open **People & Leave List...** and choose **Leave List…**, t
 
 From version 1.3, with iOS 26 or macOS 26, the owner of a list can encrypt it so that the server cannot read its content.
 
-1. Open **My Profile** with the account button and choose **End-to-End Encryption**. Create your keys. The app shows a recovery key once and also saves it in your iCloud Keychain. Save or print it.
+1. Open **My Profile** (from version 1.4: **Settings › Account & Sync**, then your account; up to version 1.3: the account button) and choose **End-to-End Encryption**. Create your keys. The app shows a recovery key once and also saves it in your iCloud Keychain. Save or print it.
 2. Open the list's menu and choose **Encrypt List...**. Confirm that you saved the recovery key, then start the encryption and keep the app open until it has finished.
 3. Everyone the list is shared with needs encryption keys of their own first.
 
@@ -100,11 +100,11 @@ When one device is about to delete more than 25 lists, sections or reminders on 
 
 ## Sync History
 
-**About & Usage › Sync History** records changes that came from the server, not your own uploads. It keeps the newest 20 saved versions, and you can restore an earlier version as an independent list.
+**Settings › Account & Sync › Sync History** (up to version 1.3: **About & Usage › Sync History**) records changes that came from the server, not your own uploads. It keeps the newest 20 saved versions, and you can restore an earlier version as an independent list.
 
 ## Export your data
 
-From version 1.3, **About & Usage › Your Data: Export or Delete All** (on the Mac: **File › Export or Delete All Data…**) exports every list the device shows: one JSON file with lists, sections, tags and reminders, and one CSV file of all reminders for spreadsheets. Encrypted lists are exported readable, so keep the files safe. **Delete All Lists…** deletes every list you own after a confirmation; your account and lists shared with you stay.
+From version 1.3, **About & Usage › Your Data: Export or Delete All** (from version 1.4: **Settings › Your Data › Export or Delete All Data**; on the Mac: **File › Export or Delete All Data…**) exports every list the device shows: one JSON file with lists, sections, tags and reminders, and one CSV file of all reminders for spreadsheets. Encrypted lists are exported readable, so keep the files safe. **Delete All Lists…** deletes every list you own after a confirmation; your account and lists shared with you stay.
 
 ## Delete an account
 
@@ -132,7 +132,7 @@ This screenshot uses the same fictional simulator session and an empty password 
 </div>
 
 
-Open the account button, then **My Profile › Delete Account…**. Read the explanation, choose **Keep as local copies** or **Erase from this device**, enter the current password and confirm the final deletion alert.
+Open your account under **Settings › Account & Sync** (up to version 1.3: the account button, then **My Profile**) and choose **Delete Account…**. Read the explanation, choose **Keep as local copies** or **Erase from this device**, enter the current password and confirm the final deletion alert.
 
 After successful server confirmation, the account and its owned server lists, reminders, categories, tags and shares are removed. Collaborators lose access to those lists. Other people's lists stay with their owners. Your calendar links stop working. The local choice is applied only after the server confirms deletion.
 

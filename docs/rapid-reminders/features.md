@@ -28,6 +28,8 @@ The screenshots are real app views from version 1.1 (6), captured on 3 November 
 
 </div>
 
+The screenshot shows version 1.3. From version 1.4 the account and help buttons at the top are gone: a **Settings** row at the bottom of the sidebar gathers **Account & Sync** (account, Sync Now, Sync History, Sign Out…), **AI Assistants** (AI Connector…), **Your Data** (Export or Delete All Data, Import from Apple Reminders…), **Help**, **Feedback and Development** (Send Feedback…, Planned and in Progress, What's New) and **About** (version, Use at Your Own Risk, privacy policy, website). Home Screen Shortcuts are under Settings › Lists.
+
 Open a smart-list card to see matching items across lists. **Today** also shows overdue reminders. A dated reminder can appear in a smart list without being moved from its own list.
 
 Use **Add List › New List** to create a list. Choose its colour and an emoji or symbol. Inside a list, the menu's **List Settings & Appearance** opens its name and appearance settings. A list shared with you as **View only** has no editing controls.

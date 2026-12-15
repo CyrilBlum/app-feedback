@@ -1,6 +1,23 @@
 # Changelog
 
-The same changes are listed in the app under About & Usage › What's New. These entries describe implemented changes and do not confirm App Store availability.
+The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.3: About & Usage › What's New). These entries describe implemented changes and do not confirm App Store availability.
+
+## 1.4 (2026-12-14)
+
+### New
+
+- **Settings.** On the iPhone, a Settings row at the bottom of the sidebar gathers your account and sync, AI assistants, your data, help, feedback and the app's version. It replaces the account and info buttons at the top of the dashboard. On the Mac, Settings has the tabs General, Account & Sync, Your Data and About, and Rapid Reminders › About opens the About tab.
+- **AI Connector.** Settings › AI Assistants › AI Connector… shows the address for Claude and local clients such as opencode, explains how they sign in with your Rapid Reminders account, lists the assistants that are connected and disconnects one after asking. On the Mac the local API moved to the same section as Local API on This Mac.
+- **Feedback and help on the Mac.** Help › Send Feedback… opens a form that sends your message straight to the developer, Help › Rapid Reminders Help (Command-?) explains the main features, and Planned and in Progress opens the public list for this app only.
+
+### Improved
+
+- **Clearer controls.** Sign Out… asks first and says what stays. Deleting a reminder, a list, all lists or the account, revoking a device token, leaving a shared list, resetting the subscription link, turning off Apple Reminders access, creating a new Apple Reminders password, clearing the sync history and discarding unsaved changes ask with a titled question. On the Mac, Settings › Your Data also imports from Apple Reminders. Empty lists and searches show a short explanation. Sync Now on the Mac is Shift-Command-R. The What's New notice closes with Continue.
+
+### Fixed
+
+- **Encryption described correctly.** Several texts still said that Rapid Reminders has no end-to-end encryption. They now explain that lists you encrypt are readable only on your devices and for the people you share them with, and that other lists stay readable on the server.
+- **Privacy policy in English.** The privacy policy link in the feedback form opens the English page, like every other link in the app.
 
 ## 1.3 (2026-12-08)
 
