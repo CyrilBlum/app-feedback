@@ -1,10 +1,23 @@
 # Changelog
 
-These entries describe the current implementation and do not confirm App Store availability. Clever Calendar is in development and distributed through TestFlight only.
+These entries describe the current implementation and do not confirm App Store availability. Versions marked as in development are not on the App Store yet.
 
 
-## 1.0 (in development)
+## 1.0.1 (in development)
 
+- **New.** What's New is now part of the app, in English and German: Settings › Feedback and Development › What's New lists the changes of every version, and after an update a short list of the new features opens once. On the Mac it is in the Help menu.
+- **New.** Send Feedback… writes to the developer directly from the app (problem, suggestion or question), with an optional e-mail address for a reply and, if you leave it on, the app version and device. You get a ticket number. Planned and in Progress shows the open requests for Clever Calendar on the public tracker. Your calendars are never sent with it.
+- **Changed.** On iPhone and iPad, Settings opens from the gear at the top (in the iPhone's upright day view and in a narrow iPad window, where the bar is full, from More › Settings…). It now ends with the same sections in every app by Cyril Blum: Account & Sync, AI Assistants, Your Data, Help, Feedback and Development and About (with the version, Use at Your Own Risk and the privacy policy).
+- **Changed (Mac).** Settings has tabs for General, Account & Sync (with the AI connector), Your Data and About. Clever Calendar › About Clever Calendar and the account button in the sidebar open their tab. The Help menu has Clever Calendar Help (⌘?), What's New in Clever Calendar and Send Feedback…. Sync Now (⇧⌘R) syncs the account only, Refresh All (⌘R) still fetches everything. Change Password… opens its own sheet with Cancel.
+- **Changed.** The AI connector screen shows its state first and asks before it disconnects an assistant. It explains how to connect Claude and local clients such as opencode.
+- **Changed.** Resetting the account without the recovery key asks once more before it deletes the calendars on the server, and empty lists (activity, assistants, Recently Deleted, export) say what would appear there.
+- **New (iPhone and iPad).** Tapping an event in a widget opens that event in Clever Calendar, on its day with its details. The small widgets and the Lock Screen open the event they show first.
+- **Changed.** On iPhone and iPad, editing an event or reminder has Cancel and Save at the top again. Changes are kept only with Save, and Cancel asks before it discards them. On the Mac, changes in the details are still saved as you make them.
+
+## 1.0
+
+- **New.** For each shared calendar you choose how changes by the other members reach you (calendar settings › Notifications): Off, in the activity centre already read (listed, without a red dot on the bell), in the activity centre with a red dot, or also as push notifications. Proposals for you always arrive unread.
+- **Changed.** Alerts before an event are personal in shared calendars. An alert someone else adds, or that their default alerts give a new event, no longer notifies you; your own alerts notify only you, and nobody's change removes them. Alerts you set before the calendar was shared keep working for the calendar's owner.
 - **Changed.** New, lighter app icon on iPhone, iPad, Mac and Apple Watch: the green calendar on a light green ground, with the gold dot of all apps by Cyril Blum.
 - **Changed.** On the Mac, closing the window no longer quits Clever Calendar, as in Apple's Calendar. It keeps syncing, so the desktop widgets stay current, and changes from your other devices arrive at once through a silent notification. Click the Dock icon to open the window again, and press ⌘Q to quit.
 - **Changed.** Changes made on another device (the Mac or the AI connector), or by someone you share a calendar with, now usually reach the widgets on your iPhone and iPad within moments. The server wakes the app with a silent notification, and it fetches the changes. You see nothing, and the app needs no permission for notifications. If iOS holds these back (for example in Low Power Mode), the widgets catch up later, as before.

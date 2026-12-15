@@ -11,7 +11,7 @@ source, destination = map(Path, sys.argv[1:])
 lines = source.read_text(encoding="utf-8").splitlines()
 if not lines or lines[0].strip() != "# Changelog":
     raise ValueError("docs/CHANGELOG.md must start with '# Changelog'")
-out = ["# Changelog", "", "These entries describe the current implementation and do not confirm App Store availability. Clever Calendar is in development and distributed through TestFlight only.", ""]
+out = ["# Changelog", "", "These entries describe the current implementation and do not confirm App Store availability. Versions marked as in development are not on the App Store yet.", ""]
 for line in lines[1:]:
     if re.match(r"\s+- Deutsch: ", line):
         continue  # German translation for the app; the guide is English only

@@ -9,7 +9,7 @@ Calendars you create stay in one file on the device. Subscriptions, imported cal
 1. Open **More › Account…** (Mac: **Clever Calendar › Account…**, ⇧⌘,).
 2. Choose **Create Account** at the top, enter your e-mail address and a password of at least 8 characters, and choose **Create Account**.
 3. Open the link in the activation e-mail. Accounts that are not activated are removed after seven days.
-4. Sign in. The app shows a **recovery key**. Write it down and keep it apart from your devices, then choose **I Have Written It Down**. You can show it again later with **Show Recovery Key**.
+4. Sign in. The app shows a **recovery key**. Write it down and keep it apart from your devices, then choose **I Have Saved It** (up to version 1.0: **I Have Written It Down**). You can show it again later with **Show Recovery Key**.
 
 The password never leaves the device. The app derives the encryption keys from it, so nobody, the operator included, can reset your data without the password or the recovery key. **Forgot Password?** sends a code by e-mail while you are signed in on a device; **Recover** on the sign-in screen uses the recovery key. If both are lost, **Reset Account** deletes everything stored on the server and starts the account again with new keys; the calendars on your devices stay.
 
@@ -83,7 +83,7 @@ Settings then shows "Linked with Rapid Reminders" with your account. Changes rea
 
 The connector lets an assistant such as Claude list, read, create, change and delete events in calendars you choose.
 
-1. Open **Settings › AI Connector…** and turn the connector on.
+1. Open **Settings › AI Assistants › AI Connector…** (Mac: **Settings › Account & Sync**; up to version 1.0: **Settings › AI Connector…**) and turn the connector on.
 2. For each calendar of your account choose **No Access**, **View Only** or **View and Edit**, and turn on the subscriptions the assistant may view. Calendars shared with you by others and calendars on this device only cannot be added.
 3. In Claude open Settings › Connectors, add a custom connector with the address shown in the app and choose Connect. On the page that opens, enter your e-mail address and the one-time **connection code** from the app (valid 10 minutes, once), then allow access.
 
