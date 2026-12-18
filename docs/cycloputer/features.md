@@ -199,7 +199,13 @@ Without an elevation profile the time is the distance at the set speed. Stops, t
 
 Long-press anywhere on the map, or tap a map symbol such as a peak or stop, and save the place as a pin from its «Go to» card. Pins appear on the map in their folder's colour and are listed in Map menu › Saved pins, grouped by the same folders as saved routes. From version 1.5, Select in Saved pins picks several or all pins to move them into a folder, share them as one GPX file of waypoints, or delete them with one confirmation.
 
-Recorded rides show distance, moving time and climb. Routes appear on the map in their folder's colour. Importing another file with the same name creates a separate copy. Sharing GPX or KML creates a readable file containing location information. Deleting a saved route asks for confirmation and cannot be undone. Deleting a folder keeps its routes. The active recording cannot be renamed or deleted.
+Recorded rides show distance, moving time and climb. Routes appear on the map in their folder's colour. Importing another file with the same name creates a separate copy. Sharing GPX or KML creates a readable file containing location information. Deleting a saved route asks for confirmation. Without an account it cannot be undone. Deleting a folder keeps its routes. The active recording cannot be renamed or deleted.
+
+### Backup badge and Recently Deleted
+
+With the optional account, each route and pin in the lists shows whether it is in your backup: a tick when the backup has the version on this iPhone, the circular arrows while a change still waits to be sent (from version 1.5.1 also after you edit an item that was backed up before), a warning sign after a sync error.
+
+From version 1.5.1, routes, pins and folders deleted on any of your devices stay in Settings › Account & Sync › Recently Deleted for 30 days. Their names are decrypted on the iPhone; the server only keeps the encrypted copy. Restore brings an item back on all your devices with their next sync, and Delete Now (swipe left) removes the copy for good. If a sync would delete more than 25 items from your backup at once, Cycloputer asks first: Delete from Backup sends the deletions, Keep in Backup brings the items back to this iPhone. Deleting many routes or pins yourself with Select does not ask a second time.
 
 ## Navigation and simulation
 

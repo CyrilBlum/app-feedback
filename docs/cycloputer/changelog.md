@@ -4,9 +4,18 @@ The same changes are listed in the app under Settings › Feedback and Developme
 
 ## 1.5.1 (2026-12-14)
 
+### Added
+
+- Recently Deleted in the account backup. With an account, routes, pins and folders you delete stay in Settings › Account & Sync › Recently Deleted for 30 days, so you can restore them on all your devices. Before a sync deletes more than 25 items from your backup at once, Cycloputer asks first, and Keep in Backup brings them back to this iPhone.
+
 ### Changed
 
 - Settings reorganised. Settings now also hold Help (online guide, feature walkthrough, map legend), Feedback and Development (send feedback, the public list of planned work, What's New) and About, which also stays in the map menu. The account screen is called Account & Sync, with Sign In, Sign Out… and Sync Now. Settings close with Done, and after an update the What's New sheet closes with Continue.
+- New app icon in the family style. The app icon now shows the navigation arrow as a red-brown outline on a light rose ground, in the same style as the other apps by Cyril Blum.
+
+### Fixed
+
+- Backup badge shows edits that still wait. With an account, routes and pins you changed on this iPhone now show the pending sign in Saved Routes and Saved Pins until the change is in your backup. Before, they kept the backed-up tick from the first upload.
 
 ## 1.5 (2026-12-08)
 
