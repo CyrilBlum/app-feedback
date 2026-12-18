@@ -1,6 +1,6 @@
 # Features
 
-The captures show the real app, version 1.4.2 (16), on dedicated simulators. The test child, its entries and measurements are fictional. The robot, building blocks and cake are illustrations made for the app content. The numbered markers explain the controls. The app's interface is in German.
+The captures show the real app, version 1.6.0 (38), on a dedicated simulator (18.12.2026). The test child, its entries and measurements are fictional. The robot, building blocks and cake are illustrations made for the app content. The numbered markers explain the controls. The app's interface is in German.
 
 ## Overview
 
@@ -18,7 +18,7 @@ The captures show the real app, version 1.4.2 (16), on dedicated simulators. The
 | --- | --- | --- |
 | 1 | Child card | Shows the active child, age and the latest measurements. The pencil opens the profile editor. |
 | 2 | Quick tracking and "Verlauf" (History) | The tiles record daily entries. "Verlauf" opens the previous logs. |
-| 3 | "Wachstum & WHO-Diagramme" (Growth & WHO charts) | Opens measurements and reference curves. |
+| 3 | "Wachstum und Perzentilen" (Growth and percentiles) | Opens measurements and reference curves. |
 
 </div>
 
@@ -42,15 +42,18 @@ The tabs at the bottom switch between "Übersicht" (Overview), "Meilensteine" (M
 | --- | --- | --- |
 | 1 | Child row | Selects the child. The buttons edit the profile or start the confirmed deletion. |
 | 2 | "Weiteres Kind hinzufügen" (Add another child; up to version 1.5.1 "Weiteres Kind / Baby hinzufügen") | Creates another profile. |
-| 3 | "Kind aus Datei importieren" (Import child from file) | Opens a ZIP or JSON backup. From version 1.5.2 it is in the section "Ihre Daten" (Your data). |
-| 4 | "Familien-Synchronisation" (Family sync) | Opens sign-in, family and sharing. From version 1.5.2 it is in the section "Konto und Synchronisation" (Account and sync). |
-| 5 | "Gesundheit" (Health) | Opens important phone numbers and information on introducing solid food. |
+| 3 | "Gesundheitsheft von" and the child's name (Health booklet) | From version 1.6.0: contacts, birth data, allergies and medication of the selected child, see below. |
+| 4 | "Wichtige Nummern" (Important numbers) and "Einführung der Lebensmittel" (Introducing solid food) | Phone numbers and information on solid food. |
+| 5 | "Schweizer Wachstumskurven" (Swiss growth curves) | Switches the growth charts for weight and height between WHO and the Swiss reference values 2025. |
+| 6 | Sync status | Shows whether the active child is shared and synced. "Lokal" (Local) means it is kept only on this device. Tap for details. |
 
 </div>
 
 </div>
 
-The screenshot shows version 1.5.1. From version 1.5.2 the tab is called "Einstellungen" and its sections are "Kinder und Profile" (Children and profiles), "Gesundheit" (Health), "Konto und Synchronisation" (Account and sync), "Ihre Daten" (Your data), "Hilfe" (Help), "Feedback und Entwicklung" (Feedback and development) and "Über" (About).
+Further down, "Konto und Synchronisation" (Account and sync) has "Familien-Synchronisation (E2EE)" (Family sync) for sign-in, family and sharing, and "Ihre Daten" (Your data) has "Daten exportieren" (Export data) and "Kind aus Datei importieren" (Import child from file), which opens a ZIP or JSON backup. Up to version 1.5.1 these were in the tab "Profil".
+
+From version 1.5.2 the tab is called "Einstellungen" and its sections are "Kinder und Profile" (Children and profiles), "Gesundheit" (Health), "Konto und Synchronisation" (Account and sync), "Ihre Daten" (Your data), "Hilfe" (Help), "Feedback und Entwicklung" (Feedback and development) and "Über" (About).
 
 Under "Einstellungen" (up to version 1.5.1 "Profil") you manage the children. You can edit name, date of birth and photo, add more children and switch between profiles. Events and daily logs always belong to the selected child, so check which profile is active before you add an entry.
 
@@ -73,13 +76,16 @@ Nicknames can have their own photos and voice recordings. A recording needs micr
 | No. | Element | Function |
 | --- | --- | --- |
 | 1 | "Eigene" (Custom) | Adds your own milestone. |
-| 2 | Search | Searches milestones, quotes and notes. |
-| 3 | Categories and filters | Limits the list to categories or to reached milestones. |
+| 2 | Categories | Limits the list to one category. |
+| 3 | "Nur erreichte" (Only reached) | Shows only reached milestones. |
 | 4 | Event card | Opens the entry with date, notes and photos. |
 
 </div>
 
 </div>
+
+Swipe down on the list to show the search field, which searches milestones, quotes and notes.
+
 
 "Meilensteine" contains predefined developmental steps and check-ups. You can also create your own events, enter date and notes and add photos. Check-up entries can hold weight, length and head circumference.
 

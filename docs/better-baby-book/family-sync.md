@@ -19,7 +19,7 @@ With family sync, several family members edit selected children on their own dev
 | 1 | Encryption notice | Explains which data is encrypted and which metadata the server sees. |
 | 2 | User account | Shows the signed-in account and offers "Abmelden" (Sign out). |
 | 3 | "Konto löschen" (Delete account) | Opens the explanation and confirmation for deleting the account. |
-| 4 | Family group | Opens the family options. The capture uses only a fictional account and a demo invitation code. |
+| 4 | Family group | Shows the family with its invitation code ("Kopieren", Copy), members and shared children. The capture uses only a fictional account and a demo invitation code. |
 
 </div>
 

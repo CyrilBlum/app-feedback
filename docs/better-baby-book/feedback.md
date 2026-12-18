@@ -15,12 +15,13 @@
 | 1 | "Thema" (Topic) | Chooses the category of the message. |
 | 2 | "Ihre Nachricht" (Your message) | Takes the subject and description. |
 | 3 | "Absender" (Sender) | Optional e-mail address for follow-up questions. |
+| 4 | "App- und Geräte-Info mitsenden" (Include app and device info) | Adds the app version, operating system and device type. |
 
 </div>
 
 </div>
 
-Further down you can include diagnostic details and send the message.
+Further down you send the message.
 
 Under "Einstellungen › Feedback und Entwicklung › Feedback senden …" (Settings › Feedback and development › Send feedback; up to version 1.5.1 "Profil › App › Feedback & Ideen senden") you write a message and include diagnostic details if needed. "Feedback senden" (Send feedback) sends it to the developer's server in Germany, and the app shows a ticket number. If you give an address, you get a confirmation by e-mail; the address is deleted 90 days after your feedback is closed. Problems and requests go into the public tracker without your e-mail address. "Stattdessen E-Mail schreiben" (Write an e-mail instead) prepares an e-mail to [apps@cblum.ch](mailto:apps@cblum.ch), which is only sent when you send it in your mail app. Diagnostic details are the app version, operating system and device type. Children's data is never sent along. See the [privacy policy](https://cblum.ch/en/projects/betterbabybook/privacy/).
 
