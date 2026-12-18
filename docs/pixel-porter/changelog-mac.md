@@ -2,14 +2,19 @@
 
 All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New in Pixel Porter (up to Mac 1.0.2: Help › What's New). iPhone versions: [changelog](changelog.md).
 
-## 1.0.3 (2026-12-14)
+## 1.0.3 (2026-12-17)
 
 ### Improved
 
+- **New app icon in the family style.** The app icon now shows a violet photo frame on a light violet ground, in the light style shared by all apps by Cyril Blum.
 - **New About tab.** Settings › About now shows the version with its build number, Use at Your Own Risk (moved there from Safety), the privacy policy and the website. Pixel Porter › About Pixel Porter opens this tab. The Help menu lists Pixel Porter Help (⌘?), What's New in Pixel Porter and Send Feedback…. *(Settings)*
 - **Consistent wording.** Buttons and headings now say and instead of &, and buttons that ask before they act end with an ellipsis (…). Empty lists show a clear notice.
 - **Sync Now on ⇧⌘R.** Start Sync in the Sync menu is now called Sync Now and uses ⇧⌘R, so ⌘S stays free. Rescan Only keeps ⌘R.
 - **Confirmation before deleting.** Deleting, resetting and clearing the logs always ask first, in a dialog with a visible title. Clear Local Logs used to clear the log without asking.
+
+### Fixed
+
+- **Special characters in server file names.** Moving files whose names or folders contain #, ? or % to the Server Bin and back now keeps the full name on every WebDAV server. Before, some servers refused the move or cut the name at the #. A destination path that starts with two slashes now always stays on your server. *(Sync tab)*
 
 ## 1.0.2 (2026-12-09)
 

@@ -2,12 +2,17 @@
 
 All changes to Pixel Porter, newest first. The same list is in the app under Settings › Feedback and Development › What's New (Mac: Help › What's New in Pixel Porter).
 
-## 1.2.2 (2026-12-14)
+## 1.2.2 (2026-12-17)
 
 ### Improved
 
+- **New app icon in the family style.** The app icon now shows a violet photo frame on a light violet ground, in the light style shared by all apps by Cyril Blum.
 - **Clearer end of Settings.** Settings now ends with Help, then Feedback and Development with What's New, then About with the version and build number, Use at Your Own Risk, the privacy policy and the website. Switches use sentence case, and the switch for inbound sync is now called Import changes from the server. *(Settings)*
 - **Consistent wording.** Buttons and headings now say and instead of &, and buttons that ask before they act end with an ellipsis (…). Empty lists show a clear notice.
+
+### Fixed
+
+- **Special characters in server file names.** Moving files whose names or folders contain #, ? or % to the Server Bin and back now keeps the full name on every WebDAV server. Before, some servers refused the move or cut the name at the #. A destination path that starts with two slashes now always stays on your server. *(Sync tab)*
 
 ## 1.2.1 (2026-12-09)
 

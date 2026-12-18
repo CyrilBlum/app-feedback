@@ -2,6 +2,30 @@
 
 Generated from the app's canonical change history, also shown in the menu bar's What's New window. Entries describe implemented changes and do not announce distribution availability.
 
+## 1.1.3 (2026-12-16)
+
+### New
+
+- Preview without editing aids. Press F or the eye button in the toolbar to hide the toolbars, panels, handles and selection and see only the annotated image. F, Esc or End Preview bring them back.
+- Full screen editor. The editor window can go full screen with fn-F, ⌃⌘F, View › Enter/Exit Full Screen or the green window button.
+- Ruler and guide lines in the toolbar. Drag with the ruler to measure a distance in pixels; it snaps level or upright and updates when you move an end. Drag with the guide tool to lay a dashed guide across the whole image.
+
+### Improved
+
+- Smooth zooming in full screen. Zooming and panning large screenshots, also zoomed in and in full screen, now runs smoothly: the graphics card scales the image instead of the processor.
+- Highlighter in yellow. The highlighter starts in yellow, wide enough for a line of text, and keeps its own colour, so it no longer recolours your arrows.
+- Tidier tool options. The options bar no longer hides controls behind an invisible sideways scroll: when it does not fit, the colours move to their own line. Labels no longer wrap, the black colour is visible in dark mode, and switches without an effect are gone.
+- Overlay Diff removed. The Overlay Diff tool (key 5) never received an image and did nothing, so it is gone.
+- Text fields start on the left. In Settings the file name prefix and the S3 fields now show their name as a grey placeholder that disappears when you type, and the text starts on the left, as in the other apps by Cyril Blum.
+- Complete interface in ten languages. French, Spanish, Japanese, Simplified and Traditional Chinese, Italian, Brazilian Portuguese and Korean now cover the whole interface, including Settings, the options bar, the guide and all messages. Before, only the tool names, the menu bar menu and a few messages were translated. What's New stays in English for these languages.
+
+### Fixed
+
+- Text stays in place while editing. Clicking into a text box no longer shifts or rewraps its text, also when zoomed out. Text in rectangles keeps its line breaks too.
+- Cursor where you double-click. Double-clicking a text box or a rectangle with text now puts the cursor at the clicked spot instead of at the end or selecting a word.
+- Text tool keeps the box open. Clicking with the text tool now leaves the new text box open for typing instead of closing it when you release the mouse. A click with Blur or Spotlight without dragging no longer leaves an empty shape, so a stray Spotlight click no longer darkens the whole image. Such clicks also no longer add an empty step that ⌘Z had to undo first, and no longer mark the image as changed.
+- Readable window title in light mode. The file name in the editor's title bar was dark on the dark canvas in light mode and is now light.
+
 ## 1.1.2 (2026-12-14)
 
 ### Improved
