@@ -162,7 +162,7 @@ From version 1.6.0 you can undo changes and deletions of events, milestones, log
 
 "Wachstum & WHO-Diagramme" shows your measurements with WHO reference curves. The age at the time of measurement is used. The curves do not replace a professional assessment. Input or measuring errors can change what the chart shows.
 
-Under "Einstellungen › Gesundheit" (up to version 1.5.1 "Profil › Gesundheit") you find "Wichtige Nummern" (Important numbers) and "Einführung der Lebensmittel" (Introducing solid food). From version 1.6.0 the same section has "Gesundheitsheft von <name>" (Health booklet). It keeps, for the selected child:
+Under "Einstellungen › Gesundheit" (up to version 1.5.1 "Profil › Gesundheit") you find "Wichtige Nummern" (Important numbers) and "Einführung der Lebensmittel" (Introducing solid food). From version 1.6.0 the same section has "Gesundheitsheft von" followed by the child's name (Health booklet). It keeps, for the selected child:
 
 | Section | Content |
 | --- | --- |
