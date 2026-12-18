@@ -1,6 +1,6 @@
 # iPhone features
 
-The screenshots below are real captures of version 1.4 (17), taken on 14.11.2026 in an isolated iPhone 17 Pro Max simulator with iOS 26.5. The first screenshot was retaken from version 1.4 (49) on 11.12.2026 to show the new app icon and name. The projects, entries, notes and calendar address are fictional. Orange numbers identify the controls described beside each image.
+The screenshots below are real captures of version 1.4.1 (54), taken on 18.12.2026 in an isolated iPhone 17 Pro Max simulator with iOS 26.5. The projects, entries, notes and calendar address are fictional. Orange numbers identify the controls described beside each image.
 
 ## Start and stop time
 
@@ -111,12 +111,13 @@ Choose **Tools › Export as CSV** to export entries using the share sheet. Choo
 | 2 | Import Completed Events | Import past events from included calendars. Disabled here because the fictional feed is not included. |
 | 3 | Calendar subscription | Open the feed for individual event suggestions. |
 | 4 | Edit | Manage subscriptions and remove one after confirmation. |
+| 5 | Browse Calendar | Show your calendars in a day, week or agenda view, assign them to projects and log their events. |
 
 </div>
 
 </div>
 
-Use **Tools › Calendars** to add subscriptions and review events. [Calendars, sync and data](data-and-sync.md#calendar-subscriptions) explains accepted addresses, individual actions and bulk import.
+Use **Tools › Calendars** to add subscriptions and review events. **Browse Calendar** shows the calendars on the iPhone and those Clever Calendar shares. From iPhone version 1.4.1, its **Day** view puts the day's calendar events on the left and your tracked time, including running timers, on the right, on one time scale with a red current-time line. Tap a tracked entry to edit it; tap + in the Tracked header or double-tap an empty time to add an entry there. At the largest text sizes the day is a list instead. [Calendars, sync and data](data-and-sync.md#calendar-subscriptions) explains accepted addresses, individual actions and bulk import.
 
 ## Help and updates
 

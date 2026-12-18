@@ -4,11 +4,23 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 
 ## 1.4.1 (2026-12-14)
 
+### New
+
+- Calendar and tracked time side by side. The Day view in Calendar now shows your calendar events on the left and the time you tracked that day on the right, on the same time scale, like Week › Show Calendar on the Mac. Running timers grow with the clock, and a red line marks the current time across both columns. Tap a tracked entry to edit it, or tap + or double-tap an empty time in Tracked to add an entry there. Tapping an event still opens it for assigning projects and logging. At the largest text sizes the day is a list with its events and then its tracked time. (Calendars › Browse Calendar › Day)
+- Back up, import and delete all data. Settings has a new Your Data section, as on the Mac. Export Backup saves all projects / areas with their rates and budgets, tag types, tags and entries as a readable JSON file, Export All Entries shares them as CSV, and Import Backup adds what is missing from a backup made on the iPhone or the Mac without changing existing records. Delete All Data removes everything on this iPhone after asking; while you are signed in, the deletion also reaches your other devices with the next sync. (Settings › Your Data)
+- Connected assistants and connection codes. The AI Connector screen now lists the assistants connected to your account, with when they connected and last signed in, and Disconnect… ends one assistant's access at once without turning the connector off. Show Connection Code gives a one-time code for the connector's sign-in page, valid for 15 minutes. Both need iOS 26 and send your sign-in token sealed like Turn On…, but never your account key. The list loads by itself only while the connector is on from this device. (Settings › AI Assistants › AI Connector…)
+
 ### Improved
 
 - AI Connector has its own screen. The optional AI connector moved from Account & Sync to its own screen under Settings › AI Assistants. Turn On… and Turn Off AI Connector… (before: Unlock and Lock AI Connector) now ask before they act, and the screen shows whether you last turned the connector on or off from this device. It says what a connected assistant can do with your account, shows the address to add in Claude or in a local client such as opencode, with Copy Address, and explains how to end an assistant's access. The server address and Stay unlocked on the server are under Advanced. (Settings › AI Assistants › AI Connector…)
 - Help, feedback and About in Settings. The sidebar now ends with Settings. Help, Send Feedback…, Planned and in Progress, What's New and About moved into Settings, after Account & Sync and AI Assistants, in the same order as in the other apps of the developer. About shows the version with its build number, and the risk notice opens from Use at Your Own Risk. (Settings)
 - Clearer recovery key button. The button below a new recovery key now reads I Have Saved It, and the account fields show their names inside the field. (Settings › Account & Sync)
+- New app icon in the family style. The app icon and the logo in the app now show the three watch hands in violet on a light violet ground, with the gold dot that marks every app of the developer.
+
+### Fixed
+
+- Swipe to delete keeps the row. Swiping a project, tag or calendar subscription to delete it no longer removes the row at once. The row now stays in place while the question is open and disappears only when you confirm the deletion. (Projects / Areas, Tags, Calendars)
+- Notice when Clever Calendar needs a newer version. When Clever Calendar shares its calendars in a newer format than this version can read, Calendar now says that Time Tracking Tool needs an update, instead of leaving out the Clever Calendar calendars without a word. (Calendars)
 
 ## 1.4 (2026-11-12)
 
