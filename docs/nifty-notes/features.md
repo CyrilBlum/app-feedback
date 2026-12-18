@@ -39,12 +39,12 @@ Open a notebook by tapping its cover. The context menu offers rename, cover chan
 | # | Control | Use |
 | --- | --- | --- |
 | 1 | Tool row | Choose a pen, highlighter, eraser, lasso, shape, text, hand, laser or image tool. |
-| 2 | Colour and width slots | Choose a favourite. Tap the active slot again to edit it. |
+| 2 | Colour and width slots | Choose a favourite. Tap the active slot again to edit it. From 1.0.1, a slider next to the width slots sets any width. |
 
 </div>
 </div>
 
-Pens include ballpoint, fountain pen, pencil, monoline, crayon and watercolor. The eraser supports its available modes and optional return to the previous tool. Use lasso for ink selection and copy/cut/duplicate operations. The text tool creates editable text boxes. Images can be selected from Photos or Files. Use the ruler for straight strokes, the hand to move around, and the laser for a temporary fading trail.
+Pens include ballpoint, fountain pen, pencil, monoline, crayon and watercolor. The eraser supports its available modes and optional return to the previous tool. From 1.0.1, the partial eraser has a size slider, and a ring shows its size on the page while you erase and, on iPads with Apple Pencil hover, before you touch. Use lasso for ink selection and copy/cut/duplicate operations. The text tool creates editable text boxes. Images can be selected from Photos or Files. Use the ruler for straight strokes, the hand to move around, and the laser for a temporary fading trail.
 
 Scroll and zoom through the page column. The page indicator shows the current page. Page tools add pages after the current page or at the end, duplicate or delete a page, change paper, add a bookmark and import PDF pages. The page sidebar shows thumbnails, bookmarks and reordering controls. Structural page changes clear the current undo history.
 
@@ -54,7 +54,9 @@ Outline and Search lets you name pages, follow the outline and add links to anot
 
 ## Audio and export
 
-Audio Notes starts a microphone recording after permission. Stop offers save or discard. Closing the notebook, backgrounding or interruption stops recording. Playback and scrubbing show stored ink states and can jump to the matching page. This replays saved drawing snapshots; it does not animate every pen point. Later editing does not rewrite those snapshots.
+Audio Notes starts a microphone recording after permission. Stop offers save or discard. Closing the notebook, backgrounding or interruption stops recording. From 1.0.1, switching notebook tabs, opening another notebook or showing two notebooks side by side while recording asks first: Stop and Save ends and keeps the recording, Keep Recording stays in the recording notebook. Playback and scrubbing show stored ink states and can jump to the matching page. This replays saved drawing snapshots; it does not animate every pen point. Later editing does not rewrite those snapshots.
+
+With a projector or external display connected, the display shows only the pages with ink and the laser pointer while the tools stay on the iPad. On iPadOS 27 and later, the Only Notes on External Display button in the toolbar (from 1.0.1) switches between notes only and mirroring the iPad.
 
 Export the notebook as PDF or the current page as an image. Exports show their progress and can be cancelled (from build 8). Export reports missing image/PDF resources instead of deliberately leaving them out. Check the output before relying on it.
 
