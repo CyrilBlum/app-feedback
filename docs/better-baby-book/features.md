@@ -54,6 +54,8 @@ The screenshot shows version 1.5.1. From version 1.5.2 the tab is called "Einste
 
 Under "Einstellungen" (up to version 1.5.1 "Profil") you manage the children. You can edit name, date of birth and photo, add more children and switch between profiles. Events and daily logs always belong to the selected child, so check which profile is active before you add an entry.
 
+From version 1.6.0 a deleted child stays on the device for 30 days under "Einstellungen › Kinder und Profile › Zuletzt gelöscht" (Recently deleted), with its entries, photos and recordings, also when another family device deleted it. "Wiederherstellen" (Restore) brings it back as a new, unshared child; share it again if you want to. The server still deletes a shared child at once. See [Backup and deletion](backup-and-deletion.md).
+
 Nicknames can have their own photos and voice recordings. A recording needs microphone access. Photos are only added once you select them. Images imported into events are downsized for the app, so keep the originals separately.
 
 ## Milestones and memories
@@ -156,13 +158,29 @@ The gallery collects the content of the active child.
 
 Quick tracking on "Übersicht" records breastfeeding, bottles, nappies and measurements such as weight, length, head circumference or temperature. In the history lists you can edit or remove entries. After deleting a log entry, "Rückgängig" (Undo) is available for a short time.
 
+From version 1.6.0 you can undo changes and deletions of events, milestones, log entries, measurements and profiles by shaking the iPhone and tapping "Widerrufen" (Undo), or with ⌘Z on a keyboard. A deleted event comes back with its photos. Undo is available until the app is closed; for a shared child the undone state syncs like any other change.
+
 "Wachstum & WHO-Diagramme" shows your measurements with WHO reference curves. The age at the time of measurement is used. The curves do not replace a professional assessment. Input or measuring errors can change what the chart shows.
 
-Under "Einstellungen › Gesundheit" (up to version 1.5.1 "Profil › Gesundheit") you find "Wichtige Nummern" (Important numbers) and "Einführung der Lebensmittel" (Introducing solid food). This information is for orientation only. Discuss questions about your child's care with medical professionals. In an emergency, contact your local emergency services.
+Under "Einstellungen › Gesundheit" (up to version 1.5.1 "Profil › Gesundheit") you find "Wichtige Nummern" (Important numbers) and "Einführung der Lebensmittel" (Introducing solid food). From version 1.6.0 the same section has "Gesundheitsheft von <name>" (Health booklet). It keeps, for the selected child:
+
+| Section | Content |
+| --- | --- |
+| "Kontakte" (Contacts) | Paediatrician, midwife, parent counselling, emergency or other, each with name, phone (tap to call), e-mail and notes |
+| "Geburt" (Birth) | Week of pregnancy, place of birth, weight, length, head circumference, APGAR after 1, 5 and 10 minutes, the three vitamin K doses, newborn screening, hearing test, hip ultrasound, notes |
+| "Allergien" (Allergies) | Name and reaction or notes |
+| "Medikamente" (Medication) | Name, dosage, since, until, notes |
+
+"Bearbeiten" (Edit) opens the editor; "Sichern" (Save) keeps the changes and "Abbrechen" (Cancel) asks before discarding them. Swipe left on a contact, allergy or medication to remove it. The booklet is part of the ZIP and JSON export and of an import. For a shared child it syncs end-to-end encrypted with the family. Each section merges separately, so two devices editing different sections keep both changes.
+
+!!! warning "Update all family devices"
+    Once a shared child has health booklet data, app versions up to 1.5.2 can only read that child: their changes to it are refused by the sync server with a request to update, so they cannot overwrite the new data. Children without health booklet data are not affected. Change the family password only on an updated device.
+
+This information is for orientation only. Discuss questions about your child's care with medical professionals. In an emergency, contact your local emergency services.
 
 ## Export and restore
 
-"Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your data › Export data; up to version 1.5.1 "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export") offers a ZIP data archive and a PDF photo book. The ZIP is for backups and later import, the PDF for viewing or printing. Details and limits are in [Backup and deletion](backup-and-deletion.md).
+"Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your data › Export data; up to version 1.5.1 "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export") offers a ZIP data archive and a PDF photo book. The ZIP is for backups and later import, the PDF for viewing or printing. From version 1.6.0, with more than one child, "Alle N Kinder exportieren" (Export all N children) creates one ZIP per child in one step and shares them together. Details and limits are in [Backup and deletion](backup-and-deletion.md).
 
 ## Settings and what's new
 
