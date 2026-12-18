@@ -2,7 +2,7 @@
 
 Control names below use the English interface. In German, the app follows the iPhone language.
 
-The numbered images are actual app screenshots, captured on new iPhone simulators with fictional data: the map, Go to, route details, 3D, navigation and climb images on 4 December 2026 with version 1.4 (build 107), and the panorama on 11 December 2026 (build 119). The Saved Routes image is still the capture of build 50 from 5 November 2026, with the sample route «Aare Bern» and the earlier blue app colour. The sample routes «Thunersee» and «Grosse Scheidegg» were calculated with the app's offline routing on OpenStreetMap ways, and their elevations come from the app's terrain model. The Go to proposals came from Apple Maps directions. Navigation and climb figures come from simulated rides. Newer builds can differ. Only the explanatory number markers have been added.
+The numbered images are actual app screenshots, captured on new iPhone simulators with fictional data: the map, Go to, route details, 3D, navigation and climb images on 4 December 2026 with version 1.4 (build 107), the panorama on 11 December 2026 (build 119) and Saved Routes on 18 December 2026 with version 1.5.1 (build 122). The sample routes «Thunersee» and «Grosse Scheidegg» were calculated with the app's offline routing on OpenStreetMap ways, and their elevations come from the app's terrain model. The Go to proposals came from Apple Maps directions. Navigation and climb figures come from simulated rides. Newer builds can differ. Only the explanatory number markers have been added.
 
 ## Map and search
 
@@ -194,7 +194,7 @@ Without an elevation profile the time is the distance at the set speed. Stops, t
 
 <div class="screenshot-guide__image" markdown="1">
 
-![Saved Routes with the sample route and numbered controls](img/saved-routes.webp){ width=300 }
+![Saved Routes with three sample routes and numbered controls](img/saved-routes.webp){ width=300 }
 
 </div>
 
@@ -202,8 +202,8 @@ Without an elevation profile the time is the distance at the set speed. Stops, t
 
 | # | Element | Function |
 | --- | --- | --- |
-| 1 | Import GPX | Load a GPX file from Files |
-| 2 | Search | Filter routes by name |
+| 1 | Select | Pick several or all routes to move them into a folder, share them as GPX or delete them with one confirmation |
+| 2 | Import GPX | Load a GPX file from Files |
 | 3 | Route type | Planned route or recorded ride, with distance and date |
 | 4 | Actions | Load, Simulate Route, Rename…, Move to Folder, Share GPX, Export as KML or Delete… |
 | 5 | New folder | Create a coloured folder |
@@ -211,6 +211,8 @@ Without an elevation profile the time is the distance at the set speed. Stops, t
 </div>
 
 </div>
+
+Search by name filters the list; swipe down on the list if the search field is hidden.
 
 ### Saved pins
 
