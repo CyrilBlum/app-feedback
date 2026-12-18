@@ -4,7 +4,7 @@ We Weight keeps a weight log and a plan of self-chosen bulk, cut and maintenance
 
 | Topic | Details |
 | --- | --- |
-| Platform | iPhone, iOS 18.5 or later |
+| Platform | iPhone, iOS 18.5 or later. An Android version is in development and not yet available in any store, see [We Weight for Android](android.md). |
 | Interface | English |
 | Account | None for local use. A GitHub account and repository are needed only for optional repository exports. |
 | Storage | Measurements and goal phases are stored locally. The GitHub token is stored in the iOS Keychain. |

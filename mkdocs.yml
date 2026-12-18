@@ -112,6 +112,7 @@ nav:
       - Overview: weweight/index.md
       - Features: weweight/features.md
       - Data and exports: weweight/data-and-exports.md
+      - Android: weweight/android.md
       - Changelog: weweight/changelog.md
       - Feedback and development: weweight/feedback.md
 
