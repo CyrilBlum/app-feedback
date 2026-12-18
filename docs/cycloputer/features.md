@@ -2,7 +2,7 @@
 
 Control names below use the English interface. In German, the app follows the iPhone language.
 
-The numbered images are actual app screenshots from build 50, captured on a new iPhone simulator on 5 November 2026. The sample route «Aare Bern» was calculated with the app's offline routing on OpenStreetMap ways, and its elevations come from the app's terrain model. Navigation and climb figures come from simulated rides on public test routes. Newer builds can differ. Only the explanatory number markers have been added.
+The numbered images are actual app screenshots, captured on new iPhone simulators with fictional data: the map, Go to, route details, 3D, navigation and climb images on 4 December 2026 with version 1.4 (build 107), and the panorama on 11 December 2026 (build 119). The Saved Routes image is still the capture of build 50 from 5 November 2026, with the sample route «Aare Bern» and the earlier blue app colour. The sample routes «Thunersee» and «Grosse Scheidegg» were calculated with the app's offline routing on OpenStreetMap ways, and their elevations come from the app's terrain model. The Go to proposals came from Apple Maps directions. Navigation and climb figures come from simulated rides. Newer builds can differ. Only the explanatory number markers have been added.
 
 ## Map and search
 
@@ -10,7 +10,7 @@ The numbered images are actual app screenshots from build 50, captured on a new 
 
 <div class="screenshot-guide__image" markdown="1">
 
-![Map with the sample route Aare Bern, its route card and numbered controls](img/map-route.webp){ width=300 }
+![Map with the sample route Thunersee, its route card and numbered controls](img/map-route.webp){ width=300 }
 
 </div>
 
@@ -46,13 +46,30 @@ Open Search in the map menu for place/address search or nearby categories such a
 
 Available from version 1.5. Open Map menu › Panorama, or tap the mountain button on a place's «Go to» card. The panorama is a line drawing of the ridges around the viewpoint. The iPhone computes it from the map's own elevation data up to 250 km away, taking Earth curvature and refraction into account. Peak names and heights come from OpenStreetMap. Pinch to zoom in on small or distant peaks.
 
-| Control | Function |
-| --- | --- |
-| View mode | Turn the drawing with a finger, follow the compass by holding the iPhone up, or show the back camera image behind the drawing and drag the drawing into place |
-| Peaks | List and search the visible peaks; «Show me» turns the view to a peak |
-| Peak card | Height, distance, direction and a line-of-sight profile; show the peak on the map, save it as a pin, search Wikipedia or fly there |
-| Height | Raise the viewpoint above the ground, up to 8000 m |
-| Sun & moon | Sun and moon paths for a chosen date and time, with rise and set on the horizon and behind the mountains |
+<div class="screenshot-guide" markdown="1">
+
+<div class="screenshot-guide__image" markdown="1">
+
+![Panorama from Männlichen towards Eiger, Mönch and Jungfrau with numbered controls](img/panorama.webp){ width=300 }
+
+</div>
+
+<div class="screenshot-guide__details" markdown="1">
+
+| # | Element | Function |
+| --- | --- | --- |
+| 1 | Close | Return to the map |
+| 2 | Viewpoint | Name and height of the viewpoint and how far the drawing reaches |
+| 3 | View mode | Turn the drawing with a finger, follow the compass by holding the iPhone up, or show the back camera image behind the drawing and drag the drawing into place |
+| 4 | Panorama options | My location, Show viewpoint on map, hidden peaks, sun and moon paths, saved pins, Reset alignment and Share picture |
+| 5 | Direction | Compass direction of the middle of the view |
+| 6 | Peak | Name and height. Tap a peak for its card: height, distance, direction and a line-of-sight profile; show the peak on the map, save it as a pin, search Wikipedia or fly there |
+| 7 | Sun and moon paths | The sun's path in orange and the moon's in grey, with the hours |
+| 8 | Height, Sun & moon, Peaks | Raise the viewpoint above the ground, up to 8000 m; choose a date and time for the sun and moon paths, with rise and set on the horizon and behind the mountains; list and search the visible peaks, where «Show me» turns the view to a peak |
+
+</div>
+
+</div>
 
 The viewpoint is your GPS position, a place on the map or a peak you flew to. Saved pins appear in the panorama. The panorama says when terrain or peaks could not be loaded. Areas you have looked at are kept on the iPhone (up to 400 MB), so they open quickly and also work offline, as do downloaded offline areas. The camera image is neither stored nor sent; a picture is made only when you tap Share picture.
 
@@ -64,7 +81,7 @@ The drawing is computed from elevation data and can differ from what you see. Pe
 
 <div class="screenshot-guide__image" markdown="1">
 
-![3D view of Bern with numbered mode and gesture controls](img/terrain-3d.webp){ width=300 }
+![3D view of the Jungfrau region with numbered mode controls](img/terrain-3d.webp){ width=300 }
 
 </div>
 
@@ -75,8 +92,8 @@ The drawing is computed from elevation data and can differ from what you see. Pe
 | 1 | Close | Return to the flat map |
 | 2 | Manual | Pan, pinch, rotate and tilt with touch gestures |
 | 3 | Tilt | Move the terrain view by tilting the iPhone |
-| 4 | 2D | Return to a top-down view in Manual mode |
-| 5 | Gesture help | Explains the available gestures for the selected mode |
+| 4 | Gesture help | Explains the available gestures for the selected mode |
+| 5 | 2D | Return to a top-down view in Manual mode |
 
 </div>
 
@@ -135,7 +152,7 @@ Press and hold a place on the map or pick a search result, choose the travel mod
 
 <div class="screenshot-guide__image" markdown="1">
 
-![Route details with numbered statistics, elevation and file controls](img/route-details.webp){ width=300 }
+![Route details of the sample route Grosse Scheidegg with numbered statistics, elevation and file controls](img/route-details.webp){ width=300 }
 
 </div>
 
@@ -215,7 +232,7 @@ Start navigation follows a loaded or proposed route with turn prompts, street na
 
 <div class="screenshot-guide__image" markdown="1">
 
-![Navigation with turn instruction, speed and elevation profile during a simulated test ride](img/navigation.webp){ width=300 }
+![Navigation along the Thunersee sample route with turn instruction, speed and elevation profile during a simulated ride](img/navigation.webp){ width=300 }
 
 </div>
 
@@ -223,15 +240,14 @@ Start navigation follows a loaded or proposed route with turn prompts, street na
 
 | # | Element | Function |
 | --- | --- | --- |
-| 1 | Next turn | Instruction and distance to the turn |
-| 2 | Following turn | Preview of the instruction after that |
+| 1 | Next turn | Distance to the turn |
+| 2 | Instruction | What to do at the turn and, when the next one follows soon, that one too |
 | 3 | Rider marker | Position along the route; simulated in this image |
-| 4 | Remaining, arrival, speed | Remaining distance, arrival time and current GPS speed |
-| 5 | Mountain | Show or hide the elevation profile (remembered) |
+| 4 | Remaining, arrival, speed | Remaining distance, arrival time and current GPS speed; tap a figure to show another one in its place (the dots show which) |
+| 5 | Palette | Colour the route line by grade |
 | 6 | Speaker | Mute or enable spoken guidance |
 | 7 | Close | End navigation |
-| 8 | Climb left and profile | Elevation gain still ahead and the route profile with your position; on a climb the climb's own profile takes its place |
-| 9 | Test drive controls | Pause, test a detour and adjust the simulated speed; these controls belong to the simulation |
+| 8 | Climb left and profile | Elevation gain still ahead and the route profile with your position; on a climb the climb's own profile takes its place. Swipe the bar to show or hide the profile |
 
 </div>
 
@@ -247,7 +263,7 @@ Simulate previews the route without recording a real ride. Its controls let you 
 
 <div class="screenshot-guide__image" markdown="1">
 
-![Climb simulation on the Furka test route with numbered profile and playback controls](img/climb.webp){ width=300 }
+![Climb simulation on the Grosse Scheidegg sample route with numbered profile and playback controls](img/climb.webp){ width=300 }
 
 </div>
 
@@ -257,12 +273,12 @@ Simulate previews the route without recording a real ride. Its controls let you 
 | --- | --- | --- |
 | 1 | Palette | Colour the route by grade segments |
 | 2 | Climb figures | Average grade ahead, distance to the summit and elevation remaining |
-| 3 | Climb profile | The climb's elevation with the simulated position |
-| 4 | Grade segments | Grade of each segment of the climb |
-| 5 | Route profile | Whole route with its climbs highlighted |
+| 3 | Climb, Whole route | Show the climb's profile or the whole route with its climbs highlighted |
+| 4 | Profile | Elevation with the simulated position |
+| 5 | Grade segments | Grade of each segment of the climb |
 | 6 | Previous, Start, Summit | Jump between climbs and their landmarks |
 | 7 | Speed slider | Change the simulated rider's speed |
-| 8 | Route totals | Distance, climb and riding time for the example route |
+| 8 | Route totals | Distance, climb and riding time for the sample route |
 
 </div>
 
