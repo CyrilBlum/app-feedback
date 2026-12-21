@@ -2,6 +2,17 @@
 
 All changes to Pixel Porter, newest first. The same list is in the app under Settings › Feedback and Development › What's New (Mac: Help › What's New in Pixel Porter).
 
+## 1.2.3 (2026-12-21)
+
+### Improved
+
+- **Crash reports in the diagnostic log.** If Pixel Porter closes unexpectedly or stops responding, the system hands the app a report later. Export Diagnostic Log now includes these reports, so you can send them with your feedback. *(Settings)*
+
+### Fixed
+
+- **Fewer unexpected closes with large libraries.** Pixel Porter now uses much less memory when you browse photos, open offloaded items and look at the Deletions tab. Before, it could close unexpectedly on iPhones with many photos or with large videos on the server. Photos in the viewer now load at up to 4096 pixels on the long side, as on the Mac. *(Gallery)*
+- **Photo viewer stays responsive while marking.** Marking photos as reviewed or for deletion no longer checks the whole library after every tap. In large libraries this could make the photo viewer stop responding. *(Gallery)*
+
 ## 1.2.2 (2026-12-17)
 
 ### Improved

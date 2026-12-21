@@ -2,6 +2,16 @@
 
 All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New in Pixel Porter (up to Mac 1.0.2: Help › What's New). iPhone versions: [changelog](changelog.md).
 
+## 1.0.4 (2026-12-21)
+
+### Improved
+
+- **Crash reports in the diagnostic log.** If Pixel Porter quits unexpectedly or stops responding, the system hands the app a report later. The exported log now includes these reports, so you can send them with your feedback.
+
+### Fixed
+
+- **Less memory for previews and server files.** Pixel Porter now uses less memory for photo previews and for thumbnails of items that are only on the server. Files from the server are no longer loaded into memory as a whole.
+
 ## 1.0.3 (2026-12-17)
 
 ### Improved
