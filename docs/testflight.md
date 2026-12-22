@@ -36,11 +36,37 @@ Uploaded 22.12.2026; on the App Store: 1.5.1, App Store: pending developer relea
 - **Settings reorganised.** The "Profil" tab is now called "Einstellungen" (Settings) and has a gear symbol. After children and health come "Konto und Synchronisation" (Account and sync), "Ihre Daten" (Your data: export, import and "Alle Daten löschen"), "Hilfe" (Help), "Feedback und Entwicklung" (Feedback and development) and "Über" (About) with version and build. The liability notice is under "Über › Nutzung auf eigenes Risiko". *(Einstellungen)*
 - **More consistent dialogs and empty lists.** Before deleting a child, an event or all data, the app asks with a menu at the bottom of the screen. An empty gallery, timeline and tracking history show the same kind of notice. Buttons that ask first end with "…". *(ganze App)*
 
+## Clever Calendar
+
+Guide: [Clever Calendar](clevercalendar/index.md)
+
+### Mac 1.0.2 (106)
+
+Uploaded 22.12.2026; on the App Store: 1.0.1.
+
+#### 1.0.2 (in development)
+
+- **Fixed.** Subscriptions whose feed starts with a byte order mark (an invisible mark some servers put at the start of the text) were refused as "not an iCalendar file". They are now read like any other feed.
+- **Improved.** The week view opens on the whole current week, from the first weekday to the last (Monday to Sunday by default), on the Mac, the iPad and the iPhone on its side, and so does switching to the week view. The upright iPhone still starts with today.
+- **New.** Undo (⌘Z, or shaking the iPhone) also works for reminders of Rapid Reminders and other accounts on this device. A deleted Rapid Reminders reminder comes back from Recently Deleted with all its details; other reminders are created again. Ticking off a repeating reminder cannot be undone this way.
+- **New (Mac).** Pointing at a button in the toolbar or the sidebar shows its name and keyboard shortcut at once, in the same style as the event tooltip. The view picker lists every view with its shortcut.
+- **New (Mac).** The arrow keys turn the page in the calendar window. Left and right go back or forward by a day, the shown week, a month or a year, depending on the view; up and down go by the next larger unit (a week in the day view, a month in the week view, a year in the month and year views).
+- **Changed.** Events with times that last a day or more are drawn in the hours of every day they cover in the day and week views, no longer in the all-day area. Turning "All-day" off keeps the event's days: it then runs from 08:00 on the first day to 20:00 on the last day.
+- **Fixed.** Deleting a repeating reminder asks whether to delete only this one or all future ones. Only this one moves the reminder to its next date.
+- **New.** Siri and Shortcuts. Ask "What's next in Clever Calendar" to hear your next event or reminder without opening the app; "New event in Clever Calendar" and "Show today in Clever Calendar" open the app there. The three actions also appear in the Shortcuts app and in Spotlight without any setup.
+- **New.** Travel time is shown above the event in the day and week views, and the event's alerts count from when you have to leave. An alert "At time of event" then says "Time to leave".
+- **New.** With an account, the week start, week numbers, time zone support and default alerts follow you to your other devices once you change them on one. Settings you never changed stay as they are on each device.
+- **New.** When someone accepts or declines your invitation to a shared calendar, the owner and the admins see it in the activity centre.
+- **New.** Importing from Apple Calendar can be cancelled while it reads. Nothing half-imported is kept from the calendar it was reading.
+- **Changed.** Subscriptions and opened calendar files are read in the background, so the app stays responsive with large files. A subscription larger than 20 MB is no longer downloaded in full; it stops with an error.
+- **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
+- **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
+
 ## Cycloputer
 
 Guide: [Cycloputer](cycloputer/index.md)
 
-### iOS 1.6 (126)
+### iOS 1.6 (127)
 
 Uploaded 22.12.2026; on the App Store: 1.5.1.
 
@@ -60,6 +86,7 @@ Uploaded 22.12.2026; on the App Store: 1.5.1.
 ##### Fixed
 
 - Saving after the app was closed. If Cycloputer was closed during the navigation of an unsaved route, ending that navigation after reopening now asks whether to save the route. End Ride from a control that opens the app now finds the ride that was running and asks whether to save it.
+- Bridges and tunnels in the elevation profile. On bridges and in tunnels the elevation profile now follows the road between both ends instead of the ground in the valley below or the mountain above, so crossing a river no longer shows a steep dip and climb.
 
 ## Muscle Monitor
 
@@ -157,31 +184,20 @@ Uploaded 22.12.2026; on the App Store: 1.4.
 - **Rows without extra space.** Reminders with a one-line title no longer have empty space below the title.
 - **Today follows the clock.** When a new day began while the app stayed open or in the background, Today could still show the previous day, with no reminders, while the app icon already counted overdue ones. Today, its count and the red overdue dates now update at midnight, after sleep, when you return to the app and when a reminder becomes overdue.
 
-### Mac 1.4 (27)
+### Mac 1.5 (28)
 
-Uploaded 21.12.2026; on the App Store: not yet.
+Uploaded 22.12.2026; on the App Store: not yet.
 
-#### 1.4 (2026-12-14)
-
-##### New
-
-- **Settings.** On the iPhone, a Settings row at the bottom of the sidebar gathers your account and sync, AI assistants, your data, help, feedback and the app's version. It replaces the account and info buttons at the top of the dashboard. On the Mac, Settings has the tabs General, Account & Sync, Your Data and About, and Rapid Reminders › About opens the About tab.
-- **AI Connector.** Settings › AI Assistants › AI Connector… shows the address for Claude and local clients such as opencode, explains how they sign in with your Rapid Reminders account, lists the assistants that are connected and disconnects one after asking. On the Mac the local API moved to the same section as Local API on This Mac.
-- **Feedback and help on the Mac.** Help › Send Feedback… opens a form that sends your message straight to the developer, Help › Rapid Reminders Help (Command-?) explains the main features, and Planned and in Progress opens the public list for this app only.
-- **Change your password.** Signed in, Settings › Account & Sync › your account › Change Password on the iPhone, or Change Password… under Account & Sync on the Mac, changes the password with the current one. Other devices are signed out and need the new password; this device stays signed in. Device tokens such as Clever Calendar, Apple Reminders access and assistants keep working unless you choose to end them too.
-- **Keep the reminders of a deleted list.** When you delete a list that still has reminders, Move Reminders and Delete… moves all of them, completed ones included, into another list first. Sections whose name exists there are kept.
+#### 1.5 (2026-12-21)
 
 ##### Improved
 
-- **Up to date in the background.** On the iPhone, Rapid Reminders now also syncs now and then while it is closed (Background App Refresh), so the overdue count on the app icon, the widgets and the watch include reminders added or moved on other devices, in Clever Calendar or by an assistant. How often iOS allows this depends on how much you use the app.
-- **Clearer controls.** Sign Out… asks first and says what stays. Deleting a reminder, a list, all lists or the account, revoking a device token, leaving a shared list, resetting the subscription link, turning off Apple Reminders access, creating a new Apple Reminders password, clearing the sync history and discarding unsaved changes ask with a titled question. On the Mac, Settings › Your Data also imports from Apple Reminders. Empty lists and searches show a short explanation. Sync Now on the Mac is Shift-Command-R. The What's New notice closes with Continue.
-- **Text fields on the Mac.** The remaining Mac fields (list name, link, people, new tag, share user name and invite codes) are typed left-aligned, with the field name as a grey placeholder instead of a label beside the field.
+- **Suggestions from completed items.** While you type a new reminder, completed items of the list that contain the text appear above the field on the iPhone and in a list below it on the Mac. Tap or click one to bring it back; on the Mac the arrow keys and Return pick one too, and in a section it comes back into that section.
 
 ##### Fixed
 
-- **Encryption described correctly.** Several texts still said that Rapid Reminders has no end-to-end encryption. They now explain that lists you encrypt are readable only on your devices and for the people you share them with, and that other lists stay readable on the server.
-- **Privacy policy in English.** The privacy policy link in the feedback form opens the English page, like every other link in the app.
-- **Rows no longer cut off on the Mac.** When a sync brought a reminder from another list into Today or a search while it was open, its row on the Mac could be too low, so the check circle and the line with list and date were cut off.
+- **Rows without extra space.** Reminders with a one-line title no longer have empty space below the title.
+- **Today follows the clock.** When a new day began while the app stayed open or in the background, Today could still show the previous day, with no reminders, while the app icon already counted overdue ones. Today, its count and the red overdue dates now update at midnight, after sleep, when you return to the app and when a reminder becomes overdue.
 
 ## Screen Snip Studio
 

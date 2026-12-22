@@ -18,6 +18,7 @@ The same changes are listed in the app under Settings › Feedback and Developme
 ### Fixed
 
 - Saving after the app was closed. If Cycloputer was closed during the navigation of an unsaved route, ending that navigation after reopening now asks whether to save the route. End Ride from a control that opens the app now finds the ride that was running and asks whether to save it.
+- Bridges and tunnels in the elevation profile. On bridges and in tunnels the elevation profile now follows the road between both ends instead of the ground in the valley below or the mountain above, so crossing a river no longer shows a steep dip and climb.
 
 ## 1.5.1 (2026-12-14)
 
