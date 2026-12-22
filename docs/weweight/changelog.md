@@ -2,12 +2,22 @@
 
 The same changes are listed in Settings › What's New. These entries describe implemented changes and do not confirm App Store availability.
 
-## 1.3.2 (2026-12-14)
+## 1.3.2 (2026-12-22)
 
 ### Improved
 
 - **Tidier Settings.** Settings now ends with Your Data, Help, Feedback and Development, and a new About section with the version and build, Use at Your Own Risk, the privacy policy and the product page. Planned and in Progress opens the public list filtered to We Weight.
 - **Consistent wording.** Titles and buttons use title case, actions that ask first end in an ellipsis, and deleting several measurements or phases or replacing the goal history now asks with a dialog at the bottom of the screen.
+
+### Fixed
+
+- **Older imports stay.** If you let We Weight read only recent data in Health (iOS 27 and later), an import keeps your older imported measurements and says so. Before, it deleted these copies; the data in Health was never changed.
+- **Undo takes back one step only.** Shake to Undo no longer takes back an import or entry made after the change it undoes.
+- **Current phase and today's values.** A goal phase counts for its whole first and last day, also when it was imported from CSV. The average, today's target and the current phase follow the clock over midnight.
+- **Delete All Data and unreadable data.** Delete All Data also deletes the copies kept of data that could not be read, and every such state now gets a copy of its own.
+- **Nothing looks saved that is not.** An import of more measurements than We Weight can store (about 38,000) is reported, and the earlier copies stay. Before, it looked complete and was gone after the next start.
+- **GitHub and files.** Uploads, Test Repository and feedback never follow a redirect to another address; a renamed repository is explained. Import CSV refuses files above 1 MB.
+- **Mistyped weights.** An absurdly large weight no longer distorts later 7-day averages or makes its row hard to use. VoiceOver reads the headings of the main screen and the result of an import.
 
 ## 1.3.1 (2026-12-09)
 

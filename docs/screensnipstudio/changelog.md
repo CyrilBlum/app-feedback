@@ -2,6 +2,12 @@
 
 Generated from the app's canonical change history, also shown in the menu bar's What's New window. Entries describe implemented changes and do not announce distribution availability.
 
+## 1.1.4 (2026-12-22)
+
+### Improved
+
+- System menus in your language. macOS menus and the screen recording prompt now follow the system language in all ten languages.
+
 ## 1.1.3 (2026-12-16)
 
 ### New

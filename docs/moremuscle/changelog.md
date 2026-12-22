@@ -2,20 +2,45 @@
 
 The same changes are listed in Settings › Feedback and Development › What's New (up to version 1.0.2: More › What's New). These entries describe the current implementation and do not confirm App Store availability.
 
+## 1.0.4
+
+### New
+
+- **How clean was it?.** Below the sets of each exercise, a slider from 1 to 10 records how clean you did it.
+- **How you feel that day.** After a workout, sliders record how you feel that day: feeling, motivation, tiredness and muscle soreness. You can rate how clean each exercise was there too, and change everything later under Edit Workout. All ratings are optional, appear in the workout history and are part of the CSV export.
+- **A small celebration.** Finishing a workout ends with a small celebration: your new achievements, such as personal records, milestones, weeks in a row and most volume, and the key figures of the workout.
+- **Kilograms or pounds per exercise.** Tap the unit above the weights in a workout and choose where it applies: only this exercise (kept for all future workouts), all exercises with the same equipment, for example all cable exercises, or all exercises of the workout. Settings › Weight Units by Exercise shows and changes the units of equipment and exercises. Logged weights stay the same; totals and body weight use the general unit.
+
+### Fixed
+
+- **Unit change while typing.** Changing the unit while typing a weight converts the number instead of reading it in the new unit.
+- **Plus and minus in the keypad.** Plus and minus no longer clear a weight with decimals where the region uses a decimal comma.
+- **Note of an exercise.** The note of an exercise no longer shows a white block on its sheet, and the keyboard is ready at once.
+- **Repeat from the workout history.** + › Workout History › Repeat this workout now opens the new workout. Before, it started hidden behind the sheet, without the bar at the bottom.
+- **Workout bar.** A tap anywhere on the bar of a minimised workout opens it again, also in the empty middle.
+- **Apple Watch widget.** On the Apple Watch, the widget is no longer cut off at the top and bottom. It shows as many lines as fit: exercise, set, time and rest on the watch face, plus the progress bar in the Smart Stack. The running workout in the Smart Stack fits small watches too.
+
 ## 1.0.3
 
 ### New
 
 - **Settings tab.** The More tab is now called Settings and has a gear symbol. Your own settings come first, followed by account and sync, AI assistants, your data, help, feedback and About, where the version and build are shown.
+- **Set counter in the workout.** Under the time, a running workout shows how many of its sets are done, for example 7/18, with a thin bar. Warm-up sets count too, and the total changes when you add or delete sets.
+- **Open and edit past workouts from the history.** Tap a workout in an exercise's history to open it in full. Edit Workout changes weights, reps, sets, set types, notes, the date and time, the unit you type in and whether a weight is the total or per side.
+- **Correct weights in several workouts.** In an exercise's history, Correct Weights… fixes weights typed in the wrong unit, for example pounds that were really kilograms, or gives several sets one weight. A preview shows every change before it is saved, and Undo takes it back. Statistics, records and charts follow at once.
 
 ### Improved
 
 - **AI connector under Settings.** The AI connector is now under Settings › AI Assistants instead of Account. The screen shows first whether it is on, and disconnecting an assistant asks before it happens.
 - **Questions before deleting.** Deleting a program, a gym or a saved workout asks at the bottom of the screen, and buttons that ask first end in "…".
+- **New app icon.** The app icon now shows the barbell as a line drawing, in the same style as the other apps by Cyril Blum.
+- **Exercise search that forgives.** The exercise search finds exercises despite small typos, with or without spaces and hyphens, in English and German (Kniebeuge finds the squat) and by muscle, for example lat, chest, Brust or hamstrings. The best matches come first.
+- **Fields stay above the keyboard.** When you edit a workout, the keyboard has buttons for the previous and next field and Done, and the field you type in stays visible above it, also for the last sets and new ones. In a running workout, the set you edit moves above the keypad also when the keypad first appears.
 
 ### Fixed
 
 - **Planned and in progress.** Settings › Feedback and Development › Planned and in Progress shows this app's requests again after the label on the public tracker was renamed.
+- **Shortcuts on small iPhones.** On smaller iPhones, VoiceOver now reaches every shortcut under +, also Empty Workout and the others below the half-height sheet.
 
 ## 1.0.2
 

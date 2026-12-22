@@ -2,6 +2,17 @@
 
 The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.3: About & Usage › What's New). These entries describe implemented changes and do not confirm App Store availability.
 
+## 1.5 (2026-12-21)
+
+### Improved
+
+- **Suggestions from completed items.** While you type a new reminder, completed items of the list that contain the text appear above the field on the iPhone and in a list below it on the Mac. Tap or click one to bring it back; on the Mac the arrow keys and Return pick one too, and in a section it comes back into that section.
+
+### Fixed
+
+- **Rows without extra space.** Reminders with a one-line title no longer have empty space below the title.
+- **Today follows the clock.** When a new day began while the app stayed open or in the background, Today could still show the previous day, with no reminders, while the app icon already counted overdue ones. Today, its count and the red overdue dates now update at midnight, after sleep, when you return to the app and when a reminder becomes overdue.
+
 ## 1.4 (2026-12-14)
 
 ### New
@@ -9,15 +20,20 @@ The same changes are listed in the app under Settings › Feedback and Developme
 - **Settings.** On the iPhone, a Settings row at the bottom of the sidebar gathers your account and sync, AI assistants, your data, help, feedback and the app's version. It replaces the account and info buttons at the top of the dashboard. On the Mac, Settings has the tabs General, Account & Sync, Your Data and About, and Rapid Reminders › About opens the About tab.
 - **AI Connector.** Settings › AI Assistants › AI Connector… shows the address for Claude and local clients such as opencode, explains how they sign in with your Rapid Reminders account, lists the assistants that are connected and disconnects one after asking. On the Mac the local API moved to the same section as Local API on This Mac.
 - **Feedback and help on the Mac.** Help › Send Feedback… opens a form that sends your message straight to the developer, Help › Rapid Reminders Help (Command-?) explains the main features, and Planned and in Progress opens the public list for this app only.
+- **Change your password.** Signed in, Settings › Account & Sync › your account › Change Password on the iPhone, or Change Password… under Account & Sync on the Mac, changes the password with the current one. Other devices are signed out and need the new password; this device stays signed in. Device tokens such as Clever Calendar, Apple Reminders access and assistants keep working unless you choose to end them too.
+- **Keep the reminders of a deleted list.** When you delete a list that still has reminders, Move Reminders and Delete… moves all of them, completed ones included, into another list first. Sections whose name exists there are kept.
 
 ### Improved
 
+- **Up to date in the background.** On the iPhone, Rapid Reminders now also syncs now and then while it is closed (Background App Refresh), so the overdue count on the app icon, the widgets and the watch include reminders added or moved on other devices, in Clever Calendar or by an assistant. How often iOS allows this depends on how much you use the app.
 - **Clearer controls.** Sign Out… asks first and says what stays. Deleting a reminder, a list, all lists or the account, revoking a device token, leaving a shared list, resetting the subscription link, turning off Apple Reminders access, creating a new Apple Reminders password, clearing the sync history and discarding unsaved changes ask with a titled question. On the Mac, Settings › Your Data also imports from Apple Reminders. Empty lists and searches show a short explanation. Sync Now on the Mac is Shift-Command-R. The What's New notice closes with Continue.
+- **Text fields on the Mac.** The remaining Mac fields (list name, link, people, new tag, share user name and invite codes) are typed left-aligned, with the field name as a grey placeholder instead of a label beside the field.
 
 ### Fixed
 
 - **Encryption described correctly.** Several texts still said that Rapid Reminders has no end-to-end encryption. They now explain that lists you encrypt are readable only on your devices and for the people you share them with, and that other lists stay readable on the server.
 - **Privacy policy in English.** The privacy policy link in the feedback form opens the English page, like every other link in the app.
+- **Rows no longer cut off on the Mac.** When a sync brought a reminder from another list into Today or a search while it was open, its row on the Mac could be too low, so the check circle and the line with list and date were cut off.
 
 ## 1.3 (2026-12-08)
 
