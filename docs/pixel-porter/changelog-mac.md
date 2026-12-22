@@ -2,6 +2,12 @@
 
 All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New in Pixel Porter (up to Mac 1.0.2: Help › What's New). iPhone versions: [changelog](changelog.md).
 
+## 1.0.5 (2026-12-22)
+
+### Fixed
+
+- **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every mark, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding.
+
 ## 1.0.4 (2026-12-21)
 
 ### Improved
@@ -10,7 +16,6 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### Fixed
 
-- **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every tap, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding.
 - **Less memory for previews and server files.** Pixel Porter now uses less memory for photo previews and for thumbnails of items that are only on the server. Files from the server are no longer loaded into memory as a whole.
 
 ## 1.0.3 (2026-12-17)

@@ -156,9 +156,15 @@ Uploaded 22.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.3 (141)
+### iOS 1.2.4 (142)
 
-Uploaded 21.12.2026; on the App Store: 1.2.2, App Store: pending developer release.
+Uploaded 22.12.2026; on the App Store: 1.2.2.
+
+#### 1.2.4 (2026-12-22)
+
+##### Fixed
+
+- **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every tap, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding. *(Gallery)*
 
 #### 1.2.3 (2026-12-21)
 
@@ -168,24 +174,18 @@ Uploaded 21.12.2026; on the App Store: 1.2.2, App Store: pending developer relea
 
 ##### Fixed
 
-- **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every tap, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding. *(Gallery)*
 - **Fewer unexpected closes with large libraries.** Pixel Porter now uses much less memory when you browse photos, open offloaded items and look at the Deletions tab. Before, it could close unexpectedly on iPhones with many photos or with large videos on the server. Photos in the viewer now load at up to 4096 pixels on the long side, as on the Mac. *(Gallery)*
 - **Photo viewer stays responsive while marking.** Marking photos as reviewed or for deletion no longer checks the whole library after every tap. In large libraries this could make the photo viewer stop responding. *(Gallery)*
 
-### Mac 1.0.4 (23)
+### Mac 1.0.5 (24)
 
-Uploaded 21.12.2026; on the App Store: 1.0.3, App Store: in review.
+Uploaded 22.12.2026; on the App Store: 1.0.4.
 
-#### 1.0.4 (2026-12-21)
-
-##### Improved
-
-- **Crash reports in the diagnostic log.** If Pixel Porter quits unexpectedly or stops responding, the system hands the app a report later. The exported log now includes these reports, so you can send them with your feedback.
+#### 1.0.5 (2026-12-22)
 
 ##### Fixed
 
-- **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every tap, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding.
-- **Less memory for previews and server files.** Pixel Porter now uses less memory for photo previews and for thumbnails of items that are only on the server. Files from the server are no longer loaded into memory as a whole.
+- **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every mark, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding.
 
 ## Rapid Reminders
 
@@ -249,9 +249,9 @@ No changelog entry for this version yet.
 
 Guide: [Vocab Vault](vocab-vault/index.md)
 
-### iOS 1.1.2 (18)
+### iOS 1.1.2 (19)
 
-Uploaded 15.12.2026; on the App Store: 1.1.
+Uploaded 22.12.2026; on the App Store: 1.1.
 
 #### 1.1.2 (2026-12-14)
 
