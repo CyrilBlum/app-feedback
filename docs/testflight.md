@@ -40,6 +40,28 @@ Uploaded 22.12.2026; on the App Store: 1.5.1, App Store: pending developer relea
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
+### iOS 1.0.2 (106)
+
+Uploaded 22.12.2026; on the App Store: 1.0.1.
+
+#### 1.0.2 (in development)
+
+- **Fixed.** Subscriptions whose feed starts with a byte order mark (an invisible mark some servers put at the start of the text) were refused as "not an iCalendar file". They are now read like any other feed.
+- **Improved.** The week view opens on the whole current week, from the first weekday to the last (Monday to Sunday by default), on the Mac, the iPad and the iPhone on its side, and so does switching to the week view. The upright iPhone still starts with today.
+- **New.** Undo (⌘Z, or shaking the iPhone) also works for reminders of Rapid Reminders and other accounts on this device. A deleted Rapid Reminders reminder comes back from Recently Deleted with all its details; other reminders are created again. Ticking off a repeating reminder cannot be undone this way.
+- **New (Mac).** Pointing at a button in the toolbar or the sidebar shows its name and keyboard shortcut at once, in the same style as the event tooltip. The view picker lists every view with its shortcut.
+- **New (Mac).** The arrow keys turn the page in the calendar window. Left and right go back or forward by a day, the shown week, a month or a year, depending on the view; up and down go by the next larger unit (a week in the day view, a month in the week view, a year in the month and year views).
+- **Changed.** Events with times that last a day or more are drawn in the hours of every day they cover in the day and week views, no longer in the all-day area. Turning "All-day" off keeps the event's days: it then runs from 08:00 on the first day to 20:00 on the last day.
+- **Fixed.** Deleting a repeating reminder asks whether to delete only this one or all future ones. Only this one moves the reminder to its next date.
+- **New.** Siri and Shortcuts. Ask "What's next in Clever Calendar" to hear your next event or reminder without opening the app; "New event in Clever Calendar" and "Show today in Clever Calendar" open the app there. The three actions also appear in the Shortcuts app and in Spotlight without any setup.
+- **New.** Travel time is shown above the event in the day and week views, and the event's alerts count from when you have to leave. An alert "At time of event" then says "Time to leave".
+- **New.** With an account, the week start, week numbers, time zone support and default alerts follow you to your other devices once you change them on one. Settings you never changed stay as they are on each device.
+- **New.** When someone accepts or declines your invitation to a shared calendar, the owner and the admins see it in the activity centre.
+- **New.** Importing from Apple Calendar can be cancelled while it reads. Nothing half-imported is kept from the calendar it was reading.
+- **Changed.** Subscriptions and opened calendar files are read in the background, so the app stays responsive with large files. A subscription larger than 20 MB is no longer downloaded in full; it stops with an error.
+- **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
+- **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
+
 ### Mac 1.0.2 (106)
 
 Uploaded 22.12.2026; on the App Store: 1.0.1.
@@ -118,9 +140,9 @@ Uploaded 22.12.2026; on the App Store: 1.0.3.
 
 Guide: [Nifty Notes](nifty-notes/index.md)
 
-### iOS 1.0.1 (18)
+### iOS 1.0.1 (19)
 
-Uploaded 18.12.2026; on the App Store: not yet.
+Uploaded 22.12.2026; on the App Store: not yet.
 
 #### 1.0.1 (in development)
 
@@ -269,9 +291,9 @@ Uploaded 15.12.2026; on the App Store: 1.1.
 
 Guide: [We Weight](weweight/index.md)
 
-### iOS 1.3.2 (18)
+### iOS 1.3.2 (19)
 
-Uploaded 15.12.2026; on the App Store: 1.3.1.
+Uploaded 22.12.2026; on the App Store: 1.3.1.
 
 #### 1.3.2 (2026-12-22)
 
