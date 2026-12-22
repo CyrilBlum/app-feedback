@@ -53,17 +53,17 @@ Do not use floated images for these pairs.
 
 | App | Platform | Issues |
 | --- | --- | --- |
-| Better Baby Book | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Better+Baby+Book%22) |
-| Clever Calendar | iOS, iPadOS, macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Clever+Calendar%22) |
-| Cycloputer | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Cycloputer%22) |
-| Muscle Monitor (formerly More Muscle) | iOS, watchOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Muscle+Monitor%22) |
-| Nifty Notes | iPadOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Nifty+Notes%22) |
-| Pixel Porter | iOS, macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Pixel+Porter%22) |
-| Rapid Reminders | iOS, macOS, watchOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Rapid+Reminders%22) |
+| Better Baby Book | iOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Better+Baby+Book%22) |
+| Clever Calendar | iOS, iPadOS, macOS, Android and Windows (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Clever+Calendar%22) |
+| Cycloputer | iOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Cycloputer%22) |
+| Muscle Monitor (formerly More Muscle) | iOS, watchOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Muscle+Monitor%22) |
+| Nifty Notes | iPadOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Nifty+Notes%22) |
+| Pixel Porter | iOS, macOS, Android and Windows (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Pixel+Porter%22) |
+| Rapid Reminders | iOS, macOS, watchOS, Android and Windows (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Rapid+Reminders%22) |
 | Screen Snip Studio | macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Screen+Snip+Studio%22) |
-| Time Tracking Tool | iOS, macOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Time+Tracking+Tool%22) |
-| Vocab Vault | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Vocab+Vault%22) |
-| We Weight | iOS | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+We+Weight%22) |
+| Time Tracking Tool | iOS, macOS, Android and Windows (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Time+Tracking+Tool%22) |
+| Vocab Vault | iOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Vocab+Vault%22) |
+| We Weight | iOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+We+Weight%22) |
 
 [Everything in progress right now](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22status%3A+in+progress%22)
 
@@ -76,6 +76,8 @@ Every issue has a type and a status label:
   clearer, faster or more reliable.
 - `status: new` (not yet looked at), `status: planned`, `status: in progress`,
   `status: not planned` (with the reason in a comment).
+- `platform: Android` or `platform: Windows` when only that version of an app
+  is affected. Issues without a platform label concern the app in general.
 
 Before a new issue is opened, existing open and closed issues are searched,
 and duplicates are merged into the existing issue. When a change ships, the
