@@ -118,3 +118,10 @@ nav:
 
 extra_css:
   - stylesheets/extra.css
+
+# "ddd" opens the TestFlight page, which is not in the navigation (scripts/sync-testflight.sh).
+extra_javascript:
+  - javascripts/ddd.js
+
+not_in_nav: |
+  /testflight.md

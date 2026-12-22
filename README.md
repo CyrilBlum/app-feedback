@@ -29,6 +29,12 @@ To update changelogs from local app checkouts, run the relevant script:
 
 The environment variables override each app's default sibling checkout path.
 The docs site is
+TestFlight builds: `scripts/sync-testflight.sh` writes `docs/testflight.md` from the app status
+collector's `status.json` (`APP_STATUS_JSON`) and the synced changelogs: per app the newest TestFlight
+build ahead of the App Store and the changelog sections it adds. The page is not in the navigation
+or the search; typing "ddd" on the site opens it (`docs/javascripts/ddd.js`). It is hidden, not
+protected, so it holds only what may be public. Run it after every upload, after the changelog sync.
+
 English only. Better Baby Book's canonical changelog is German, so its script
 combines `docs/changelog/neuigkeiten.json` with the English texts in
 `scripts/better-baby-book-changelog.en.json` and stops while an entry is missing
