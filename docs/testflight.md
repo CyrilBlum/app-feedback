@@ -5,13 +5,13 @@ search:
 
 # TestFlight builds
 
-Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 22.12.2026.
+Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 23.12.2026.
 
 ## Better Baby Book
 
 Guide: [Better Baby Book](better-baby-book/index.md)
 
-### iOS 1.6.0 (39)
+### iOS 1.6.0 (41)
 
 Uploaded 22.12.2026; on the App Store: 1.5.1, App Store: pending developer release.
 
@@ -103,6 +103,7 @@ Uploaded 22.12.2026; on the App Store: 1.5.1.
 
 - Travel times with stops, learnt from your rides. Riding times and arrival times now include stops at junctions, traffic lights and giving way, more in town with many turns than on country roads. Cycloputer also learns your speed and your stops from your recorded rides (from three rides of at least 2 km; you can switch this off in Settings › General). During navigation the arrival time moves towards your actual pace since the start.
 - Routes stay above the route card. A route you open and the routes proposed to a place are now framed in the free part of the map, above the route card and below the buttons, so no part of the route or your position is hidden behind a panel.
+- The route follows your taps faster. When you plan a route, each new point only waits for its own section: sections already calculated are kept, and the others are requested at the same time instead of one after another.
 - Your position stays above the climb and navigation panels. While you ride, navigate or simulate a route, the map keeps your position and the route ahead in the free part of the map, above the live climb or navigation panel. The simulation's map now moves along with the rider.
 
 ##### Fixed
@@ -114,7 +115,7 @@ Uploaded 22.12.2026; on the App Store: 1.5.1.
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.4 (25)
+### iOS 1.0.4 (27)
 
 Uploaded 22.12.2026; on the App Store: 1.0.3.
 
@@ -156,7 +157,7 @@ Uploaded 22.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.4 (142)
+### iOS 1.2.4 (143)
 
 Uploaded 22.12.2026; on the App Store: 1.2.2.
 
@@ -177,7 +178,7 @@ Uploaded 22.12.2026; on the App Store: 1.2.2.
 - **Fewer unexpected closes with large libraries.** Pixel Porter now uses much less memory when you browse photos, open offloaded items and look at the Deletions tab. Before, it could close unexpectedly on iPhones with many photos or with large videos on the server. Photos in the viewer now load at up to 4096 pixels on the long side, as on the Mac. *(Gallery)*
 - **Photo viewer stays responsive while marking.** Marking photos as reviewed or for deletion no longer checks the whole library after every tap. In large libraries this could make the photo viewer stop responding. *(Gallery)*
 
-### Mac 1.0.5 (24)
+### Mac 1.0.5 (25)
 
 Uploaded 22.12.2026; on the App Store: 1.0.4.
 
@@ -191,7 +192,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (46)
+### iOS 1.5 (47)
 
 Uploaded 22.12.2026; on the App Store: 1.4.
 
@@ -206,7 +207,7 @@ Uploaded 22.12.2026; on the App Store: 1.4.
 - **Rows without extra space.** Reminders with a one-line title no longer have empty space below the title.
 - **Today follows the clock.** When a new day began while the app stayed open or in the background, Today could still show the previous day, with no reminders, while the app icon already counted overdue ones. Today, its count and the red overdue dates now update at midnight, after sleep, when you return to the app and when a reminder becomes overdue.
 
-### Mac 1.5 (28)
+### Mac 1.5 (29)
 
 Uploaded 22.12.2026; on the App Store: not yet.
 
@@ -239,6 +240,12 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
+### iOS 1.4.2 (56)
+
+Uploaded 22.12.2026; on the App Store: 1.4.1.
+
+No changelog entry for this version yet.
+
 ### Mac 1.1 (49)
 
 Uploaded 18.12.2026; on the App Store: not yet.
@@ -249,7 +256,7 @@ No changelog entry for this version yet.
 
 Guide: [Vocab Vault](vocab-vault/index.md)
 
-### iOS 1.1.2 (19)
+### iOS 1.1.2 (20)
 
 Uploaded 22.12.2026; on the App Store: 1.1.
 
@@ -293,7 +300,7 @@ Guide: [We Weight](weweight/index.md)
 
 ### iOS 1.3.2 (19)
 
-Uploaded 22.12.2026; on the App Store: 1.3.1.
+Uploaded 22.12.2026; on the App Store: 1.3.1, App Store: waiting for review.
 
 #### 1.3.2 (2026-12-22)
 
