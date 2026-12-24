@@ -334,7 +334,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (48)
+### iOS 1.5 (49)
 
 Uploaded 24.12.2026; on the App Store: 1.4.
 
@@ -343,6 +343,8 @@ Uploaded 24.12.2026; on the App Store: 1.4.
 ##### New
 
 - **Alerts for due reminders.** Reminders with a time alert you at that time on iPhone and Mac, all-day reminders at 9:00 on their day. Apple Watch shows the iPhone's alerts, and reminders in encrypted lists alert without their title. Settings › Alerts (Mac: Settings › General) turns them off. If you used an earlier version on the iPhone, allow alerts once under Settings › Notifications › Rapid Reminders. A reminder that another device, a list member or an AI assistant adds shortly before its time, and that reaches this device only after that time, alerts right after the sync (once, up to a day late). While this device has not been asked for alerts yet, Settings › Alerts says so and has an Allow Alerts button.
+- **Several alerts per reminder, also urgent.** In a reminder's details, Alerts lists when it alerts: at the due time, 5 minutes to a week before, or for all-day reminders at 09:00 on the day or days before. Add Alert adds more, the minus button removes one, and a repeating reminder keeps its alerts for each next date. Urgent delivers them as time-sensitive notifications, which also appear during a Focus. The alerts sync between iPhone and Mac.
+- **Tappable phone numbers and addresses in notes.** Phone numbers, e-mail addresses, web links and postal addresses in a reminder's notes are links: tap to call, write a mail, open the page, or open the address in Maps. Tapping elsewhere in the notes edits them.
 - **Flags and priorities on the iPhone.** The details of a reminder have Flagged and Priority, rows show a flag and ! to !!!, swiping right flags a reminder, and a Flagged tile on the dashboard lists them, as on the Mac.
 - **Import from Export.** Settings › Your Data on the iPhone and File › Export or Delete All Data on the Mac can read the JSON file of a Rapid Reminders export, also one made on Android or Windows. Its lists and reminders are added to the ones on this device; nothing is replaced, and lists and reminders that are already here are skipped. Signed in, the import first checks your account on the server and leaves out what is there already. Lists that were end-to-end encrypted come in only after you confirm that they are imported unencrypted. The app says how many came in and how many were skipped.
 - **German.** Rapid Reminders now speaks German on the iPhone, the Mac, in the widgets and on the Apple Watch when the device is set to German. All screens, messages, alerts, repeat descriptions, VoiceOver labels and What's New are translated, using the same terms as the Android app.
@@ -379,7 +381,7 @@ Uploaded 24.12.2026; on the App Store: 1.4.
 - **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 
-### Mac 1.5 (30)
+### Mac 1.5 (31)
 
 Uploaded 24.12.2026; on the App Store: not yet.
 
@@ -388,6 +390,8 @@ Uploaded 24.12.2026; on the App Store: not yet.
 ##### New
 
 - **Alerts for due reminders.** Reminders with a time alert you at that time on iPhone and Mac, all-day reminders at 9:00 on their day. Apple Watch shows the iPhone's alerts, and reminders in encrypted lists alert without their title. Settings › Alerts (Mac: Settings › General) turns them off. If you used an earlier version on the iPhone, allow alerts once under Settings › Notifications › Rapid Reminders. A reminder that another device, a list member or an AI assistant adds shortly before its time, and that reaches this device only after that time, alerts right after the sync (once, up to a day late). While this device has not been asked for alerts yet, Settings › Alerts says so and has an Allow Alerts button.
+- **Several alerts per reminder, also urgent.** In a reminder's details, Alerts lists when it alerts: at the due time, 5 minutes to a week before, or for all-day reminders at 09:00 on the day or days before. Add Alert adds more, the minus button removes one, and a repeating reminder keeps its alerts for each next date. Urgent delivers them as time-sensitive notifications, which also appear during a Focus. The alerts sync between iPhone and Mac.
+- **Tappable phone numbers and addresses in notes.** Phone numbers, e-mail addresses, web links and postal addresses in a reminder's notes are links: tap to call, write a mail, open the page, or open the address in Maps. Tapping elsewhere in the notes edits them.
 - **Flags and priorities on the iPhone.** The details of a reminder have Flagged and Priority, rows show a flag and ! to !!!, swiping right flags a reminder, and a Flagged tile on the dashboard lists them, as on the Mac.
 - **Import from Export.** Settings › Your Data on the iPhone and File › Export or Delete All Data on the Mac can read the JSON file of a Rapid Reminders export, also one made on Android or Windows. Its lists and reminders are added to the ones on this device; nothing is replaced, and lists and reminders that are already here are skipped. Signed in, the import first checks your account on the server and leaves out what is there already. Lists that were end-to-end encrypted come in only after you confirm that they are imported unencrypted. The app says how many came in and how many were skipped.
 - **German.** Rapid Reminders now speaks German on the iPhone, the Mac, in the widgets and on the Apple Watch when the device is set to German. All screens, messages, alerts, repeat descriptions, VoiceOver labels and What's New are translated, using the same terms as the Android app.
