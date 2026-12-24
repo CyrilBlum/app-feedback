@@ -11,9 +11,9 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Better Baby Book](better-baby-book/index.md)
 
-### iOS 1.6.0 (41)
+### iOS 1.6.0 (42)
 
-Uploaded 22.12.2026; on the App Store: 1.5.1, App Store: pending developer release.
+Uploaded 24.12.2026; on the App Store: 1.5.1, App Store: pending developer release.
 
 #### 1.6.0 (2026-12-18)
 
@@ -52,6 +52,43 @@ Uploaded 22.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **New.** Settings › About › Acknowledgements (Mac: the About tab) shows the licence notices of the word lists used for the password check.
+- **Changed.** German texts call the Clever Calendar account "Konto" throughout ("Konto und Synchronisierung", "Konto erstellen", "Clever-Calendar-Konto"). Accounts on the device such as iCloud keep Apple's "Account". Handing a calendar to someone else is called "Eigentümerschaft übertragen" everywhere.
+- **Fixed.** After the app is deleted and installed again, it no longer starts signed in to the earlier account.
+- **Fixed (AI connector).** Events with their own time zone are listed in that zone, so a change made by the shown time lands at the right hour, also for one occurrence of a repeating event.
+- **New.** Change the e-mail address of your account in Settings › Account & Sync. Before Delete Account, calendars that others are members of are listed with Transfer Ownership….
+- **New.** If your e-mail address is not confirmed yet, "Send Confirmation E-Mail Again" sends the confirmation mail once more.
+- **Changed.** With two-factor authentication on, "Forgot Password?" on a signed-in device also asks for the code of your authenticator app.
+- **Changed.** The feedback form no longer adds version and device details unless you turn on "Add version and device".
+- **Changed.** New passwords are typed twice. Turning off two-factor authentication asks first. Backup codes close only with "I Have Saved Them". Show Recovery Key asks for Face ID, Touch ID or the device passcode; copied keys and codes stay on this device and are removed from the clipboard after two minutes. Recovering with the recovery key gives you a new recovery key. Account errors appear in the form itself, also in the Mac's Settings window.
+- **Fixed.** Signing out or deleting the account during a sync no longer brings the account's calendars back. A password change on this device no longer ends in a sign-out when an older sync fails, and a lost answer of the server no longer looks like a failed change. When the server ends the session, the app says so and resets sync and sharing as at sign-out. The recovery key made at registration is kept until the first sign-in. Other refusals of the server are no longer reported as "This e-mail address is already registered", and an unconfirmed address says what to do next. Passwords count characters as on Android and Windows.
+- **Changed (sync server).** When the server is full, it pauses new accounts and new or larger entries for a while. They stay on your device and are sent later, and the sync warning says so; deletions and other changes keep working. The server reads only the calendars a sync needs, so syncing stays fast as it grows.
+- **New.** Without any calendar, the calendar list and the calendar view offer four ways to start: show the calendars of the accounts on this device, import from Apple Calendar, subscribe to a calendar, or sign in. None is chosen for you.
+- **New.** When you share a calendar with an address that has no Clever Calendar account yet, the app offers to send the person the App Store link with a short note. Once they have signed in, share the calendar again.
+- **New (iPhone and iPad).** Settings links to Rapid Reminders and Time Tracking Tool in the App Store while they are not installed.
+- **Changed.** The privacy summary names what feedback sends (kind, message, app language, your e-mail address if you enter it; version, system, device model and region only if you turn the switch on), and that the web server keeps its access logs for about two months (62 days).
+- **Fixed.** Alerts of timed events now come at the right moment after you travel to another time zone; before, they kept the old clock time. Alerts of all-day events stay at their local time.
+- **Fixed.** Alerts follow changes made on other devices, by people you share with or by the AI connector as soon as they sync, without bringing the app to the front. After signing out, alerts of events that are no longer on the device are removed. An event moved or deleted shortly after another change no longer keeps an alert at its old time.
+- **Changed (Mac).** While Clever Calendar is in the background or hidden, it checks for changes every 15 minutes instead of every 2. It still syncs at once when you bring it to the front, after waking and when a change is announced.
+- **Fixed.** After an account reset, a calendar someone else had shared with you no longer stops sync on your other devices. It stays on the device with its events as a calendar of its own, as when you keep copies on signing out.
+- **Fixed.** A calendar file that cannot be read for the moment (for example before the first unlock after a restart) is no longer set aside. The app leaves it untouched, saves nothing and does not sync until it can be opened again. Only a damaged file is set aside as before.
+- **Fixed.** One event too large for the server (very long notes) no longer stops every other change from syncing. It stays on the device, and the sync warning names it and asks you to shorten its notes.
+- **Fixed.** Accepting a proposal for one occurrence of a repeating event that was moved or deleted meanwhile no longer moves the first occurrence of the series. The app says that the event changed and leaves the proposal open.
+- **Improved.** Recently Deleted marks repeating events and changed occurrences, and restoring a repeating event also restores the changed occurrences deleted with it. "1 events" now reads "1 event".
+- **Improved.** Large syncs (first sign-in, Sync Now, pull to refresh) keep the app responsive, and long-running repeating events (for example a daily meeting over many years) are worked out faster.
+- **Fixed.** Events from calendar files and subscriptions that give their length in days or weeks (DURATION) now end at the right time on days when the clocks change, so all-day items no longer lose a day. The same holds for subscriptions read by the AI connector.
+- **Fixed.** Exported and shared .ics files end all-day repeating events with a date (UNTIL), as the standard asks and as the Android app already does.
+- **Fixed (sync server).** If the server cannot read or save its data, the apps stay signed in and try again later; before, every device was signed out. A change the server could not save (password, account deletion, registration, e-mail address, name) is reported as failed and can be made again, instead of being confirmed and then lost.
+- **Fixed (AI connector).** Changing the time of a whole repeating event keeps its deleted and changed occurrences, which no longer come back or show twice; a start on another day than the first occurrence is refused. A time given with a time zone, for example "14:30 New York time", is read in that time zone.
+- **Fixed.** A deleted published calendar no longer keeps its public copy in Recently Deleted. Restored, it comes back unpublished.
+- **New.** Groups in the calendar list. Put calendars into named groups such as "Work", "Club" or "Private" (choose Group in a calendar's menu, or New Group… in the calendar list). A group's header folds it and shows or hides all its calendars at once. Without groups the list looks as before. With an account, the groups and the order of your calendars follow you to your other devices.
+- **Fixed.** On the Mac, a group can be dragged by its name to change the order; the arrow beside the name folds and unfolds the group. The group's options button is clearly visible in dark mode again.
+- **New.** Drag and drop in the calendar list. Drag a calendar below a group's name or between its calendars to put it into the group, or drag it below a calendar without a group to take it out; drag a group's name to move the whole group with its calendars. On iPhone and iPad, touch and hold a calendar or group, then drag it. The menus still do the same. With groups, a group's name is now a row of the list.
+- **New.** Groups and calendars without a group can be put in any order. Choose Move Group Up or Move Group Down in a group's menu to move it past other groups and past single calendars, for example to put a group at the bottom of the list; a calendar without a group moves past a group with Move Up and Move Down in its menu. With an account the order follows you to your other devices. Calendars only on this device keep their sections.
+- **New.** The AI connector can put a group before or after a single calendar, a calendar before or after a group, and either at the top or the bottom of the list.
+- **New.** Groups in the calendar list. Put calendars into named groups such as "FDU", "KLW" or "Privat" (choose Group in a calendar's menu, or New Group… in the calendar list). A group's header folds it and shows or hides all its calendars at once. Without groups the list looks as before. With an account, the groups and the order of your calendars follow you to your other devices.
+- **New.** With Manage Calendars on, the AI connector can also change the order of your calendars, put them into groups, create, rename, move and remove groups, and rename and recolour subscriptions it sees. One of your devices carries out each request at its next sync.
+- **New.** The AI connector can manage calendars once you turn on Manage Calendars in Settings › AI Connector. An assistant such as Claude can then create calendars, rename them and change their colour, delete calendars it may edit (with their events moved into another calendar or deleted), and add or remove subscriptions by their address, for example a published Exchange calendar. One of your devices carries out each request at its next sync. Deleted calendars can be restored from Recently Deleted for 30 days.
 - **Fixed.** Subscriptions whose feed starts with a byte order mark (an invisible mark some servers put at the start of the text) were refused as "not an iCalendar file". They are now read like any other feed.
 - **Improved.** The week view opens on the whole current week, from the first weekday to the last (Monday to Sunday by default), on the Mac, the iPad and the iPhone on its side, and so does switching to the week view. The upright iPhone still starts with today.
 - **New.** Undo (⌘Z, or shaking the iPhone) also works for reminders of Rapid Reminders and other accounts on this device. A deleted Rapid Reminders reminder comes back from Recently Deleted with all its details; other reminders are created again. Ticking off a repeating reminder cannot be undone this way.
@@ -74,6 +111,43 @@ Uploaded 22.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **New.** Settings › About › Acknowledgements (Mac: the About tab) shows the licence notices of the word lists used for the password check.
+- **Changed.** German texts call the Clever Calendar account "Konto" throughout ("Konto und Synchronisierung", "Konto erstellen", "Clever-Calendar-Konto"). Accounts on the device such as iCloud keep Apple's "Account". Handing a calendar to someone else is called "Eigentümerschaft übertragen" everywhere.
+- **Fixed.** After the app is deleted and installed again, it no longer starts signed in to the earlier account.
+- **Fixed (AI connector).** Events with their own time zone are listed in that zone, so a change made by the shown time lands at the right hour, also for one occurrence of a repeating event.
+- **New.** Change the e-mail address of your account in Settings › Account & Sync. Before Delete Account, calendars that others are members of are listed with Transfer Ownership….
+- **New.** If your e-mail address is not confirmed yet, "Send Confirmation E-Mail Again" sends the confirmation mail once more.
+- **Changed.** With two-factor authentication on, "Forgot Password?" on a signed-in device also asks for the code of your authenticator app.
+- **Changed.** The feedback form no longer adds version and device details unless you turn on "Add version and device".
+- **Changed.** New passwords are typed twice. Turning off two-factor authentication asks first. Backup codes close only with "I Have Saved Them". Show Recovery Key asks for Face ID, Touch ID or the device passcode; copied keys and codes stay on this device and are removed from the clipboard after two minutes. Recovering with the recovery key gives you a new recovery key. Account errors appear in the form itself, also in the Mac's Settings window.
+- **Fixed.** Signing out or deleting the account during a sync no longer brings the account's calendars back. A password change on this device no longer ends in a sign-out when an older sync fails, and a lost answer of the server no longer looks like a failed change. When the server ends the session, the app says so and resets sync and sharing as at sign-out. The recovery key made at registration is kept until the first sign-in. Other refusals of the server are no longer reported as "This e-mail address is already registered", and an unconfirmed address says what to do next. Passwords count characters as on Android and Windows.
+- **Changed (sync server).** When the server is full, it pauses new accounts and new or larger entries for a while. They stay on your device and are sent later, and the sync warning says so; deletions and other changes keep working. The server reads only the calendars a sync needs, so syncing stays fast as it grows.
+- **New.** Without any calendar, the calendar list and the calendar view offer four ways to start: show the calendars of the accounts on this device, import from Apple Calendar, subscribe to a calendar, or sign in. None is chosen for you.
+- **New.** When you share a calendar with an address that has no Clever Calendar account yet, the app offers to send the person the App Store link with a short note. Once they have signed in, share the calendar again.
+- **New (iPhone and iPad).** Settings links to Rapid Reminders and Time Tracking Tool in the App Store while they are not installed.
+- **Changed.** The privacy summary names what feedback sends (kind, message, app language, your e-mail address if you enter it; version, system, device model and region only if you turn the switch on), and that the web server keeps its access logs for about two months (62 days).
+- **Fixed.** Alerts of timed events now come at the right moment after you travel to another time zone; before, they kept the old clock time. Alerts of all-day events stay at their local time.
+- **Fixed.** Alerts follow changes made on other devices, by people you share with or by the AI connector as soon as they sync, without bringing the app to the front. After signing out, alerts of events that are no longer on the device are removed. An event moved or deleted shortly after another change no longer keeps an alert at its old time.
+- **Changed (Mac).** While Clever Calendar is in the background or hidden, it checks for changes every 15 minutes instead of every 2. It still syncs at once when you bring it to the front, after waking and when a change is announced.
+- **Fixed.** After an account reset, a calendar someone else had shared with you no longer stops sync on your other devices. It stays on the device with its events as a calendar of its own, as when you keep copies on signing out.
+- **Fixed.** A calendar file that cannot be read for the moment (for example before the first unlock after a restart) is no longer set aside. The app leaves it untouched, saves nothing and does not sync until it can be opened again. Only a damaged file is set aside as before.
+- **Fixed.** One event too large for the server (very long notes) no longer stops every other change from syncing. It stays on the device, and the sync warning names it and asks you to shorten its notes.
+- **Fixed.** Accepting a proposal for one occurrence of a repeating event that was moved or deleted meanwhile no longer moves the first occurrence of the series. The app says that the event changed and leaves the proposal open.
+- **Improved.** Recently Deleted marks repeating events and changed occurrences, and restoring a repeating event also restores the changed occurrences deleted with it. "1 events" now reads "1 event".
+- **Improved.** Large syncs (first sign-in, Sync Now, pull to refresh) keep the app responsive, and long-running repeating events (for example a daily meeting over many years) are worked out faster.
+- **Fixed.** Events from calendar files and subscriptions that give their length in days or weeks (DURATION) now end at the right time on days when the clocks change, so all-day items no longer lose a day. The same holds for subscriptions read by the AI connector.
+- **Fixed.** Exported and shared .ics files end all-day repeating events with a date (UNTIL), as the standard asks and as the Android app already does.
+- **Fixed (sync server).** If the server cannot read or save its data, the apps stay signed in and try again later; before, every device was signed out. A change the server could not save (password, account deletion, registration, e-mail address, name) is reported as failed and can be made again, instead of being confirmed and then lost.
+- **Fixed (AI connector).** Changing the time of a whole repeating event keeps its deleted and changed occurrences, which no longer come back or show twice; a start on another day than the first occurrence is refused. A time given with a time zone, for example "14:30 New York time", is read in that time zone.
+- **Fixed.** A deleted published calendar no longer keeps its public copy in Recently Deleted. Restored, it comes back unpublished.
+- **New.** Groups in the calendar list. Put calendars into named groups such as "Work", "Club" or "Private" (choose Group in a calendar's menu, or New Group… in the calendar list). A group's header folds it and shows or hides all its calendars at once. Without groups the list looks as before. With an account, the groups and the order of your calendars follow you to your other devices.
+- **Fixed.** On the Mac, a group can be dragged by its name to change the order; the arrow beside the name folds and unfolds the group. The group's options button is clearly visible in dark mode again.
+- **New.** Drag and drop in the calendar list. Drag a calendar below a group's name or between its calendars to put it into the group, or drag it below a calendar without a group to take it out; drag a group's name to move the whole group with its calendars. On iPhone and iPad, touch and hold a calendar or group, then drag it. The menus still do the same. With groups, a group's name is now a row of the list.
+- **New.** Groups and calendars without a group can be put in any order. Choose Move Group Up or Move Group Down in a group's menu to move it past other groups and past single calendars, for example to put a group at the bottom of the list; a calendar without a group moves past a group with Move Up and Move Down in its menu. With an account the order follows you to your other devices. Calendars only on this device keep their sections.
+- **New.** The AI connector can put a group before or after a single calendar, a calendar before or after a group, and either at the top or the bottom of the list.
+- **New.** Groups in the calendar list. Put calendars into named groups such as "FDU", "KLW" or "Privat" (choose Group in a calendar's menu, or New Group… in the calendar list). A group's header folds it and shows or hides all its calendars at once. Without groups the list looks as before. With an account, the groups and the order of your calendars follow you to your other devices.
+- **New.** With Manage Calendars on, the AI connector can also change the order of your calendars, put them into groups, create, rename, move and remove groups, and rename and recolour subscriptions it sees. One of your devices carries out each request at its next sync.
+- **New.** The AI connector can manage calendars once you turn on Manage Calendars in Settings › AI Connector. An assistant such as Claude can then create calendars, rename them and change their colour, delete calendars it may edit (with their events moved into another calendar or deleted), and add or remove subscriptions by their address, for example a published Exchange calendar. One of your devices carries out each request at its next sync. Deleted calendars can be restored from Recently Deleted for 30 days.
 - **Fixed.** Subscriptions whose feed starts with a byte order mark (an invisible mark some servers put at the start of the text) were refused as "not an iCalendar file". They are now read like any other feed.
 - **Improved.** The week view opens on the whole current week, from the first weekday to the last (Monday to Sunday by default), on the Mac, the iPad and the iPhone on its side, and so does switching to the week view. The upright iPhone still starts with today.
 - **New.** Undo (⌘Z, or shaking the iPhone) also works for reminders of Rapid Reminders and other accounts on this device. A deleted Rapid Reminders reminder comes back from Recently Deleted with all its details; other reminders are created again. Ticking off a repeating reminder cannot be undone this way.
@@ -96,7 +170,7 @@ Guide: [Cycloputer](cycloputer/index.md)
 
 ### iOS 1.6 (136)
 
-Uploaded 23.12.2026; on the App Store: 1.5.1.
+Uploaded 23.12.2026; on the App Store: 1.5.1, App Store: prepare for submission.
 
 #### 1.6 (2026-12-18)
 
@@ -213,9 +287,18 @@ Uploaded 22.12.2026; on the App Store: 1.2.2.
 
 #### 1.2.4 (2026-12-22)
 
+##### New
+
+- **Adjust date and time.** In Photo Info, Adjust Date & Time changes the date of a photo or video in Apple Photos, as in the Photos app. The original file stays unchanged. With a server, the next sync saves the new date in the backup without uploading the files again. *(Gallery)*
+
 ##### Fixed
 
 - **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every tap, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding. *(Gallery)*
+- **Photos that are only on the server stay known.** If the backup list was missing on the server, or after you reset the sync state, Pixel Porter treated offloaded photos and items in the Server Bin as not uploaded yet and could lose track of them. It now keeps them, unless you delete the backup itself. *(Deletions)*
+- **Missing answers are not taken for deletions.** A server error, an empty or unavailable photo library, or older app data after restoring a device backup could look as if photos had been deleted. Pixel Porter now recognizes these cases, deletes nothing and compares with the server first. *(Sync)*
+- **Files with the same name are not overwritten.** Moving a file to the Server Bin or restoring it could replace another file with the same name. Both files are now kept. Before moving or deleting files, Pixel Porter also checks that the server folder belongs to your library. *(Deletions)*
+- **Free Up Space survives an interruption.** If the app was closed while Apple Photos was removing photos, the next sync could take them for photos you had deleted. Pixel Porter now notes them before they are removed. Photos you edited since the last sync stay in Apple Photos until the edit is uploaded. *(Sync)*
+- **Later edits are uploaded too.** If you edited a photo again after its first edit had been uploaded, the server kept the earlier version. The next sync uploads the current version of these photos, so it can take longer once. *(Sync)*
 
 #### 1.2.3 (2026-12-21)
 
@@ -234,9 +317,17 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (2026-12-22)
 
+##### New
+
+- **Adjust date and time.** In the photo viewer's Information panel, Adjust… next to Date Taken changes the date of a photo or video in Apple Photos, as in the Photos app. The original file and the copy on the server stay unchanged.
+
 ##### Fixed
 
 - **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every mark, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding.
+- **Photos that are only on the server stay known.** If the backup list was missing on the server, or after you reset the sync state, Pixel Porter treated offloaded photos and items in the Server Bin as not uploaded yet and could lose track of them. It now keeps them, unless you delete the backup itself.
+- **Missing answers are not taken for deletions.** A server error, an empty or unavailable photo library, or older app data after restoring a device backup could look as if photos had been deleted. Pixel Porter now recognizes these cases, deletes nothing and compares with the server first.
+- **Files with the same name are not overwritten.** Moving a file to the Server Bin or restoring it could replace another file with the same name. Both files are now kept. Before moving or deleting files, Pixel Porter also checks that the server folder belongs to your library.
+- **Free Up Space survives an interruption.** If the app was closed while Apple Photos was removing photos, the next sync could take them for photos you had deleted. Pixel Porter now notes them before they are removed. Photos you edited since the last sync stay in Apple Photos until the edit is uploaded.
 
 ## Rapid Reminders
 
@@ -248,29 +339,89 @@ Uploaded 22.12.2026; on the App Store: 1.4.
 
 #### 1.5 (2026-12-21)
 
+##### New
+
+- **Alerts for due reminders.** Reminders with a time alert you at that time on iPhone and Mac, all-day reminders at 9:00 on their day. Apple Watch shows the iPhone's alerts, and reminders in encrypted lists alert without their title. Settings › Alerts (Mac: Settings › General) turns them off. If you used an earlier version on the iPhone, allow alerts once under Settings › Notifications › Rapid Reminders. A reminder that another device, a list member or an AI assistant adds shortly before its time, and that reaches this device only after that time, alerts right after the sync (once, up to a day late). While this device has not been asked for alerts yet, Settings › Alerts says so and has an Allow Alerts button.
+- **Flags and priorities on the iPhone.** The details of a reminder have Flagged and Priority, rows show a flag and ! to !!!, swiping right flags a reminder, and a Flagged tile on the dashboard lists them, as on the Mac.
+- **Import from Export.** Settings › Your Data on the iPhone and File › Export or Delete All Data on the Mac can read the JSON file of a Rapid Reminders export, also one made on Android or Windows. Its lists and reminders are added to the ones on this device; nothing is replaced, and lists and reminders that are already here are skipped. Signed in, the import first checks your account on the server and leaves out what is there already. Lists that were end-to-end encrypted come in only after you confirm that they are imported unencrypted. The app says how many came in and how many were skipped.
+- **German.** Rapid Reminders now speaks German on the iPhone, the Mac, in the widgets and on the Apple Watch when the device is set to German. All screens, messages, alerts, repeat descriptions, VoiceOver labels and What's New are translated, using the same terms as the Android app.
+- **Acknowledgements.** Settings › About › Acknowledgements (Mac: Settings › About) shows the licences of the word lists used by the password check.
+
 ##### Improved
 
+- **Repeats and Swiss time.** The repeat editors say that repeats with a time follow Swiss time (Europe/Zurich), also when the device is set to another time zone, while all-day repeats follow the device's days.
+- **What the AI Connector shares.** The AI Connector screen says that the assistant's provider receives the content of every list you can open, including lists others share with you, and processes it under its own terms, possibly outside Switzerland and the EU.
+- **Secrets on the clipboard.** On the Mac, a copied CalDAV password, Local API token or calendar link is marked concealed and transient, so clipboard managers do not keep it. On the iPhone, a copied calendar link stays on this device.
 - **Suggestions from completed items.** While you type a new reminder, completed items of the list that contain the text appear above the field on the iPhone and in a list below it on the Mac. Tap or click one to bring it back; on the Mac the arrow keys and Return pick one too, and in a section it comes back into that section.
+- **Device details in feedback only if you choose.** In the feedback form on the iPhone and the Mac, the app version and device details are off by default and are sent only if you turn the switch on. A saved draft keeps your choice.
+- **How long access logs are kept.** Use at Your Own Risk under Settings › About (iPhone: › Privacy and Sharing) now says, on the iPhone and the Mac, that the web server keeps access logs (IP address, time, requested address, browser) for about two months (62 days) and then deletes them.
+- **Clearer account forms.** Sign-in and registration use the same words on the iPhone and the Mac (User Name or E-mail, Create Account, Repeat Password) and show the password rule before you send. Resend Activation E-mail is also on the Sign In tab and right below the "not activated" message. The link in the activation e-mail opens Sign In with your user name filled in. On the Mac, Delete Account explains what is deleted and what stays, and Return no longer deletes.
+- **Section picker in the reminder details.** On the iPhone, the picker in a reminder's details is called Section, as on the Mac and Android.
+- **Encrypted Lists Key.** The key of encrypted lists is now called Encrypted Lists Key everywhere, and a key of the wrong kind is named as such.
+- **Sections everywhere.** The iPhone calls them sections everywhere: Manage Sections & Tags…, Add Section…, New Section, and Section in the reminder details.
+- **Sign Out is not red.** Sign Out… in Settings is no longer shown in red: signing out keeps your lists on this device, and the confirmation says so.
 
 ##### Fixed
 
 - **Rows without extra space.** Reminders with a one-line title no longer have empty space below the title.
 - **Today follows the clock.** When a new day began while the app stayed open or in the background, Today could still show the previous day, with no reminders, while the app icon already counted overdue ones. Today, its count and the red overdue dates now update at midnight, after sleep, when you return to the app and when a reminder becomes overdue.
+- **Safe with an older copy of your lists.** After restoring a backup or a new device, the app could send changes again that had been sent long ago, overwrite newer ones from your other devices or bring back deleted reminders. It now recognises an older copy, loads the current state from your account and sends only what was never sent.
+- **Lists that cannot be read yet.** When the app was started in the background before the first unlock after a restart, it could set your saved lists aside as damaged. It now leaves them alone and reads them after you unlock the device.
+- **Signed out after moving to a new device.** On a device restored from a backup, the app could look signed in without ever syncing. It now asks you to sign in again and keeps your lists.
+- **Live updates after your own changes.** After a change of your own, the live check no longer downloads all lists again; it notes that the server has your change. If the first change check after a sync failed, live updates start again by themselves within a minute.
+- **All-day reminders across time zones.** All-day reminders keep their day after travelling to a time zone 12 or more hours away, also when the time zone changes during a sync.
+- **Bringing back a completed reminder.** A completed reminder brought back from the New Reminder editor on the iPhone takes the values entered there: an empty date no longer brings back its old, past date, and an old flag or priority does not come back unseen.
+- **Smaller Sync History.** Saved versions in Sync History hold at most 5000 reminders together, so the storage file stays small with long shared lists. Only versions saved when the server updated a list are removed for this; copies of removed or discarded lists stay.
+- **Background sync on the iPhone.** A sync that runs out of background time stops cleanly and keeps unsent changes for later.
+- **Repeating reminders through the Local API.** On the Mac, a script or assistant that repeats the same complete call no longer skips a date of a repeating reminder when it sends the due date it saw (occurrence). The answer names the date the reminder left (previousDue). The same applies to bulk calls.
+- **Counts in Sync History.** On the Mac, Sync History says 1 reminder instead of 1 reminders.
+- **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
+- **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 
-### Mac 1.5 (29)
+### Mac 1.5 (30)
 
-Uploaded 22.12.2026; on the App Store: not yet.
+Uploaded 24.12.2026; on the App Store: not yet.
 
 #### 1.5 (2026-12-21)
 
+##### New
+
+- **Alerts for due reminders.** Reminders with a time alert you at that time on iPhone and Mac, all-day reminders at 9:00 on their day. Apple Watch shows the iPhone's alerts, and reminders in encrypted lists alert without their title. Settings › Alerts (Mac: Settings › General) turns them off. If you used an earlier version on the iPhone, allow alerts once under Settings › Notifications › Rapid Reminders. A reminder that another device, a list member or an AI assistant adds shortly before its time, and that reaches this device only after that time, alerts right after the sync (once, up to a day late). While this device has not been asked for alerts yet, Settings › Alerts says so and has an Allow Alerts button.
+- **Flags and priorities on the iPhone.** The details of a reminder have Flagged and Priority, rows show a flag and ! to !!!, swiping right flags a reminder, and a Flagged tile on the dashboard lists them, as on the Mac.
+- **Import from Export.** Settings › Your Data on the iPhone and File › Export or Delete All Data on the Mac can read the JSON file of a Rapid Reminders export, also one made on Android or Windows. Its lists and reminders are added to the ones on this device; nothing is replaced, and lists and reminders that are already here are skipped. Signed in, the import first checks your account on the server and leaves out what is there already. Lists that were end-to-end encrypted come in only after you confirm that they are imported unencrypted. The app says how many came in and how many were skipped.
+- **German.** Rapid Reminders now speaks German on the iPhone, the Mac, in the widgets and on the Apple Watch when the device is set to German. All screens, messages, alerts, repeat descriptions, VoiceOver labels and What's New are translated, using the same terms as the Android app.
+- **Acknowledgements.** Settings › About › Acknowledgements (Mac: Settings › About) shows the licences of the word lists used by the password check.
+
 ##### Improved
 
+- **Repeats and Swiss time.** The repeat editors say that repeats with a time follow Swiss time (Europe/Zurich), also when the device is set to another time zone, while all-day repeats follow the device's days.
+- **What the AI Connector shares.** The AI Connector screen says that the assistant's provider receives the content of every list you can open, including lists others share with you, and processes it under its own terms, possibly outside Switzerland and the EU.
+- **Secrets on the clipboard.** On the Mac, a copied CalDAV password, Local API token or calendar link is marked concealed and transient, so clipboard managers do not keep it. On the iPhone, a copied calendar link stays on this device.
 - **Suggestions from completed items.** While you type a new reminder, completed items of the list that contain the text appear above the field on the iPhone and in a list below it on the Mac. Tap or click one to bring it back; on the Mac the arrow keys and Return pick one too, and in a section it comes back into that section.
+- **Device details in feedback only if you choose.** In the feedback form on the iPhone and the Mac, the app version and device details are off by default and are sent only if you turn the switch on. A saved draft keeps your choice.
+- **How long access logs are kept.** Use at Your Own Risk under Settings › About (iPhone: › Privacy and Sharing) now says, on the iPhone and the Mac, that the web server keeps access logs (IP address, time, requested address, browser) for about two months (62 days) and then deletes them.
+- **Clearer account forms.** Sign-in and registration use the same words on the iPhone and the Mac (User Name or E-mail, Create Account, Repeat Password) and show the password rule before you send. Resend Activation E-mail is also on the Sign In tab and right below the "not activated" message. The link in the activation e-mail opens Sign In with your user name filled in. On the Mac, Delete Account explains what is deleted and what stays, and Return no longer deletes.
+- **Section picker in the reminder details.** On the iPhone, the picker in a reminder's details is called Section, as on the Mac and Android.
+- **Encrypted Lists Key.** The key of encrypted lists is now called Encrypted Lists Key everywhere, and a key of the wrong kind is named as such.
+- **Sections everywhere.** The iPhone calls them sections everywhere: Manage Sections & Tags…, Add Section…, New Section, and Section in the reminder details.
+- **Sign Out is not red.** Sign Out… in Settings is no longer shown in red: signing out keeps your lists on this device, and the confirmation says so.
 
 ##### Fixed
 
 - **Rows without extra space.** Reminders with a one-line title no longer have empty space below the title.
 - **Today follows the clock.** When a new day began while the app stayed open or in the background, Today could still show the previous day, with no reminders, while the app icon already counted overdue ones. Today, its count and the red overdue dates now update at midnight, after sleep, when you return to the app and when a reminder becomes overdue.
+- **Safe with an older copy of your lists.** After restoring a backup or a new device, the app could send changes again that had been sent long ago, overwrite newer ones from your other devices or bring back deleted reminders. It now recognises an older copy, loads the current state from your account and sends only what was never sent.
+- **Lists that cannot be read yet.** When the app was started in the background before the first unlock after a restart, it could set your saved lists aside as damaged. It now leaves them alone and reads them after you unlock the device.
+- **Signed out after moving to a new device.** On a device restored from a backup, the app could look signed in without ever syncing. It now asks you to sign in again and keeps your lists.
+- **Live updates after your own changes.** After a change of your own, the live check no longer downloads all lists again; it notes that the server has your change. If the first change check after a sync failed, live updates start again by themselves within a minute.
+- **All-day reminders across time zones.** All-day reminders keep their day after travelling to a time zone 12 or more hours away, also when the time zone changes during a sync.
+- **Bringing back a completed reminder.** A completed reminder brought back from the New Reminder editor on the iPhone takes the values entered there: an empty date no longer brings back its old, past date, and an old flag or priority does not come back unseen.
+- **Smaller Sync History.** Saved versions in Sync History hold at most 5000 reminders together, so the storage file stays small with long shared lists. Only versions saved when the server updated a list are removed for this; copies of removed or discarded lists stay.
+- **Background sync on the iPhone.** A sync that runs out of background time stops cleanly and keeps unsent changes for later.
+- **Repeating reminders through the Local API.** On the Mac, a script or assistant that repeats the same complete call no longer skips a date of a repeating reminder when it sends the due date it saw (occurrence). The answer names the date the reminder left (previousDue). The same applies to bulk calls.
+- **Counts in Sync History.** On the Mac, Sync History says 1 reminder instead of 1 reminders.
+- **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
+- **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 
 ## Screen Snip Studio
 
@@ -290,15 +441,52 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.2 (56)
+### iOS 1.4.2 (57)
 
-Uploaded 22.12.2026; on the App Store: 1.4.1.
+Uploaded 24.12.2026; on the App Store: 1.4.1.
 
-No changelog entry for this version yet.
+#### 1.4.2 (2026-12-22)
 
-### Mac 1.1 (49)
+##### New
 
-Uploaded 18.12.2026; on the App Store: not yet.
+- Time Tracking Tool in German. The app follows the language of your iPhone and is now also available in German, including Help, What's New, the Siri phrases and the Home Screen quick actions. Counted texts use singular and plural ("1 hour", "2 hours").
+- One timer at a time. Starting a timer now stops the running one, as on the Mac and Windows, so time is no longer counted twice by accident. This applies to Start Timer, New Entry, Siri and Quick Start; when you remove the end of an entry in Edit Entry, the running timer stops at the current time. A running timer cannot start in the future. Turn on Allow several timers at once to keep several timers running; the setting applies to this iPhone only. (Settings › Timers)
+- Sign in before creating projects. The first-run welcome offers Sign In to Sync, so you can load the projects you already use on another device instead of creating them twice.
+
+##### Improved
+
+- Calmer sync while a question waits. While a sync question waits for your answer (replaced data file, first sync, many deletions), the app no longer downloads the whole account every minute and after every change. Sync Now and your answer still check again. (Settings › Account & Sync)
+- Faster saves and syncs with large histories. The sync history stays in memory instead of being read again for every save and sync, and the data file's internal save history is trimmed at launch, so it no longer grows without limit.
+- Project pages include sub-projects. A project's page now counts the time of its sub-projects (Insights, including sub-projects), as on the Mac, and entries of a sub-project show its name. (Projects / Areas)
+- Merging names a changed hourly rate. Before you merge a project / area, the confirmation says when the hourly rate of its entries and of its sub-projects without their own rate changes. (Projects / Areas › Edit)
+- Full project paths in the CSV export. The CSV export writes each project with its path ("Acme / Design"), so sub-projects with the same name can be told apart. Cells that start with =, +, - or @ get a leading ' so spreadsheets do not run them as formulas. (Settings › Your Data)
+- Backup advice points to the JSON backup. The risk notice and the delete confirmations now recommend Settings › Your Data › Export Backup (JSON), which can restore your data. A CSV export is a report and cannot be imported. (Settings › About)
+- Clever Calendar from the empty Calendar screen. Without calendars, the Calendar screen explains how to share calendars from Clever Calendar and links to its page. (Calendars)
+- AI Connector says where records go. Before you turn the connector on and under Connect an Assistant, the app says that records an assistant reads are sent to that assistant's provider. If the connector server refuses your account, the app shows why and that nothing was changed. (Settings › AI Assistants › AI Connector…)
+- Smoother Entries list. The Entries list and project pages scroll more smoothly with many entries. (Entries)
+- Entries without a project / area. An entry no longer needs a project / area, running or finished, as on the Mac, Android and Windows. Start Timer no longer asks you to create a project first, Quick Start in Control Center starts without a project when no default project is chosen instead of taking the first project, and New Entry, the sidebar and Edit Entry save an entry without asking for a project. The sidebar no longer books such an entry on the first project or makes that project the default. (Entries)
+- Feedback without device details by default. Send Feedback no longer adds the app version and device unless you turn on Include version and device. Your entries, projects, tags and notes are never added. (Settings › Feedback and Development › Send Feedback…)
+- Another account asks before data moves. When you sign in to another account on an iPhone that holds data of an earlier account, the app first asks whether to keep that data on this iPhone only or to upload it to the new account. Nothing is uploaded before your answer, and Sync Now asks again if you chose to keep it. (Settings › Account & Sync)
+- Recovery key better protected. Show Recovery Key… asks for Face ID, Touch ID or the device passcode first. A new recovery key can only be closed with I Have Saved It, and Reset Account asks for confirmation and says what is deleted on the server. (Settings › Account & Sync)
+- Clearer account messages. Account errors show a code and apps@cblum.ch instead of raw server text, and errors in the signed-in form appear as an alert that VoiceOver reads. (Settings › Account & Sync)
+
+##### Fixed
+
+- Saving keeps changes made elsewhere. Save in Edit Entry writes only what you changed there. A timer that was stopped from the Live Activity, by sync or on another device while the form was open stays stopped, and notes, projects, tags and times changed elsewhere stay. The same applies to projects / areas, tags and tag types. If the item was deleted meanwhile, the app says so. (Entries › Edit Entry)
+- Cancel asks before input is lost. Cancel now also asks after a changed duration in Edit Entry and after a changed project, tag, start, end or duration in New Entry, and in the forms for projects / areas, tags, tag types and calendar setup. Looking at Duration no longer changes an entry shorter than 15 minutes. (Entries › Edit Entry)
+- Lost local data no longer deletes synced data. If the app's data file on this iPhone is missing, was replaced or was put back from an older copy, the app now loads the account again. Before, sync could take the missing records for deletions and, below 21 of them, delete them in the account and on your other devices without asking. Changes in such a file that were not sent yet are sent if nobody changed the records since; otherwise the app asks before it sends or replaces anything. Records you delete yourself are still deleted everywhere. (Settings › Account & Sync)
+- Swiping down keeps unsaved input. New Entry, Edit Project / Area and the forms for new projects / areas, tags, tag types and calendar setup stay open when you swipe them down after changing something. Use Cancel to discard the input. Untouched forms still close by swiping down. (Projects / Areas › Edit)
+- Projects and tags stay on entries during a first upload. Sync now sends projects / areas, tag types and tags before the entries that use them. Before, a device that synced in the middle of a large first upload from another device could remove the projects and tags of those entries on all devices. (Settings › Account & Sync)
+- Very long notes no longer stop sync. An entry with extremely long notes (over about 180,000 characters) no longer blocks the other changes. It stays on this device until it is shorter, and the sync status names it. Entries and tags that use a project, tag or tag type that is too large to send wait with it, so they keep their references. (Settings › Account & Sync)
+- Stopping a timer never gives a negative duration. Stopping a timer whose start lies in the future, also from the Lock Screen, Siri or Control Center, ends it at its start instead of before it.
+- Stops from outside the app sync right away. A stop from the Lock Screen, Siri or Control Center, or a change just before you lock the iPhone, now reaches your other devices right away instead of at the next launch.
+- Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
+- Recovery key after a reset. After a reset with the e-mail code, the new recovery key is shown even when the sign-in right after the reset fails or the server's answer gets lost. After registering, the recovery key stays available until the first sign-in. (Settings › Account & Sync)
+- No sign-out after a password change. A sync that still used the old sign-in right after a password change no longer signs this iPhone out. Other devices of a deleted account now say that the account was deleted, and keep their data. (Settings › Account & Sync)
+
+### Mac 1.1 (52)
+
+Uploaded 24.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.
 
