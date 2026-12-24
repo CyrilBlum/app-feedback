@@ -88,7 +88,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.1.
 
 Guide: [Cycloputer](cycloputer/index.md)
 
-### iOS 1.6 (135)
+### iOS 1.6 (136)
 
 Uploaded 23.12.2026; on the App Store: 1.5.1.
 
