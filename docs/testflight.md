@@ -105,7 +105,7 @@ Uploaded 24.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.2 (113)
+### Mac 1.0.2 (114)
 
 Uploaded 24.12.2026; on the App Store: 1.0.1.
 
@@ -334,7 +334,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (49)
+### iOS 1.5 (50)
 
 Uploaded 24.12.2026; on the App Store: 1.4.
 
@@ -446,7 +446,7 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.2 (57)
+### iOS 1.4.2 (58)
 
 Uploaded 24.12.2026; on the App Store: 1.4.1.
 
