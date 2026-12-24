@@ -29,7 +29,7 @@ Screenshots from the current build on a dedicated iPhone 17 Pro simulator with f
 
 </div>
 
-The viewer adds zoom, video scrubbing, EXIF and histogram, side-by-side comparison and an editor (adjustments, filters, crop, rotate, trim). Edits are saved to Apple Photos with their EXIF and location data. Every deletion goes through the iOS confirmation dialog.
+The viewer adds zoom, video scrubbing, EXIF and histogram, side-by-side comparison and an editor (adjustments, filters, crop, rotate, trim). Edits are saved to Apple Photos with their EXIF and location data. Adjust Date & Time in Photo Info changes the date of a photo or video in Apple Photos, as in the Photos app; the original file stays unchanged, and the next sync saves the new date in the backup without uploading the files again. Every deletion goes through the iOS confirmation dialog.
 
 ## Sync
 
