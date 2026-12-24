@@ -170,7 +170,7 @@ Guide: [Cycloputer](cycloputer/index.md)
 
 ### iOS 1.6 (137)
 
-Uploaded 24.12.2026; on the App Store: 1.5.1, App Store: prepare for submission.
+Uploaded 24.12.2026; on the App Store: 1.5.1, App Store: waiting for review.
 
 #### 1.6 (2026-12-18)
 
