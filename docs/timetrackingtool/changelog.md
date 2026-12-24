@@ -27,6 +27,7 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 - Another account asks before data moves. When you sign in to another account on an iPhone that holds data of an earlier account, the app first asks whether to keep that data on this iPhone only or to upload it to the new account. Nothing is uploaded before your answer, and Sync Now asks again if you chose to keep it. (Settings › Account & Sync)
 - Recovery key better protected. Show Recovery Key… asks for Face ID, Touch ID or the device passcode first. A new recovery key can only be closed with I Have Saved It, and Reset Account asks for confirmation and says what is deleted on the server. (Settings › Account & Sync)
 - Clearer account messages. Account errors show a code and apps@cblum.ch instead of raw server text, and errors in the signed-in form appear as an alert that VoiceOver reads. (Settings › Account & Sync)
+- New recovery key with your other Blum apps. New Recovery Key… now also works when Clever Calendar or Rapid Reminders are on your Blum account. The Blum account takes the new key first, then Time Tracking Tool, and the last page names the apps that still need your old key, so keep that one as well. When you add Time Tracking Tool to your Blum account, the recovery key you type is now checked against the Blum account before anything is saved. (Settings › Account & Sync › Security › Recovery Key…)
 
 ### Fixed
 
@@ -41,6 +42,8 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 - Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
 - Recovery key after a reset. After a reset with the e-mail code, the new recovery key is shown even when the sign-in right after the reset fails or the server's answer gets lost. After registering, the recovery key stays available until the first sign-in. (Settings › Account & Sync)
 - No sign-out after a password change. A sync that still used the old sign-in right after a password change no longer signs this iPhone out. Other devices of a deleted account now say that the account was deleted, and keep their data. (Settings › Account & Sync)
+- Turning off Stay unlocked asks for your Blum password. With a Blum account, turning off Stay unlocked on the server now asks for your Blum account password, as on Android and Windows. The connector then keeps your account key in memory only instead of turning the switch back on with an error.
+- Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 
 ## 1.4.1 (2026-12-14)
 

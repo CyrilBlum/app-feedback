@@ -46,12 +46,13 @@ Uploaded 24.12.2026; on the App Store: 1.5.1, App Store: pending developer relea
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.2 (116)
+### iOS 1.0.2 (117)
 
 Uploaded 24.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **Fixed.** When the Blum account does not accept this device's sign-in, the sync status says so and how to fix it, instead of "cannot be reached". You stay signed in and your data stays on the device.
 - **New.** Rapid Reminders comes straight from its server through your Blum account, on iPhone, iPad and Mac. No CalDAV account and no Apple Reminders are needed in between. Settings › Rapid Reminders shows the connection and has the switch "Show Rapid Reminders". Your changes reach Rapid Reminders within seconds and wait on this device while you are offline. Encrypted lists open once Rapid Reminders has made their keys available to your Blum account; until then they are shown locked. A Rapid Reminders CalDAV account still on the device is hidden in the calendar, so nothing appears twice.
 - **New.** "Copy Backup Codes" in the two-factor setup of the Blum account copies all codes at once, for example into a password manager.
 - **New.** Settings › About › Acknowledgements (Mac: the About tab) shows the licence notices of the word lists used for the password check.
@@ -107,12 +108,13 @@ Uploaded 24.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.2 (116)
+### Mac 1.0.2 (117)
 
 Uploaded 24.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **Fixed.** When the Blum account does not accept this device's sign-in, the sync status says so and how to fix it, instead of "cannot be reached". You stay signed in and your data stays on the device.
 - **New.** Rapid Reminders comes straight from its server through your Blum account, on iPhone, iPad and Mac. No CalDAV account and no Apple Reminders are needed in between. Settings › Rapid Reminders shows the connection and has the switch "Show Rapid Reminders". Your changes reach Rapid Reminders within seconds and wait on this device while you are offline. Encrypted lists open once Rapid Reminders has made their keys available to your Blum account; until then they are shown locked. A Rapid Reminders CalDAV account still on the device is hidden in the calendar, so nothing appears twice.
 - **New.** "Copy Backup Codes" in the two-factor setup of the Blum account copies all codes at once, for example into a password manager.
 - **New.** Settings › About › Acknowledgements (Mac: the About tab) shows the licence notices of the word lists used for the password check.
@@ -352,7 +354,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (51)
+### iOS 1.5 (52)
 
 Uploaded 24.12.2026; on the App Store: 1.4.
 
@@ -384,6 +386,7 @@ Uploaded 24.12.2026; on the App Store: 1.4.
 - **Encrypted Lists Key.** The key of encrypted lists is now called Encrypted Lists Key everywhere, and a key of the wrong kind is named as such.
 - **Sections everywhere.** The iPhone calls them sections everywhere: Manage Sections & Tags…, Add Section…, New Section, and Section in the reminder details.
 - **Sign Out is not red.** Sign Out… in Settings is no longer shown in red: signing out keeps your lists on this device, and the confirmation says so.
+- **Encrypted lists in Clever Calendar.** The encryption notes no longer list Clever Calendar among the apps that cannot open encrypted lists: Clever Calendar from version 1.0.2 on iOS 26 or macOS 26 opens them through the same Blum account.
 
 ##### Fixed
 
@@ -402,7 +405,7 @@ Uploaded 24.12.2026; on the App Store: 1.4.
 - **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 
-### Mac 1.5 (33)
+### Mac 1.5 (34)
 
 Uploaded 24.12.2026; on the App Store: not yet.
 
@@ -434,6 +437,7 @@ Uploaded 24.12.2026; on the App Store: not yet.
 - **Encrypted Lists Key.** The key of encrypted lists is now called Encrypted Lists Key everywhere, and a key of the wrong kind is named as such.
 - **Sections everywhere.** The iPhone calls them sections everywhere: Manage Sections & Tags…, Add Section…, New Section, and Section in the reminder details.
 - **Sign Out is not red.** Sign Out… in Settings is no longer shown in red: signing out keeps your lists on this device, and the confirmation says so.
+- **Encrypted lists in Clever Calendar.** The encryption notes no longer list Clever Calendar among the apps that cannot open encrypted lists: Clever Calendar from version 1.0.2 on iOS 26 or macOS 26 opens them through the same Blum account.
 
 ##### Fixed
 
@@ -470,7 +474,7 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.2 (59)
+### iOS 1.4.2 (61)
 
 Uploaded 24.12.2026; on the App Store: 1.4.1.
 
@@ -499,6 +503,7 @@ Uploaded 24.12.2026; on the App Store: 1.4.1.
 - Another account asks before data moves. When you sign in to another account on an iPhone that holds data of an earlier account, the app first asks whether to keep that data on this iPhone only or to upload it to the new account. Nothing is uploaded before your answer, and Sync Now asks again if you chose to keep it. (Settings › Account & Sync)
 - Recovery key better protected. Show Recovery Key… asks for Face ID, Touch ID or the device passcode first. A new recovery key can only be closed with I Have Saved It, and Reset Account asks for confirmation and says what is deleted on the server. (Settings › Account & Sync)
 - Clearer account messages. Account errors show a code and apps@cblum.ch instead of raw server text, and errors in the signed-in form appear as an alert that VoiceOver reads. (Settings › Account & Sync)
+- New recovery key with your other Blum apps. New Recovery Key… now also works when Clever Calendar or Rapid Reminders are on your Blum account. The Blum account takes the new key first, then Time Tracking Tool, and the last page names the apps that still need your old key, so keep that one as well. When you add Time Tracking Tool to your Blum account, the recovery key you type is now checked against the Blum account before anything is saved. (Settings › Account & Sync › Security › Recovery Key…)
 
 ##### Fixed
 
@@ -513,8 +518,10 @@ Uploaded 24.12.2026; on the App Store: 1.4.1.
 - Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
 - Recovery key after a reset. After a reset with the e-mail code, the new recovery key is shown even when the sign-in right after the reset fails or the server's answer gets lost. After registering, the recovery key stays available until the first sign-in. (Settings › Account & Sync)
 - No sign-out after a password change. A sync that still used the old sign-in right after a password change no longer signs this iPhone out. Other devices of a deleted account now say that the account was deleted, and keep their data. (Settings › Account & Sync)
+- Turning off Stay unlocked asks for your Blum password. With a Blum account, turning off Stay unlocked on the server now asks for your Blum account password, as on Android and Windows. The connector then keeps your account key in memory only instead of turning the switch back on with an error.
+- Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 
-### Mac 1.1 (55)
+### Mac 1.1 (56)
 
 Uploaded 24.12.2026; on the App Store: not yet.
 
