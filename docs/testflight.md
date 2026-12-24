@@ -168,9 +168,9 @@ Uploaded 24.12.2026; on the App Store: 1.0.1.
 
 Guide: [Cycloputer](cycloputer/index.md)
 
-### iOS 1.6 (136)
+### iOS 1.6 (137)
 
-Uploaded 23.12.2026; on the App Store: 1.5.1, App Store: prepare for submission.
+Uploaded 24.12.2026; on the App Store: 1.5.1, App Store: prepare for submission.
 
 #### 1.6 (2026-12-18)
 
@@ -211,6 +211,7 @@ Uploaded 23.12.2026; on the App Store: 1.5.1, App Store: prepare for submission.
 
 - Saving after the app was closed. If Cycloputer was closed during the navigation of an unsaved route, ending that navigation after reopening now asks whether to save the route. End Ride from a control that opens the app now finds the ride that was running and asks whether to save it.
 - Folder colours in menus. When you choose a folder for a route or a pin, each folder in the menu now shows its own colour, and the chosen one has a check mark. Before, all folders had the same dark dot.
+- The keyboard closes in the feedback form. "Done" above the keyboard in Send Feedback and in the folder editor closes the keyboard again, so Send stays within reach. Swiping the feedback form also closes it.
 - Navigation glides through bends. While you follow the route, the map and your arrow now move along the route line on every frame at your speed. Before, the map stopped briefly whenever a GPS position came a little late and cut across bends.
 - Arrow in the simulation. When you simulate a route at a slow speed, the rider is shown as the arrow pointing in the direction of travel, as in navigation and on a ride, instead of a dot.
 - Spacing of the panorama buttons. The buttons Height, Sun & moon and Peaks in the mountain panorama have room around their labels again.
