@@ -5,7 +5,7 @@ search:
 
 # TestFlight builds
 
-Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 23.12.2026.
+Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 24.12.2026.
 
 ## Better Baby Book
 
@@ -88,7 +88,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.1.
 
 Guide: [Cycloputer](cycloputer/index.md)
 
-### iOS 1.6 (132)
+### iOS 1.6 (134)
 
 Uploaded 23.12.2026; on the App Store: 1.5.1.
 
@@ -115,6 +115,7 @@ Uploaded 23.12.2026; on the App Store: 1.5.1.
 - Travel times with stops, learnt from your rides. Riding times and arrival times now include stops at junctions, traffic lights and giving way, more in town with many turns than on country roads. Cycloputer also learns your speed and your stops from your recorded rides (from three rides of at least 2 km; you can switch this off in Settings › General). During navigation the arrival time moves towards your actual pace since the start.
 - Rain radar and forecast from MeteoSwiss Open Data. The rain radar and the local forecast now come from the open data of MeteoSwiss, prepared by the Cycloputer server. The radar shows the measured rain of the last hour and then, hour by hour, the rain of the ICON-CH1 weather model for the next six hours. The local forecast for the nearest postcode is the same as before. Weather warnings are not part of the open data and are no longer shown.
 - Routes stay above the route card. A route you open and the routes proposed to a place are now framed in the free part of the map, above the route card and below the buttons, so no part of the route or your position is hidden behind a panel.
+- Rain amounts in the radar legend. The legend of the rain radar shows all colours with the amount of rain where each starts, from 0.1 to 60 or more millimetres per hour.
 - Smoother scrubbing in the elevation profile. Moving your finger along the elevation profile now updates only the profile marker and the map marker, not the whole screen, so both follow your finger more smoothly.
 - Navigation starts with a short flight. When you start navigation, the map flies smoothly from the route overview to your position instead of jumping there.
 - A calm speed readout. While you ride, navigate or simulate a route, the speed is averaged over the last seconds and changes at most once a second instead of flickering. GPS jumps are ignored, and when you stop it shows 0 after a moment. Recorded rides keep the exact values.
@@ -129,6 +130,9 @@ Uploaded 23.12.2026; on the App Store: 1.5.1.
 ##### Fixed
 
 - Saving after the app was closed. If Cycloputer was closed during the navigation of an unsaved route, ending that navigation after reopening now asks whether to save the route. End Ride from a control that opens the app now finds the ride that was running and asks whether to save it.
+- Navigation glides through bends. While you follow the route, the map and your arrow now move along the route line on every frame at your speed. Before, the map stopped briefly whenever a GPS position came a little late and cut across bends.
+- Arrow in the simulation. When you simulate a route at a slow speed, the rider is shown as the arrow pointing in the direction of travel, as in navigation and on a ride, instead of a dot.
+- Spacing of the panorama buttons. The buttons Height, Sun & moon and Peaks in the mountain panorama have room around their labels again.
 - Your arrow stays on the route line. During navigation your arrow sometimes sat beside the route line while the map moved. It now stays on the line, and while you follow the route it is drawn on the route even when GPS puts you a few metres beside it.
 - Smooth scrubbing in the elevation profile. When you slide a finger along the elevation profile, the line, the dot in the profile and the marker on the map now follow the finger smoothly instead of jumping.
 - Level horizon in the 3D view. When you tilt the iPhone in the 3D view, the mountains no longer lean sideways if you hold the phone slightly crooked. Tilting sideways turns the view.
@@ -332,28 +336,3 @@ Uploaded 22.12.2026; on the App Store: 1.1.
 
 - Sentence exercise no longer shows the answer. In the directions Target → Known and Mixed, the sentence exercise showed the missing word as its meaning. It now always shows the known word. (Learn › Sentence Cloze)
 - Save problems are reported. If a word, an edit, an import or a practice answer cannot be saved, the app now says so instead of continuing silently. Reviewed scan pairs stay when their import fails, and a typed feedback message stays when you go back. (Whole app)
-
-## We Weight
-
-Guide: [We Weight](weweight/index.md)
-
-### iOS 1.3.2 (19)
-
-Uploaded 22.12.2026; on the App Store: 1.3.1, App Store: waiting for review.
-
-#### 1.3.2 (2026-12-22)
-
-##### Improved
-
-- **Tidier Settings.** Settings now ends with Your Data, Help, Feedback and Development, and a new About section with the version and build, Use at Your Own Risk, the privacy policy and the product page. Planned and in Progress opens the public list filtered to We Weight.
-- **Consistent wording.** Titles and buttons use title case, actions that ask first end in an ellipsis, and deleting several measurements or phases or replacing the goal history now asks with a dialog at the bottom of the screen.
-
-##### Fixed
-
-- **Older imports stay.** If you let We Weight read only recent data in Health (iOS 27 and later), an import keeps your older imported measurements and says so. Before, it deleted these copies; the data in Health was never changed.
-- **Undo takes back one step only.** Shake to Undo no longer takes back an import or entry made after the change it undoes.
-- **Current phase and today's values.** A goal phase counts for its whole first and last day, also when it was imported from CSV. The average, today's target and the current phase follow the clock over midnight.
-- **Delete All Data and unreadable data.** Delete All Data also deletes the copies kept of data that could not be read, and every such state now gets a copy of its own.
-- **Nothing looks saved that is not.** An import of more measurements than We Weight can store (about 38,000) is reported, and the earlier copies stay. Before, it looked complete and was gone after the next start.
-- **GitHub and files.** Uploads, Test Repository and feedback never follow a redirect to another address; a renamed repository is explained. Import CSV refuses files above 1 MB.
-- **Mistyped weights.** An absurdly large weight no longer distorts later 7-day averages or makes its row hard to use. VoiceOver reads the headings of the main screen and the result of an import.
