@@ -105,7 +105,7 @@ A reference age is not a deadline by which a child must have reached a step. Exp
 
 | No. | Element | Function |
 | --- | --- | --- |
-| 1 | Plus | Opens a new photo or memory entry. With the "Zitate" (Quotes) filter it opens a new quote. |
+| 1 | Add (from 1.6.0 a «Fotos» button in the gallery, «Zitat» with the "Zitate" filter; up to 1.5.x the toolbar plus) | Opens a new photo or memory entry. With the "Zitate" (Quotes) filter it opens a new quote. From 1.6.0 the toolbar shows «Fotoalbum» (Photo album), which designs a print-ready album from the photos. |
 | 2 | Search | Searches the gallery. |
 | 3 | Content type | Switches between all content, photos, nicknames and quotes. |
 | 4 | Thumbnail | Opens the item. You can zoom photos in the image viewer. |
