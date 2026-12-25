@@ -16,6 +16,7 @@ The same changes are listed in the app under Settings › Feedback and Developme
 - **Backup codes to copy.** When you turn on two-factor authentication for your Blum account, Copy Backup Codes copies all codes at once, one per line, for your password manager. The setup key has its own copy button too.
 - **Encryption keys through the Blum account.** Signed in with your Blum account, Rapid Reminders makes your encryption keys by itself and keeps them sealed with your Blum account, so your other devices open encrypted lists without the Encrypted Lists Key. The server cannot read them. Needs iOS 26 or macOS 26.
 - **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
+- **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
 
 ### Improved
 
@@ -31,6 +32,9 @@ The same changes are listed in the app under Settings › Feedback and Developme
 - **Sections everywhere.** The iPhone calls them sections everywhere: Manage Sections & Tags…, Add Section…, New Section, and Section in the reminder details.
 - **Sign Out is not red.** Sign Out… in Settings is no longer shown in red: signing out keeps your lists on this device, and the confirmation says so.
 - **Encrypted lists in Clever Calendar.** The encryption notes no longer list Clever Calendar among the apps that cannot open encrypted lists: Clever Calendar from version 1.0.2 on iOS 26 or macOS 26 opens them through the same Blum account.
+- **Sign in with the Blum account only.** Rapid Reminders now signs in only with the Blum account, the same sign-in as Time Tracking Tool and Clever Calendar. The old Rapid Reminders sign-in, registration and password reset are gone; your lists, shares and calendar links stay as they are.
+- **Account & Sync, tidied up.** Settings › Account & Sync shows your Blum account, the services, sync, security, sharing and Recently Deleted in one clear order, the same on iPhone and Mac.
+- **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
 
 ### Fixed
 

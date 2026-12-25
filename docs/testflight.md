@@ -48,22 +48,24 @@ Uploaded 25.12.2026; on the App Store: 1.5.1, App Store: pending developer relea
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.2 (117)
+### iOS 1.0.2 (118)
 
-Uploaded 24.12.2026; on the App Store: 1.0.1.
+Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **Changed.** You sign in with your Blum account only. The Clever Calendar password, its two-factor setup and "Allow old app versions" are gone; password, two-factor authentication and recovery key are set in the Blum account under Settings › Account & Sync. A device still signed in from before the Blum account shows "Confirm…" under Services.
+- **Changed.** Clever Calendar shares your calendars with Time Tracking Tool on the same device by itself when both use the same Blum account. The switch is gone; Settings › Calendars and Reminders shows when it is shared.
+- **Changed.** Settings are tidier. Accounts on This Device, Rapid Reminders, Time Tracking Tool, subscriptions and birthdays are together under "Calendars and Reminders", and Account & Sync follows the order of the other apps.
+- **Changed.** The AI connector looks the same as in Time Tracking Tool and Rapid Reminders. Turning it on shows the first connection code right away, "What Claude Can See" holds the calendars, subscriptions and Manage Calendars, and the sign-in page in the browser asks only for the code.
+- **Changed.** A Rapid Reminders CalDAV account on the device is no longer treated in a special way; Rapid Reminders comes through your Blum account.
 - **Fixed.** When the Blum account does not accept this device's sign-in, the sync status says so and how to fix it, instead of "cannot be reached". You stay signed in and your data stays on the device.
-- **New.** Rapid Reminders comes straight from its server through your Blum account, on iPhone, iPad and Mac. No CalDAV account and no Apple Reminders are needed in between. Settings › Rapid Reminders shows the connection and has the switch "Show Rapid Reminders". Your changes reach Rapid Reminders within seconds and wait on this device while you are offline. Encrypted lists open once Rapid Reminders has made their keys available to your Blum account; until then they are shown locked. A Rapid Reminders CalDAV account still on the device is hidden in the calendar, so nothing appears twice.
+- **New.** Rapid Reminders comes straight from its server through your Blum account, on iPhone, iPad and Mac. No CalDAV account and no Apple Reminders are needed in between. Settings › Rapid Reminders shows the connection and has the switch "Show Rapid Reminders". Your changes reach Rapid Reminders within seconds and wait on this device while you are offline. Encrypted lists open once Rapid Reminders has made their keys available to your Blum account; until then they are shown locked.
 - **New.** "Copy Backup Codes" in the two-factor setup of the Blum account copies all codes at once, for example into a password manager.
 - **New.** Settings › About › Acknowledgements (Mac: the About tab) shows the licence notices of the word lists used for the password check.
 - **Changed.** German texts call the Clever Calendar account "Konto" throughout ("Konto und Synchronisierung", "Konto erstellen", "Clever-Calendar-Konto"). Accounts on the device such as iCloud keep Apple's "Account". Handing a calendar to someone else is called "Eigentümerschaft übertragen" everywhere.
 - **Fixed.** After the app is deleted and installed again, it no longer starts signed in to the earlier account.
 - **Fixed (AI connector).** Events with their own time zone are listed in that zone, so a change made by the shown time lands at the right hour, also for one occurrence of a repeating event.
-- **New.** Change the e-mail address of your account in Settings › Account & Sync. Before Delete Account, calendars that others are members of are listed with Transfer Ownership….
-- **New.** If your e-mail address is not confirmed yet, "Send Confirmation E-Mail Again" sends the confirmation mail once more.
-- **Changed.** With two-factor authentication on, "Forgot Password?" on a signed-in device also asks for the code of your authenticator app.
 - **Changed.** The feedback form no longer adds version and device details unless you turn on "Add version and device".
 - **Changed.** New passwords are typed twice. Turning off two-factor authentication asks first. Backup codes close only with "I Have Saved Them". Show Recovery Key asks for Face ID, Touch ID or the device passcode; copied keys and codes stay on this device and are removed from the clipboard after two minutes. Recovering with the recovery key gives you a new recovery key. Account errors appear in the form itself, also in the Mac's Settings window.
 - **Fixed.** Signing out or deleting the account during a sync no longer brings the account's calendars back. A password change on this device no longer ends in a sign-out when an older sync fails, and a lost answer of the server no longer looks like a failed change. When the server ends the session, the app says so and resets sync and sharing as at sign-out. The recovery key made at registration is kept until the first sign-in. Other refusals of the server are no longer reported as "This e-mail address is already registered", and an unconfirmed address says what to do next. Passwords count characters as on Android and Windows.
@@ -110,22 +112,24 @@ Uploaded 24.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.2 (117)
+### Mac 1.0.2 (118)
 
-Uploaded 24.12.2026; on the App Store: 1.0.1.
+Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **Changed.** You sign in with your Blum account only. The Clever Calendar password, its two-factor setup and "Allow old app versions" are gone; password, two-factor authentication and recovery key are set in the Blum account under Settings › Account & Sync. A device still signed in from before the Blum account shows "Confirm…" under Services.
+- **Changed.** Clever Calendar shares your calendars with Time Tracking Tool on the same device by itself when both use the same Blum account. The switch is gone; Settings › Calendars and Reminders shows when it is shared.
+- **Changed.** Settings are tidier. Accounts on This Device, Rapid Reminders, Time Tracking Tool, subscriptions and birthdays are together under "Calendars and Reminders", and Account & Sync follows the order of the other apps.
+- **Changed.** The AI connector looks the same as in Time Tracking Tool and Rapid Reminders. Turning it on shows the first connection code right away, "What Claude Can See" holds the calendars, subscriptions and Manage Calendars, and the sign-in page in the browser asks only for the code.
+- **Changed.** A Rapid Reminders CalDAV account on the device is no longer treated in a special way; Rapid Reminders comes through your Blum account.
 - **Fixed.** When the Blum account does not accept this device's sign-in, the sync status says so and how to fix it, instead of "cannot be reached". You stay signed in and your data stays on the device.
-- **New.** Rapid Reminders comes straight from its server through your Blum account, on iPhone, iPad and Mac. No CalDAV account and no Apple Reminders are needed in between. Settings › Rapid Reminders shows the connection and has the switch "Show Rapid Reminders". Your changes reach Rapid Reminders within seconds and wait on this device while you are offline. Encrypted lists open once Rapid Reminders has made their keys available to your Blum account; until then they are shown locked. A Rapid Reminders CalDAV account still on the device is hidden in the calendar, so nothing appears twice.
+- **New.** Rapid Reminders comes straight from its server through your Blum account, on iPhone, iPad and Mac. No CalDAV account and no Apple Reminders are needed in between. Settings › Rapid Reminders shows the connection and has the switch "Show Rapid Reminders". Your changes reach Rapid Reminders within seconds and wait on this device while you are offline. Encrypted lists open once Rapid Reminders has made their keys available to your Blum account; until then they are shown locked.
 - **New.** "Copy Backup Codes" in the two-factor setup of the Blum account copies all codes at once, for example into a password manager.
 - **New.** Settings › About › Acknowledgements (Mac: the About tab) shows the licence notices of the word lists used for the password check.
 - **Changed.** German texts call the Clever Calendar account "Konto" throughout ("Konto und Synchronisierung", "Konto erstellen", "Clever-Calendar-Konto"). Accounts on the device such as iCloud keep Apple's "Account". Handing a calendar to someone else is called "Eigentümerschaft übertragen" everywhere.
 - **Fixed.** After the app is deleted and installed again, it no longer starts signed in to the earlier account.
 - **Fixed (AI connector).** Events with their own time zone are listed in that zone, so a change made by the shown time lands at the right hour, also for one occurrence of a repeating event.
-- **New.** Change the e-mail address of your account in Settings › Account & Sync. Before Delete Account, calendars that others are members of are listed with Transfer Ownership….
-- **New.** If your e-mail address is not confirmed yet, "Send Confirmation E-Mail Again" sends the confirmation mail once more.
-- **Changed.** With two-factor authentication on, "Forgot Password?" on a signed-in device also asks for the code of your authenticator app.
 - **Changed.** The feedback form no longer adds version and device details unless you turn on "Add version and device".
 - **Changed.** New passwords are typed twice. Turning off two-factor authentication asks first. Backup codes close only with "I Have Saved Them". Show Recovery Key asks for Face ID, Touch ID or the device passcode; copied keys and codes stay on this device and are removed from the clipboard after two minutes. Recovering with the recovery key gives you a new recovery key. Account errors appear in the form itself, also in the Mac's Settings window.
 - **Fixed.** Signing out or deleting the account during a sync no longer brings the account's calendars back. A password change on this device no longer ends in a sign-out when an older sync fails, and a lost answer of the server no longer looks like a failed change. When the server ends the session, the app says so and resets sync and sharing as at sign-out. The recovery key made at registration is kept until the first sign-in. Other refusals of the server are no longer reported as "This e-mail address is already registered", and an unconfirmed address says what to do next. Passwords count characters as on Android and Windows.
@@ -284,9 +288,9 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (52)
+### iOS 1.5 (53)
 
-Uploaded 24.12.2026; on the App Store: 1.4.
+Uploaded 25.12.2026; on the App Store: 1.4.
 
 #### 1.5 (2026-12-21)
 
@@ -302,6 +306,7 @@ Uploaded 24.12.2026; on the App Store: 1.4.
 - **Backup codes to copy.** When you turn on two-factor authentication for your Blum account, Copy Backup Codes copies all codes at once, one per line, for your password manager. The setup key has its own copy button too.
 - **Encryption keys through the Blum account.** Signed in with your Blum account, Rapid Reminders makes your encryption keys by itself and keeps them sealed with your Blum account, so your other devices open encrypted lists without the Encrypted Lists Key. The server cannot read them. Needs iOS 26 or macOS 26.
 - **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
+- **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
 
 ##### Improved
 
@@ -317,6 +322,9 @@ Uploaded 24.12.2026; on the App Store: 1.4.
 - **Sections everywhere.** The iPhone calls them sections everywhere: Manage Sections & Tags…, Add Section…, New Section, and Section in the reminder details.
 - **Sign Out is not red.** Sign Out… in Settings is no longer shown in red: signing out keeps your lists on this device, and the confirmation says so.
 - **Encrypted lists in Clever Calendar.** The encryption notes no longer list Clever Calendar among the apps that cannot open encrypted lists: Clever Calendar from version 1.0.2 on iOS 26 or macOS 26 opens them through the same Blum account.
+- **Sign in with the Blum account only.** Rapid Reminders now signs in only with the Blum account, the same sign-in as Time Tracking Tool and Clever Calendar. The old Rapid Reminders sign-in, registration and password reset are gone; your lists, shares and calendar links stay as they are.
+- **Account & Sync, tidied up.** Settings › Account & Sync shows your Blum account, the services, sync, security, sharing and Recently Deleted in one clear order, the same on iPhone and Mac.
+- **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
 
 ##### Fixed
 
@@ -335,9 +343,9 @@ Uploaded 24.12.2026; on the App Store: 1.4.
 - **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 
-### Mac 1.5 (34)
+### Mac 1.5 (35)
 
-Uploaded 24.12.2026; on the App Store: not yet.
+Uploaded 25.12.2026; on the App Store: not yet.
 
 #### 1.5 (2026-12-21)
 
@@ -353,6 +361,7 @@ Uploaded 24.12.2026; on the App Store: not yet.
 - **Backup codes to copy.** When you turn on two-factor authentication for your Blum account, Copy Backup Codes copies all codes at once, one per line, for your password manager. The setup key has its own copy button too.
 - **Encryption keys through the Blum account.** Signed in with your Blum account, Rapid Reminders makes your encryption keys by itself and keeps them sealed with your Blum account, so your other devices open encrypted lists without the Encrypted Lists Key. The server cannot read them. Needs iOS 26 or macOS 26.
 - **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
+- **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
 
 ##### Improved
 
@@ -368,6 +377,9 @@ Uploaded 24.12.2026; on the App Store: not yet.
 - **Sections everywhere.** The iPhone calls them sections everywhere: Manage Sections & Tags…, Add Section…, New Section, and Section in the reminder details.
 - **Sign Out is not red.** Sign Out… in Settings is no longer shown in red: signing out keeps your lists on this device, and the confirmation says so.
 - **Encrypted lists in Clever Calendar.** The encryption notes no longer list Clever Calendar among the apps that cannot open encrypted lists: Clever Calendar from version 1.0.2 on iOS 26 or macOS 26 opens them through the same Blum account.
+- **Sign in with the Blum account only.** Rapid Reminders now signs in only with the Blum account, the same sign-in as Time Tracking Tool and Clever Calendar. The old Rapid Reminders sign-in, registration and password reset are gone; your lists, shares and calendar links stay as they are.
+- **Account & Sync, tidied up.** Settings › Account & Sync shows your Blum account, the services, sync, security, sharing and Recently Deleted in one clear order, the same on iPhone and Mac.
+- **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
 
 ##### Fixed
 
@@ -404,21 +416,25 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.2 (61)
+### iOS 1.4.2 (62)
 
-Uploaded 24.12.2026; on the App Store: 1.4.1.
+Uploaded 25.12.2026; on the App Store: 1.4.1.
 
 #### 1.4.2 (2026-12-22)
 
 ##### New
 
-- Two-factor authentication for the Blum account. Security now has Two-Factor Authentication: confirm with your password, scan the QR code or copy the setup key into your authenticator app or password manager, enter the first code and keep the backup codes, which Copy Backup Codes puts on the clipboard one per line. While it is on, New Backup Codes… replaces your backup codes and Turn Off Two-Factor Authentication… turns it off, each with your password and a code. The switch for old app passwords is now called Allow sign-in with old app passwords, because it applies to every app on your Blum account. (Settings › Account & Sync › Security)
+- Two-factor authentication for the Blum account. Security now has Two-Factor Authentication: confirm with your password, scan the QR code or copy the setup key into your authenticator app or password manager, enter the first code and keep the backup codes, which Copy Backup Codes puts on the clipboard one per line. While it is on, New Backup Codes… replaces your backup codes and Turn Off Two-Factor Authentication… turns it off, each with your password and a code. (Settings › Account & Sync › Security)
 - Time Tracking Tool in German. The app follows the language of your iPhone and is now also available in German, including Help, What's New, the Siri phrases and the Home Screen quick actions. Counted texts use singular and plural ("1 hour", "2 hours").
 - One timer at a time. Starting a timer now stops the running one, as on the Mac and Windows, so time is no longer counted twice by accident. This applies to Start Timer, New Entry, Siri and Quick Start; when you remove the end of an entry in Edit Entry, the running timer stops at the current time. A running timer cannot start in the future. Turn on Allow several timers at once to keep several timers running; the setting applies to this iPhone only. (Settings › Timers)
 - Sign in before creating projects. The first-run welcome offers Sign In to Sync, so you can load the projects you already use on another device instead of creating them twice.
+- Simpler AI Connector. The AI Connector screen shows whether the connector is on, off or interrupted, its address and the connected assistants with when they were last used. Turn On… asks for your Blum account password and shows the first connection code right away. The connector server now keeps your account key until you turn the connector off, so it keeps working after server restarts; Stay unlocked on the server and the Advanced section are gone. Turn Off AI Connector… deletes the key and disconnects every assistant. What Claude Can See… says what a connected assistant can do. (Settings › AI Assistants › AI Connector…)
+- Devices and Access. Security now lists every device and app signed in to your Blum account, this iPhone first, with when each was last used. Sign out one of them, or all others at once, with your password. (Settings › Account & Sync › Security › Devices and Access)
 
 ##### Improved
 
+- Blum account only. Time Tracking Tool now signs in only with a Blum account, like Clever Calendar and Rapid Reminders. The old Time Tracking Tool sign-in, registration and password reset are gone; a device that is already signed in keeps syncing. Account & Sync is tidier: your account and its apps first, then Sync, Security, the AI assistants and the actions at the bottom. When Time Tracking Tool has to be confirmed on your Blum account again, Confirm… asks for your Blum password and recovery key. (Settings › Account & Sync)
+- Clever Calendar calendars appear by themselves. Clever Calendar's calendars now appear by themselves when Clever Calendar uses the same Blum account; there is no switch to turn on in Clever Calendar any more. Calendars of another Blum account are not shown. (Calendars)
 - Calmer sync while a question waits. While a sync question waits for your answer (replaced data file, first sync, many deletions), the app no longer downloads the whole account every minute and after every change. Sync Now and your answer still check again. (Settings › Account & Sync)
 - Faster saves and syncs with large histories. The sync history stays in memory instead of being read again for every save and sync, and the data file's internal save history is trimmed at launch, so it no longer grows without limit.
 - Project pages include sub-projects. A project's page now counts the time of its sub-projects (Insights, including sub-projects), as on the Mac, and entries of a sub-project show its name. (Projects / Areas)
@@ -431,9 +447,8 @@ Uploaded 24.12.2026; on the App Store: 1.4.1.
 - Entries without a project / area. An entry no longer needs a project / area, running or finished, as on the Mac, Android and Windows. Start Timer no longer asks you to create a project first, Quick Start in Control Center starts without a project when no default project is chosen instead of taking the first project, and New Entry, the sidebar and Edit Entry save an entry without asking for a project. The sidebar no longer books such an entry on the first project or makes that project the default. (Entries)
 - Feedback without device details by default. Send Feedback no longer adds the app version and device unless you turn on Include version and device. Your entries, projects, tags and notes are never added. (Settings › Feedback and Development › Send Feedback…)
 - Another account asks before data moves. When you sign in to another account on an iPhone that holds data of an earlier account, the app first asks whether to keep that data on this iPhone only or to upload it to the new account. Nothing is uploaded before your answer, and Sync Now asks again if you chose to keep it. (Settings › Account & Sync)
-- Recovery key better protected. Show Recovery Key… asks for Face ID, Touch ID or the device passcode first. A new recovery key can only be closed with I Have Saved It, and Reset Account asks for confirmation and says what is deleted on the server. (Settings › Account & Sync)
-- Clearer account messages. Account errors show a code and apps@cblum.ch instead of raw server text, and errors in the signed-in form appear as an alert that VoiceOver reads. (Settings › Account & Sync)
-- New recovery key with your other Blum apps. New Recovery Key… now also works when Clever Calendar or Rapid Reminders are on your Blum account. The Blum account takes the new key first, then Time Tracking Tool, and the last page names the apps that still need your old key, so keep that one as well. When you add Time Tracking Tool to your Blum account, the recovery key you type is now checked against the Blum account before anything is saved. (Settings › Account & Sync › Security › Recovery Key…)
+- Clearer account messages. Account errors show a code and apps@cblum.ch instead of raw server text. (Settings › Account & Sync)
+- New recovery key with your other Blum apps. New Recovery Key… now also works when Clever Calendar or Rapid Reminders are on your Blum account. The Blum account takes the new key first, then Time Tracking Tool, and the last page names the apps that still need your old key, so keep that one as well. (Settings › Account & Sync › Security › Recovery Key…)
 
 ##### Fixed
 
@@ -446,14 +461,11 @@ Uploaded 24.12.2026; on the App Store: 1.4.1.
 - Stopping a timer never gives a negative duration. Stopping a timer whose start lies in the future, also from the Lock Screen, Siri or Control Center, ends it at its start instead of before it.
 - Stops from outside the app sync right away. A stop from the Lock Screen, Siri or Control Center, or a change just before you lock the iPhone, now reaches your other devices right away instead of at the next launch.
 - Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
-- Recovery key after a reset. After a reset with the e-mail code, the new recovery key is shown even when the sign-in right after the reset fails or the server's answer gets lost. After registering, the recovery key stays available until the first sign-in. (Settings › Account & Sync)
-- No sign-out after a password change. A sync that still used the old sign-in right after a password change no longer signs this iPhone out. Other devices of a deleted account now say that the account was deleted, and keep their data. (Settings › Account & Sync)
-- Turning off Stay unlocked asks for your Blum password. With a Blum account, turning off Stay unlocked on the server now asks for your Blum account password, as on Android and Windows. The connector then keeps your account key in memory only instead of turning the switch back on with an error.
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 
-### Mac 1.1 (56)
+### Mac 1.1 (57)
 
-Uploaded 24.12.2026; on the App Store: not yet.
+Uploaded 25.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.
 
