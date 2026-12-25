@@ -180,9 +180,9 @@ Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.4 (28)
+### iOS 1.0.4 (29)
 
-Uploaded 24.12.2026; on the App Store: 1.0.3.
+Uploaded 25.12.2026; on the App Store: 1.0.3.
 
 #### 1.0.4
 
@@ -215,6 +215,7 @@ Uploaded 24.12.2026; on the App Store: 1.0.3.
 - **Rest time on one line.** The rest time stays on one line in the program editor and, on smaller iPhones, in a running workout.
 - **Bars on the Overview.** The small bar charts on the Overview show their bars, and the sets per muscle cover the same seven days as the bars.
 - **Very large text.** With very large text, the cards of the Overview stand below each other instead of cutting off titles and values, and workout days, filter buttons, titles and the keypad of a running workout are no longer cut off.
+- **Reset in Account.** In Settings › Account, the third choice is now called Reset and is no longer cut off on smaller iPhones.
 
 ## Nifty Notes
 
@@ -475,7 +476,7 @@ Guide: [Vocab Vault](vocab-vault/index.md)
 
 ### iOS 1.1.2 (20)
 
-Uploaded 22.12.2026; on the App Store: 1.1.
+Uploaded 22.12.2026; on the App Store: 1.1.1, App Store: prepare for submission.
 
 #### 1.1.2 (2026-12-14)
 
@@ -491,22 +492,3 @@ Uploaded 22.12.2026; on the App Store: 1.1.
 - Right answers count. The quiz no longer marks the right choice as wrong when a word has synonyms or notes, such as "house, home" or "casa (f)". (Practice)
 - Nothing gets lost in the background. An open word form and a running practice session stay when iOS closes the app in the background. A wrong device clock no longer ends your streak or hides words, and undoing an edit keeps what you have practised since. (Whole app)
 - Your chosen language stays. A language you choose for a new word is no longer changed by the detection while you type. (Add Word)
-
-#### 1.1.1 (2026-12-09)
-
-##### New
-
-- Filter by tag. The word list has a Tags filter next to the status filters, so you can show only the words of one tag. (Words tab)
-- Shake to undo. Adding, editing, deleting and importing words can be undone by shaking the iPhone, also Delete All Data. Practice answers are not undone. (Whole app)
-- Export and delete all data. Export every word with languages, tags, examples and progress, plus XP and streaks, as a JSON file, and import it again. Delete All Data removes your library after a confirmation. (Settings › All Data)
-
-##### Improved
-
-- New, lighter app icon. The app icon shows the book in amber on a light background instead of the dark tile. (Home Screen)
-- Example sentences in your languages. Generated example sentences use the languages you chose for the word: the sentence in the target language and its translation in your known language. (Add Word, Edit Word, Scan)
-- Easier to read. Green, orange and red texts are darker in light mode, practice cards and large titles adapt to large text sizes, and permission questions and count texts are translated into every app language. Settings › About Vocab Vault shows an overview of the app. (Whole app)
-
-##### Fixed
-
-- Sentence exercise no longer shows the answer. In the directions Target → Known and Mixed, the sentence exercise showed the missing word as its meaning. It now always shows the known word. (Learn › Sentence Cloze)
-- Save problems are reported. If a word, an edit, an import or a practice answer cannot be saved, the app now says so instead of continuing silently. Reviewed scan pairs stay when their import fails, and a typed feedback message stays when you go back. (Whole app)

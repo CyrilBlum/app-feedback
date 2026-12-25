@@ -33,6 +33,7 @@ The same changes are listed in Settings › Feedback and Development › What's 
 - **Rest time on one line.** The rest time stays on one line in the program editor and, on smaller iPhones, in a running workout.
 - **Bars on the Overview.** The small bar charts on the Overview show their bars, and the sets per muscle cover the same seven days as the bars.
 - **Very large text.** With very large text, the cards of the Overview stand below each other instead of cutting off titles and values, and workout days, filter buttons, titles and the keypad of a running workout are no longer cut off.
+- **Reset in Account.** In Settings › Account, the third choice is now called Reset and is no longer cut off on smaller iPhones.
 
 ## 1.0.3
 
