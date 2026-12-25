@@ -5,20 +5,22 @@ search:
 
 # TestFlight builds
 
-Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 24.12.2026.
+Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 25.12.2026.
 
 ## Better Baby Book
 
 Guide: [Better Baby Book](better-baby-book/index.md)
 
-### iOS 1.6.0 (43)
+### iOS 1.6.0 (44)
 
-Uploaded 24.12.2026; on the App Store: 1.5.1, App Store: pending developer release.
+Uploaded 25.12.2026; on the App Store: 1.5.1, App Store: pending developer release.
 
 #### 1.6.0 (2026-12-18)
 
 ##### Added
 
+- **Photo album.** Under Einstellungen › Ihre Daten › Daten exportieren (Settings › Your data › Export data), «Fotoalbum gestalten …» (Design photo album …) lays out the photos of your entries as a print-ready PDF in the style of a yearly album: white pages, one large photo per page with smaller ones beside it. You choose the format (landscape 40 × 29 cm, square 30 × 30 cm, A4 landscape or portrait), how many photos go on a page, whether a date is printed on the photos (year, month and year, or day, month and year), whether the entries' titles and notes appear, a title page and a period. *(Einstellungen › Ihre Daten › Daten exportieren)*
+- **Teeth.** Under Übersicht › Wachstum › Zähne (Overview › Growth › Teeth), tap a milk tooth in the chart and enter when it came through. Teeth are coloured by the days since then, from yellow (recent) to dark red, and a list shows date and age. For shared children all family devices sync the teeth end-to-end encrypted. *(Übersicht › Wachstum › Zähne)*
 - **Health booklet: contacts, birth, allergies and medication.** Under Einstellungen › Gesundheit › Gesundheitsheft (Settings › Health › Health booklet) you record contacts for each child (paediatrician, midwife, parent counselling, emergency), birth data (week of pregnancy, measurements, APGAR, vitamin K, newborn screening, hearing test, hip ultrasound), allergies and medication. For shared children all family devices sync this information encrypted. Older app versions can only read a child with this information, so update all family devices. *(Einstellungen › Gesundheit)*
 - **Export all children at once.** With several children, "Alle Kinder exportieren" (Export all children) creates a separate ZIP archive for each child in one step and shares them together. Each archive can later be imported on its own. *(Einstellungen › Ihre Daten › Daten exportieren)*
 - **Shake to undo.** If you changed or deleted an entry, a milestone, a measurement or a profile, shake the iPhone and tap "Widerrufen" (Undo). Deleted entries come back with their photos. With a keyboard, use ⌘Z. Undo is available until the app is closed and syncs like any other change for shared children. *(ganze App)*
@@ -169,78 +171,6 @@ Uploaded 24.12.2026; on the App Store: 1.0.1.
 - **Changed.** Subscriptions and opened calendar files are read in the background, so the app stays responsive with large files. A subscription larger than 20 MB is no longer downloaded in full; it stops with an error.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
-
-## Cycloputer
-
-Guide: [Cycloputer](cycloputer/index.md)
-
-### iOS 1.6 (137)
-
-Uploaded 24.12.2026; on the App Store: 1.5.1, App Store: waiting for review.
-
-#### 1.6 (2026-12-18)
-
-##### Added
-
-- Navigate home and controls for Control Center. Set your home address in Settings › Home and Controls, or tap the house on a place's card. Then Navigate Home calculates the route from where you are and starts the navigation right away. Cycloputer now has controls for Control Center, the Lock Screen and the Action button: Navigate Home, Navigate to Place (a saved pin you choose), Navigate to Last Destination, Start Ride, Pause Ride, End Ride and Show My Position. Siri and Spotlight know the same actions. Your home address stays on this iPhone.
-- Ride widget for the Lock Screen. The Ride widget below the clock on the Lock Screen shows whether a ride is being recorded or paused, with its moving time.
-- Start a route during a ride. While you record a ride, a route on the map has its own row with Start, Save and Close above the ride card. Before, you had to end the ride first.
-- Open GPX files directly. Open GPX files from Mail, Files or Safari in Cycloputer: they are copied to Saved Routes. In Saved Routes you can import several files at once.
-- Edit and reverse saved routes. Edit Route and Reverse Route in the details of a saved planned route and in its menu in Saved Routes open the route builder with its waypoints. When saving, you choose whether to replace the saved route or to save a copy. The route options are saved with the route.
-- Save cycle routes. A cycle route you tapped on the map can be saved from its card and its details.
-- Navigation reports a lost signal and the wrong direction. The navigation, the Lock Screen and the ride card show when no GPS position arrives, and the speed goes to 0 when you stand still. The navigation also tells you when you follow the route against its direction, for example a loop the other way round.
-- Resume after ending the navigation. If you end the navigation by mistake, Resume continues where you were for 10 seconds, with VoiceOver or Switch Control for one minute.
-- New recovery key. In Settings › Account & Sync you can create a new recovery key if you lost yours or someone else may have seen it. The old key stays valid until you confirm that you saved the new one. The recovery key is shown only after Face ID, Touch ID or your passcode.
-- Protection against deletions from another device. Cycloputer asks before deletions made on another device remove more than 25 items from this iPhone within 24 hours. Routes deleted elsewhere can be restored here for 30 days in Recently Deleted.
-- Moving time without stops. Cycloputer now measures how long you were moving. The ride card, saved rides and the widget on the Lock Screen show the moving time; stops at lights and breaks no longer count, even if you did not pause. The time with stops stays next to it. The average speed is now the one while moving, also for rides you recorded earlier. The details of a ride also show its maximum speed.
-- Summary after a ride. After you save a ride, a card shows its distance, moving time, average and maximum speed, ascent and heart rate if it was recorded. You can rename the ride there or show it on the map. If you save a ride while navigating, the card appears after the navigation.
-- Large ride figures. The new button on the ride card shows speed, distance, moving time and ascent (or your heart rate with a sensor) across the whole screen, easy to read on the handlebar. Pause and end stay below. One tap brings the map back, and a navigation always goes first.
-
-##### Changed
-
-- Travel times with stops, learnt from your rides. Riding times and arrival times now include stops at junctions, traffic lights and giving way, more in town with many turns than on country roads. Cycloputer also learns your speed and your stops from your recorded rides (from three rides of at least 2 km; you can switch this off in Settings › General). During navigation the arrival time moves towards your actual pace since the start.
-- Rain radar and forecast from MeteoSwiss Open Data. The rain radar and the local forecast now come from the open data of MeteoSwiss, prepared by the Cycloputer server. The radar shows the measured rain of the last hour and then, hour by hour, the rain of the ICON-CH1 weather model for the next six hours. The local forecast for the nearest postcode is the same as before. Weather warnings are not part of the open data and are no longer shown.
-- Routes stay above the route card. A route you open and the routes proposed to a place are now framed in the free part of the map, above the route card and below the buttons, so no part of the route or your position is hidden behind a panel.
-- Rain amounts in the radar legend. The legend of the rain radar shows all colours with the amount of rain where each starts, from 0.1 to 60 or more millimetres per hour.
-- Smoother scrubbing in the elevation profile. Moving your finger along the elevation profile now updates only the profile marker and the map marker, not the whole screen, so both follow your finger more smoothly.
-- Navigation starts with a short flight. When you start navigation, the map flies smoothly from the route overview to your position instead of jumping there.
-- A calm speed readout. While you ride, navigate or simulate a route, the speed is averaged over the last seconds and changes at most once a second instead of flickering. GPS jumps are ignored, and when you stop it shows 0 after a moment. Recorded rides keep the exact values.
-- The route follows your taps faster. When you plan a route, each new point only waits for its own section: sections already calculated are kept, and the others are requested at the same time instead of one after another.
-- Your position stays above the climb and navigation panels. While you ride, navigate or simulate a route, the map keeps your position and the route ahead in the free part of the map, above the live climb or navigation panel. The simulation's map now moves along with the rider.
-- Account emails in German and English. Account emails and confirmation pages are in both languages. If the confirmation email got lost, signing in sends it again. Changing your password or recovering the account cancels an open email change; a new password or address also makes reset codes already sent invalid. Accounts that are never confirmed and hold no backup are deleted after 7 days.
-- Questions before something is replaced. Opening or importing a route and choosing a new destination during navigation ask first, and a long press on the map does nothing then. Restoring the default navigation display asks first as well.
-- Earlier prompts in car mode. At main-road speeds the instructions come earlier in car mode.
-- Complete licences, credits and privacy text. Map data & licences credits OpenMapTiles and shows the licence texts of all bundled libraries, including those inside the map rendering. Opening a licence text no longer opens the web page as well. A shared panorama picture names its data sources. The privacy text in About says which services the app contacts and when offline data is used.
-- Newer map library in the 3D view. The 3D view uses a current version of its map library with security fixes.
-
-##### Fixed
-
-- Saving after the app was closed. If Cycloputer was closed during the navigation of an unsaved route, ending that navigation after reopening now asks whether to save the route. End Ride from a control that opens the app now finds the ride that was running and asks whether to save it.
-- Folder colours in menus. When you choose a folder for a route or a pin, each folder in the menu now shows its own colour, and the chosen one has a check mark. Before, all folders had the same dark dot.
-- The keyboard closes in the feedback form. "Done" above the keyboard in Send Feedback and in the folder editor closes the keyboard again, so Send stays within reach. Swiping the feedback form also closes it.
-- Navigation glides through bends. While you follow the route, the map and your arrow now move along the route line on every frame at your speed. Before, the map stopped briefly whenever a GPS position came a little late and cut across bends.
-- Arrow in the simulation. When you simulate a route at a slow speed, the rider is shown as the arrow pointing in the direction of travel, as in navigation and on a ride, instead of a dot.
-- Spacing of the panorama buttons. The buttons Height, Sun & moon and Peaks in the mountain panorama have room around their labels again.
-- Your arrow stays on the route line. During navigation your arrow sometimes sat beside the route line while the map moved. It now stays on the line, and while you follow the route it is drawn on the route even when GPS puts you a few metres beside it.
-- Smooth scrubbing in the elevation profile. When you slide a finger along the elevation profile, the line, the dot in the profile and the marker on the map now follow the finger smoothly instead of jumping.
-- Level horizon in the 3D view. When you tilt the iPhone in the 3D view, the mountains no longer lean sideways if you hold the phone slightly crooked. Tilting sideways turns the view.
-- Bridges and tunnels in the elevation profile. On bridges and in tunnels the elevation profile now follows the road between both ends instead of the ground in the valley below or the mountain above, so crossing a river no longer shows a steep dip and climb.
-- Guidance on round trips, passes and after shortcuts. The navigation picks up a round trip that you join in its last part and a route that you reach again after a shortcut. On a route out and back on the same road it guides you all the way home. Hairpins are announced as a sharp bend, no longer as a roundabout or a U-turn. A route that ends exactly where it starts gets its turn instructions.
-- Off the route. If you leave a route to a place without reception, the planned route stays and Cycloputer leads you back to it, instead of drawing a straight line to the destination. Very inaccurate positions, for example in tunnels, no longer count as leaving the route. After a new calculation, time, distance, average speed and the Lock Screen display carry on. The map keeps following you off the route and on the way to a route that starts elsewhere, and the metres you ride there count towards the distance and the average speed. Away from the route, a drive or a train ride faster than the travel mode allows does not count as ridden and does not change the average speed or the pace used for the arrival time; in car mode everything counts.
-- Recording. Cycloputer asks for your precise position before recording or navigating and tells you when it does not get it; before, a ride recorded nothing without saying why. A paused ride stays visible during navigation, with a row to resume it. If the storage is full, the recording stays a valid file. GPS stops when you arrive, unless you are recording.
-- Climb and figures of rides. The climb of a ride also counts steady ascents, which were partly ignored before, but no longer the height gained during a pause. A climb ends at its top, no longer on the level road after it. Saved Routes and the route card show the same climb. The card and details of a recorded ride show its time, average speed and date instead of an estimated travel time.
-- Elevation profile on winding roads. The profile is exactly as long as the route. On passes the gradient ahead, the climb left and the summit card could be off by several kilometres.
-- Drawing routes with many waypoints. After a change, Cycloputer asks Apple Maps only for the changed sections, and Retry continues where a calculation stopped. Longer routes turn into straight lines less often. A route can be saved once its calculation is finished, so the saved file always matches the map. A saved route also stays as it is when you choose other route options for a place. Retry on a route that was saved as a straight-line estimate opens it in the route builder, where you replace the saved route or save a copy.
-- GPX files. Places saved in a GPX file, such as huts or fountains, no longer become part of the route line. Files without elevation no longer freeze the app, and long rides open faster. Routes with & or < in their name show their figures, and other apps can open the shared files.
-- Heart rate, power and cadence. Cadence is correct when a power meter and a cadence sensor are connected at the same time, and shows 0 when you stop pedalling. A sensor that loses contact during a ride is connected again as soon as it is in range. The app searches for new sensors only while Settings › Sensors is open, and the question for Bluetooth access also names cadence sensors.
-- More reliable account backup. A ride in progress is left alone and backed up right after you end it. Changes you made offline are kept when another device changed the same item, and two versions of a route are both kept. Large libraries are backed up in parts; if the backup is full or a file cannot be read, everything else is backed up and the app names what is missing. An interrupted sync leaves no duplicates, and after an account reset everything is uploaded again.
-- Account sync in the background. Saved routes are checked for changes in the background, so a sync without new routes holds up the map less. If you change your password while a sync is running, the sync goes on by itself instead of asking you to sign out. If you sign out while the password is being changed, you stay signed out. The sign-in token of your account is no longer kept in the web cache on the iPhone.
-- Lost files stay in the account backup. The account backup deletes only routes, pins and folders that you deleted yourself. If a file on the iPhone is lost or damaged, its content comes back from the backup. A new route saved under the name of a deleted one no longer removes the deleted one from Recently Deleted. After the update Cycloputer may ask once about items that are missing on this iPhone.
-- Offline downloads. All files of the map and routing for Switzerland are requested together, so the next file no longer waits until you open the app. For offline areas Cycloputer asks before it uses mobile data and says that the app must stay open. If a download of offline areas is interrupted, select the squares again; only what is missing is loaded. An interrupted update continues by itself when you open the app with Wi-Fi. Unfinished squares are orange with a dashed outline on the map and can be removed, and Offline data counts them apart from the complete ones. The hints on the Offline areas page are shown in full at every text size.
-- Less battery use with an open panorama or 3D view. If you lock the iPhone during a recording while the mountain panorama or the 3D view is open, the motion sensors pause until you come back.
-- Account messages. Requesting a reset code no longer shows an error, account errors state the actual reason, and a generated passphrase is never refused. The registration links the privacy policy. If the server refuses too many requests, the message names the wait in minutes, hours or days.
-- Rain radar. The forecast minutes count from the present moment, the time moves on by itself, and data older than 15 minutes is marked with its time. The bar stays low at large text sizes, and the radar loads nothing in the background.
-- Easier to read and use. Navigation figures and the buttons of the route builder are not cut off at large text sizes, messages stay longer and are read by VoiceOver, and VoiceOver names every slider and the gusts in the forecast. The map moves down so that a stop's bubble does not open under the buttons. Search, segment interval and forecast height use miles and feet with imperial units. The introduction does not come back after you swipe it away and also names the rain radar, the mountain panorama and Navigate Home, and the feedback form says when a text is too short or too long.
 
 ## Muscle Monitor
 

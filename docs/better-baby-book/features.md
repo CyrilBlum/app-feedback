@@ -153,7 +153,7 @@ The gallery collects the content of the active child.
 
 | No. | Element | Function |
 | --- | --- | --- |
-| 1 | Measure | Switches between weight, height, head, temperature and activity. |
+| 1 | Measure | Switches between weight, height, head, temperature, activity and, from version 1.6.0 (44), teeth. |
 | 2 | Period | Chooses the age range shown. The magnifiers change the zoom. |
 | 3 | Chart | Shows the values entered. For weight, WHO references are shown alongside. |
 | 4 | Plus | Adds a measurement or log entry. |
@@ -182,11 +182,26 @@ Under "Einstellungen › Gesundheit" (up to version 1.5.1 "Profil › Gesundheit
 !!! warning "Update all family devices"
     Once a shared child has health booklet data, app versions up to 1.5.2 can only read that child: their changes to it are refused by the sync server with a request to update, so they cannot overwrite the new data. Children without health booklet data are not affected. Change the family password only on an updated device.
 
+From version 1.6.0 (44), "Zähne" (Teeth) in the measure switch shows the 20 milk teeth as a chart, upper jaw on top, the child's right on the left as when facing the child. Tap a tooth and set "Gekommen am" (Came through on), then "Speichern" (Save); "Eintrag entfernen" (Remove entry) takes it back. Teeth that came through are coloured by the days since then, from yellow (recent) to dark red (longest ago, on the ColorBrewer scale YlOrRd); the bar below gives the range. The list "Gekommen" (Came through) shows each tooth with date, the child's age and the days since. The sheet names the age range in which a tooth usually comes; differences of several months are common. Teeth are kept in the health booklet: they are part of the ZIP and JSON export and sync end-to-end encrypted for a shared child, tooth by tooth, so two devices entering different teeth keep both.
+
 This information is for orientation only. Discuss questions about your child's care with medical professionals. In an emergency, contact your local emergency services.
 
 ## Export and restore
 
-"Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your data › Export data; up to version 1.5.1 "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export") offers a ZIP data archive and a PDF photo book. The ZIP is for backups and later import, the PDF for viewing or printing. From version 1.6.0, with more than one child, "Alle N Kinder exportieren" (Export all N children) creates one ZIP per child in one step and shares them together. Details and limits are in [Backup and deletion](backup-and-deletion.md).
+"Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your data › Export data; up to version 1.5.1 "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export") offers a ZIP data archive, from version 1.6.0 (44) a photo album and a PDF photo book. The ZIP is for backups and later import, the PDF for viewing or printing. From version 1.6.0, with more than one child, "Alle N Kinder exportieren" (Export all N children) creates one ZIP per child in one step and shares them together. Details and limits are in [Backup and deletion](backup-and-deletion.md).
+
+"Fotoalbum gestalten …" (Design photo album …) lays out the photos of the active child's events as a print-ready PDF in the style of a yearly photo book: white pages with a 7 mm margin and 7 mm between photos, one large photo per page with smaller ones beside it, each photo filling its frame and cropped as little as possible. Options:
+
+| Option | Choices |
+| --- | --- |
+| "Format" | Landscape 40 × 29 cm, square 30 × 30 cm, A4 landscape, A4 portrait |
+| "Fotos pro Seite" (Photos per page) | Few large photos, balanced, many photos |
+| "Datum" (Date) | "Nur Fotos" (photos only), year, month and year, or day, month and year, printed small at the bottom left of the first photo of each date on a page |
+| "Titel und Notizen der Einträge" (Titles and notes of the events) | Adds a text tile with each event's title and notes to its page |
+| "Titelseite" (Title page) | A first page with a large photo, a title (default: the child's first name) and the period |
+| "Nur einen Zeitraum" (Only one period) | Limits the album to photos of events between two dates |
+
+Photos are dated by their event. Voice recordings are left out. The album is created on the device; like every export file it is not encrypted.
 
 ## Settings and what's new
 
