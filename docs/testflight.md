@@ -48,12 +48,14 @@ Uploaded 25.12.2026; on the App Store: 1.5.1, App Store: pending developer relea
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.2 (118)
+### iOS 1.0.2 (119)
 
 Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **New.** Creating a Blum account ends with "Check Your Password": enter the new password once more, and if your password manager offers it, you know it has saved it. You can skip it.
+- **Changed.** Settings › Account & Sync shows whether two-factor authentication is on, right on its row.
 - **Changed.** You sign in with your Blum account only. The Clever Calendar password, its two-factor setup and "Allow old app versions" are gone; password, two-factor authentication and recovery key are set in the Blum account under Settings › Account & Sync. A device still signed in from before the Blum account shows "Confirm…" under Services.
 - **Changed.** Clever Calendar shares your calendars with Time Tracking Tool on the same device by itself when both use the same Blum account. The switch is gone; Settings › Calendars and Reminders shows when it is shared.
 - **Changed.** Settings are tidier. Accounts on This Device, Rapid Reminders, Time Tracking Tool, subscriptions and birthdays are together under "Calendars and Reminders", and Account & Sync follows the order of the other apps.
@@ -112,12 +114,14 @@ Uploaded 25.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.2 (118)
+### Mac 1.0.2 (119)
 
 Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **New.** Creating a Blum account ends with "Check Your Password": enter the new password once more, and if your password manager offers it, you know it has saved it. You can skip it.
+- **Changed.** Settings › Account & Sync shows whether two-factor authentication is on, right on its row.
 - **Changed.** You sign in with your Blum account only. The Clever Calendar password, its two-factor setup and "Allow old app versions" are gone; password, two-factor authentication and recovery key are set in the Blum account under Settings › Account & Sync. A device still signed in from before the Blum account shows "Confirm…" under Services.
 - **Changed.** Clever Calendar shares your calendars with Time Tracking Tool on the same device by itself when both use the same Blum account. The switch is gone; Settings › Calendars and Reminders shows when it is shared.
 - **Changed.** Settings are tidier. Accounts on This Device, Rapid Reminders, Time Tracking Tool, subscriptions and birthdays are together under "Calendars and Reminders", and Account & Sync follows the order of the other apps.
@@ -227,6 +231,19 @@ Uploaded 22.12.2026; on the App Store: not yet.
 
 #### 1.0.1 (in development)
 
+- Settings can move all notebooks of this iPad to iCloud Drive. An annotated PDF next to each notebook then stays up to date for your Mac. If your notebooks are already in iCloud Drive, switch on Keep PDF Copies in Settings under Storage. A symbol at the bottom left of the page shows when changes are being saved and turns green once they are in iCloud.
+- The new Comment tool pins a note to a spot on the page. Only its icon is visible until you tap it with the Comment tool, and in an exported PDF the comment opens when you click the icon.
+- Tap a notebook in the Files app or receive one by AirDrop and it opens in Nifty Notes; one from outside your library is copied into it first. PDFs from other apps can be opened with Nifty Notes and become a new notebook.
+- Highlights, typed text, drawings and filled form fields of an imported PDF now show on the page, in exports and in the PDF copies, also in notebooks imported earlier. Of a sticky note only the icon shows; its text stays in the original PDF. The covers in the library follow when the notebook is next opened and closed.
+- A newer version from another iPad replaces a notebook that is open only for reading, instead of becoming a conflict copy. Importing a PDF with a faulty page size no longer makes the notebook unreadable, and notebooks damaged this way open again. When a notebook cannot be saved, you can close it without saving after a confirmation, and the other tabs stay usable. Restoring from the trash returns a notebook to its folder.
+- Renaming a notebook in the editor also renames its file and its PDF copy once the notebook is closed.
+- The iCloud library tells you when more notebooks are on this iPad, and an empty folder says when its notebooks are still coming from iCloud. A tap on an item in the trash offers Restore and Delete Permanently.
+- Recordings have a visible delete button, and Audio Notes shows errors at once, for example when microphone access is off. Images and text boxes dragged beyond the edge stay partly on their page instead of disappearing under the next one. Saving after a stroke does less work in long notebooks.
+- The selected row in the sidebar is readable in dark mode, two toolbar symbols no longer overlap with very large text, and VoiceOver says which tab, width, colour, paper and page is selected. If a move to iCloud Drive is incomplete, the reason also appears after you have closed Settings.
+- Parts of a page that are not drawn yet show the paper instead of flashing dark when you scroll quickly through a long document.
+- Adding, deleting, duplicating, moving and importing pages can be undone, and no longer clears the earlier steps. Undo takes back typed text, Redo brings it back, and a text box left empty or an unchanged template no longer uses up a step.
+- Tools, colours and the three widths react in their whole field, no longer only exactly on the symbol or line.
+- Palm rejection works only while you write and for two seconds after. A thumb or a finger laid flat no longer stops scrolling and zooming.
 - Next to the three favourite widths, a slider sets any width: its track grows from thin to thick and the dot shows the chosen width. The partial eraser has the same slider instead of three sizes, and a ring shows its size on the page while you erase, and before you touch on iPads with Apple Pencil hover.
 - On iPadOS 27, a projector or external display shows only the pages with ink and laser pointer again, while the tools stay on the iPad. When a display is connected, the Only Notes on External Display button in the toolbar switches between notes only and mirroring the iPad.
 - Fewer interruptions while writing, erasing and zooming: the editor passes its tool to the canvas only when you change it, no longer also when a notebook saves or the page changes, a stroke in one tab no longer redraws the other open tabs, and palm rejection lets go of every touch once you lift your hand. While a notebook is open, its saves no longer make the app read the whole library again. A notebook opened before iCloud was ready no longer locks when iCloud reports its account, and a notebook that cannot be saved says so in a lasting notice instead of only ignoring touches.
@@ -289,7 +306,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (53)
+### iOS 1.5 (54)
 
 Uploaded 25.12.2026; on the App Store: 1.4.
 
@@ -308,6 +325,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.
 - **Encryption keys through the Blum account.** Signed in with your Blum account, Rapid Reminders makes your encryption keys by itself and keeps them sealed with your Blum account, so your other devices open encrypted lists without the Encrypted Lists Key. The server cannot read them. Needs iOS 26 or macOS 26.
 - **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
 - **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
+- **Check Your Password.** After you create a Blum account and check its recovery key, Rapid Reminders asks for the new password once more. If your password manager offers it, it has saved it. The check stays on this device, and Skip goes on without it.
 
 ##### Improved
 
@@ -326,6 +344,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.
 - **Sign in with the Blum account only.** Rapid Reminders now signs in only with the Blum account, the same sign-in as Time Tracking Tool and Clever Calendar. The old Rapid Reminders sign-in, registration and password reset are gone; your lists, shares and calendar links stay as they are.
 - **Account & Sync, tidied up.** Settings › Account & Sync shows your Blum account, the services, sync, security, sharing and Recently Deleted in one clear order, the same on iPhone and Mac.
 - **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
+- **Two-factor state at a glance.** Account & Sync shows On or Off next to Two-Factor Authentication, as in the Android and Windows apps.
 
 ##### Fixed
 
@@ -344,7 +363,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.
 - **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 
-### Mac 1.5 (35)
+### Mac 1.5 (36)
 
 Uploaded 25.12.2026; on the App Store: not yet.
 
@@ -363,6 +382,7 @@ Uploaded 25.12.2026; on the App Store: not yet.
 - **Encryption keys through the Blum account.** Signed in with your Blum account, Rapid Reminders makes your encryption keys by itself and keeps them sealed with your Blum account, so your other devices open encrypted lists without the Encrypted Lists Key. The server cannot read them. Needs iOS 26 or macOS 26.
 - **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
 - **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
+- **Check Your Password.** After you create a Blum account and check its recovery key, Rapid Reminders asks for the new password once more. If your password manager offers it, it has saved it. The check stays on this device, and Skip goes on without it.
 
 ##### Improved
 
@@ -381,6 +401,7 @@ Uploaded 25.12.2026; on the App Store: not yet.
 - **Sign in with the Blum account only.** Rapid Reminders now signs in only with the Blum account, the same sign-in as Time Tracking Tool and Clever Calendar. The old Rapid Reminders sign-in, registration and password reset are gone; your lists, shares and calendar links stay as they are.
 - **Account & Sync, tidied up.** Settings › Account & Sync shows your Blum account, the services, sync, security, sharing and Recently Deleted in one clear order, the same on iPhone and Mac.
 - **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
+- **Two-factor state at a glance.** Account & Sync shows On or Off next to Two-Factor Authentication, as in the Android and Windows apps.
 
 ##### Fixed
 
@@ -436,6 +457,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 
 - Blum account only. Time Tracking Tool now signs in only with a Blum account, like Clever Calendar and Rapid Reminders. The old Time Tracking Tool sign-in, registration and password reset are gone; a device that is already signed in keeps syncing. Account & Sync is tidier: your account and its apps first, then Sync, Security, the AI assistants and the actions at the bottom. When Time Tracking Tool has to be confirmed on your Blum account again, Confirm… asks for your Blum password and recovery key. (Settings › Account & Sync)
 - Clever Calendar calendars appear by themselves. Clever Calendar's calendars now appear by themselves when Clever Calendar uses the same Blum account; there is no switch to turn on in Clever Calendar any more. Calendars of another Blum account are not shown. (Calendars)
+- Check your new password. After you create a Blum account and check your recovery key, the app asks once more for the password you just chose. If your password manager offers it, it has saved it. The check stays on this device and can be skipped. Two-Factor Authentication under Security now reads On or Off in the same words as on Android and Windows. (Settings › Account & Sync › Create Blum Account…)
 - Calmer sync while a question waits. While a sync question waits for your answer (replaced data file, first sync, many deletions), the app no longer downloads the whole account every minute and after every change. Sync Now and your answer still check again. (Settings › Account & Sync)
 - Faster saves and syncs with large histories. The sync history stays in memory instead of being read again for every save and sync, and the data file's internal save history is trimmed at launch, so it no longer grows without limit.
 - Project pages include sub-projects. A project's page now counts the time of its sub-projects (Insights, including sub-projects), as on the Mac, and entries of a sub-project show its name. (Projects / Areas)
@@ -464,7 +486,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 - Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 
-### Mac 1.1 (57)
+### Mac 1.1 (58)
 
 Uploaded 25.12.2026; on the App Store: not yet.
 
@@ -476,7 +498,7 @@ Guide: [Vocab Vault](vocab-vault/index.md)
 
 ### iOS 1.1.2 (20)
 
-Uploaded 22.12.2026; on the App Store: 1.1.1, App Store: prepare for submission.
+Uploaded 22.12.2026; on the App Store: 1.1.1, App Store: waiting for review.
 
 #### 1.1.2 (2026-12-14)
 

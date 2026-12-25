@@ -5,6 +5,8 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.2 (in development)
 
+- **New.** Creating a Blum account ends with "Check Your Password": enter the new password once more, and if your password manager offers it, you know it has saved it. You can skip it.
+- **Changed.** Settings › Account & Sync shows whether two-factor authentication is on, right on its row.
 - **Changed.** You sign in with your Blum account only. The Clever Calendar password, its two-factor setup and "Allow old app versions" are gone; password, two-factor authentication and recovery key are set in the Blum account under Settings › Account & Sync. A device still signed in from before the Blum account shows "Confirm…" under Services.
 - **Changed.** Clever Calendar shares your calendars with Time Tracking Tool on the same device by itself when both use the same Blum account. The switch is gone; Settings › Calendars and Reminders shows when it is shared.
 - **Changed.** Settings are tidier. Accounts on This Device, Rapid Reminders, Time Tracking Tool, subscriptions and birthdays are together under "Calendars and Reminders", and Account & Sync follows the order of the other apps.
