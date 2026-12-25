@@ -48,12 +48,18 @@ Uploaded 25.12.2026; on the App Store: 1.5.1, App Store: pending developer relea
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.2 (119)
+### iOS 1.0.2 (120)
 
 Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **Fixed.** No old Rapid Reminders user name appears anymore. The sync status lists "Rapid Reminders", and Settings › Calendars and Reminders says the lists come through your Blum account, with its e-mail address.
+- **New.** Single Rapid Reminders lists can be shown and hidden on iPhone and iPad as on the Mac: tap the list's name or its checkmark in the calendar list, or use its switch in Settings › Calendars and Reminders.
+- **Changed.** "Accounts on This Device" is now "Apple Calendar and Reminders". It explains what it is, names the accounts clearly ("On My iPhone" instead of "Default", "Subscribed Calendars" in your language) and lists every calendar and reminder list by name and colour, each with its own switch.
+- **Changed.** Settings › Account & Sync › Services lists Rapid Reminders beside Clever Calendar, with its state on your Blum account. The sync status says "Syncing…" in words while a sync runs.
+
+- **Changed.** Time Tracking Tool now gets your calendars through your Blum account from the Clever Calendar server, end-to-end encrypted and read only, instead of a copy on the same device. So they appear in Time Tracking Tool on iPhone, iPad and Mac, also where Clever Calendar is not installed. Calendars kept only on this device are no longer included.
 - **New.** Creating a Blum account ends with "Check Your Password": enter the new password once more, and if your password manager offers it, you know it has saved it. You can skip it.
 - **Changed.** Settings › Account & Sync shows whether two-factor authentication is on, right on its row.
 - **Changed.** You sign in with your Blum account only. The Clever Calendar password, its two-factor setup and "Allow old app versions" are gone; password, two-factor authentication and recovery key are set in the Blum account under Settings › Account & Sync. A device still signed in from before the Blum account shows "Confirm…" under Services.
@@ -114,12 +120,18 @@ Uploaded 25.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.2 (119)
+### Mac 1.0.2 (120)
 
 Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **Fixed.** No old Rapid Reminders user name appears anymore. The sync status lists "Rapid Reminders", and Settings › Calendars and Reminders says the lists come through your Blum account, with its e-mail address.
+- **New.** Single Rapid Reminders lists can be shown and hidden on iPhone and iPad as on the Mac: tap the list's name or its checkmark in the calendar list, or use its switch in Settings › Calendars and Reminders.
+- **Changed.** "Accounts on This Device" is now "Apple Calendar and Reminders". It explains what it is, names the accounts clearly ("On My iPhone" instead of "Default", "Subscribed Calendars" in your language) and lists every calendar and reminder list by name and colour, each with its own switch.
+- **Changed.** Settings › Account & Sync › Services lists Rapid Reminders beside Clever Calendar, with its state on your Blum account. The sync status says "Syncing…" in words while a sync runs.
+
+- **Changed.** Time Tracking Tool now gets your calendars through your Blum account from the Clever Calendar server, end-to-end encrypted and read only, instead of a copy on the same device. So they appear in Time Tracking Tool on iPhone, iPad and Mac, also where Clever Calendar is not installed. Calendars kept only on this device are no longer included.
 - **New.** Creating a Blum account ends with "Check Your Password": enter the new password once more, and if your password manager offers it, you know it has saved it. You can skip it.
 - **Changed.** Settings › Account & Sync shows whether two-factor authentication is on, right on its row.
 - **Changed.** You sign in with your Blum account only. The Clever Calendar password, its two-factor setup and "Allow old app versions" are gone; password, two-factor authentication and recovery key are set in the Blum account under Settings › Account & Sync. A device still signed in from before the Blum account shows "Confirm…" under Services.
@@ -492,7 +504,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 - Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 
-### Mac 1.1 (59)
+### Mac 1.1 (61)
 
 Uploaded 25.12.2026; on the App Store: not yet.
 
