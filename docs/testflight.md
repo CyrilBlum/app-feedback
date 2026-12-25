@@ -306,7 +306,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (54)
+### iOS 1.5 (56)
 
 Uploaded 25.12.2026; on the App Store: 1.4.
 
@@ -345,6 +345,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.
 - **Account & Sync, tidied up.** Settings › Account & Sync shows your Blum account, the services, sync, security, sharing and Recently Deleted in one clear order, the same on iPhone and Mac.
 - **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
 - **Two-factor state at a glance.** Account & Sync shows On or Off next to Two-Factor Authentication, as in the Android and Windows apps.
+- **Your Blum account e-mail instead of the old user name.** Account & Sync, its Services row and the notice about lists from another account name the e-mail of your Blum account. The old Rapid Reminders user name no longer appears there.
 
 ##### Fixed
 
@@ -364,7 +365,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 - **Syncing waits for your latest changes.** When a sync was already running, for example while a new list was being encrypted, pull to refresh and "Retry Sync" could finish before your latest changes, such as a moved reminder or a deleted list, had been sent. Now they finish only after these changes went out.
 
-### Mac 1.5 (37)
+### Mac 1.5 (38)
 
 Uploaded 25.12.2026; on the App Store: not yet.
 
@@ -403,6 +404,7 @@ Uploaded 25.12.2026; on the App Store: not yet.
 - **Account & Sync, tidied up.** Settings › Account & Sync shows your Blum account, the services, sync, security, sharing and Recently Deleted in one clear order, the same on iPhone and Mac.
 - **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
 - **Two-factor state at a glance.** Account & Sync shows On or Off next to Two-Factor Authentication, as in the Android and Windows apps.
+- **Your Blum account e-mail instead of the old user name.** Account & Sync, its Services row and the notice about lists from another account name the e-mail of your Blum account. The old Rapid Reminders user name no longer appears there.
 
 ##### Fixed
 
@@ -440,7 +442,7 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.2 (63)
+### iOS 1.4.2 (66)
 
 Uploaded 25.12.2026; on the App Store: 1.4.1.
 
@@ -474,6 +476,8 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 - Another account asks before data moves. When you sign in to another account on an iPhone that holds data of an earlier account, the app first asks whether to keep that data on this iPhone only or to upload it to the new account. Nothing is uploaded before your answer, and Sync Now asks again if you chose to keep it. (Settings › Account & Sync)
 - Clearer account messages. Account errors show a code and apps@cblum.ch instead of raw server text. (Settings › Account & Sync)
 - New recovery key with your other Blum apps. New Recovery Key… now also works when Clever Calendar or Rapid Reminders are on your Blum account. The Blum account takes the new key first, then Time Tracking Tool, and the last page names the apps that still need your old key, so keep that one as well. (Settings › Account & Sync › Security › Recovery Key…)
+- Clever Calendar in Services. Account & Sync › Services now also lists Clever Calendar, whose calendars Time Tracking Tool shows next to your time: On, to be confirmed in Clever Calendar, or not used, with a hint to sign in to Clever Calendar with the same Blum account. Notices about data of another account name the e-mail of your Blum account. (Settings › Account & Sync › Services)
+- Clever Calendar through your Blum account. Clever Calendar's account calendars and subscriptions now come through your Blum account from the Clever Calendar server, end-to-end encrypted and read only, instead of a copy on the same device. They appear on iPhone and Mac also where Clever Calendar is not installed, and stay readable offline. Calendars Clever Calendar keeps only on one device are no longer included. (Calendars)
 
 ##### Fixed
 
@@ -488,7 +492,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 - Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 
-### Mac 1.1 (58)
+### Mac 1.1 (59)
 
 Uploaded 25.12.2026; on the App Store: not yet.
 

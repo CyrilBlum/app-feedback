@@ -32,6 +32,8 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 - Another account asks before data moves. When you sign in to another account on an iPhone that holds data of an earlier account, the app first asks whether to keep that data on this iPhone only or to upload it to the new account. Nothing is uploaded before your answer, and Sync Now asks again if you chose to keep it. (Settings › Account & Sync)
 - Clearer account messages. Account errors show a code and apps@cblum.ch instead of raw server text. (Settings › Account & Sync)
 - New recovery key with your other Blum apps. New Recovery Key… now also works when Clever Calendar or Rapid Reminders are on your Blum account. The Blum account takes the new key first, then Time Tracking Tool, and the last page names the apps that still need your old key, so keep that one as well. (Settings › Account & Sync › Security › Recovery Key…)
+- Clever Calendar in Services. Account & Sync › Services now also lists Clever Calendar, whose calendars Time Tracking Tool shows next to your time: On, to be confirmed in Clever Calendar, or not used, with a hint to sign in to Clever Calendar with the same Blum account. Notices about data of another account name the e-mail of your Blum account. (Settings › Account & Sync › Services)
+- Clever Calendar through your Blum account. Clever Calendar's account calendars and subscriptions now come through your Blum account from the Clever Calendar server, end-to-end encrypted and read only, instead of a copy on the same device. They appear on iPhone and Mac also where Clever Calendar is not installed, and stay readable offline. Calendars Clever Calendar keeps only on one device are no longer included. (Calendars)
 
 ### Fixed
 
