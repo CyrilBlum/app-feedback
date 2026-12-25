@@ -18,6 +18,7 @@ The same changes are listed in the app under Settings › Feedback and Developme
 - **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
 - **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
 - **Check Your Password.** After you create a Blum account and check its recovery key, Rapid Reminders asks for the new password once more. If your password manager offers it, it has saved it. The check stays on this device, and Skip goes on without it.
+- **Passkeys for the Blum account.** Sign in with Face ID or Touch ID instead of your password, and confirm protected steps with a passkey instead of the password and the code. Settings › Account & Sync › Security › Passkeys lists, adds, renames and removes them. The passkey is saved in your password manager, for example iCloud Keychain or Proton Pass. Shown once the Blum account offers passkeys.
 
 ### Improved
 

@@ -48,12 +48,14 @@ Uploaded 25.12.2026; on the App Store: 1.5.1, App Store: pending developer relea
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.2 (120)
+### iOS 1.0.2 (121)
 
 Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **New.** Passkeys for your Blum account. Under Settings › Account & Sync › Security › Passkeys you add, rename and remove passkeys, and "Sign In with Passkey" signs you in with Face ID or Touch ID instead of your password. A passkey also confirms steps such as deleting data and replaces the two-factor code. It works with iCloud Keychain, Proton Pass and other password managers. The passkey options appear once the Blum account turns them on.
+- **Fixed.** Settings › Calendars and Reminders no longer says "Shared with Time Tracking Tool on this device". Time Tracking Tool reads your calendars through your Blum account.
 - **Fixed.** No old Rapid Reminders user name appears anymore. The sync status lists "Rapid Reminders", and Settings › Calendars and Reminders says the lists come through your Blum account, with its e-mail address.
 - **New.** Single Rapid Reminders lists can be shown and hidden on iPhone and iPad as on the Mac: tap the list's name or its checkmark in the calendar list, or use its switch in Settings › Calendars and Reminders.
 - **Changed.** "Accounts on This Device" is now "Apple Calendar and Reminders". It explains what it is, names the accounts clearly ("On My iPhone" instead of "Default", "Subscribed Calendars" in your language) and lists every calendar and reminder list by name and colour, each with its own switch.
@@ -120,12 +122,14 @@ Uploaded 25.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.2 (120)
+### Mac 1.0.2 (121)
 
 Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.2 (in development)
 
+- **New.** Passkeys for your Blum account. Under Settings › Account & Sync › Security › Passkeys you add, rename and remove passkeys, and "Sign In with Passkey" signs you in with Face ID or Touch ID instead of your password. A passkey also confirms steps such as deleting data and replaces the two-factor code. It works with iCloud Keychain, Proton Pass and other password managers. The passkey options appear once the Blum account turns them on.
+- **Fixed.** Settings › Calendars and Reminders no longer says "Shared with Time Tracking Tool on this device". Time Tracking Tool reads your calendars through your Blum account.
 - **Fixed.** No old Rapid Reminders user name appears anymore. The sync status lists "Rapid Reminders", and Settings › Calendars and Reminders says the lists come through your Blum account, with its e-mail address.
 - **New.** Single Rapid Reminders lists can be shown and hidden on iPhone and iPad as on the Mac: tap the list's name or its checkmark in the calendar list, or use its switch in Settings › Calendars and Reminders.
 - **Changed.** "Accounts on This Device" is now "Apple Calendar and Reminders". It explains what it is, names the accounts clearly ("On My iPhone" instead of "Default", "Subscribed Calendars" in your language) and lists every calendar and reminder list by name and colour, each with its own switch.
@@ -318,7 +322,7 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (56)
+### iOS 1.5 (57)
 
 Uploaded 25.12.2026; on the App Store: 1.4.
 
@@ -338,6 +342,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.
 - **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
 - **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
 - **Check Your Password.** After you create a Blum account and check its recovery key, Rapid Reminders asks for the new password once more. If your password manager offers it, it has saved it. The check stays on this device, and Skip goes on without it.
+- **Passkeys for the Blum account.** Sign in with Face ID or Touch ID instead of your password, and confirm protected steps with a passkey instead of the password and the code. Settings › Account & Sync › Security › Passkeys lists, adds, renames and removes them. The passkey is saved in your password manager, for example iCloud Keychain or Proton Pass. Shown once the Blum account offers passkeys.
 
 ##### Improved
 
@@ -377,7 +382,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 - **Syncing waits for your latest changes.** When a sync was already running, for example while a new list was being encrypted, pull to refresh and "Retry Sync" could finish before your latest changes, such as a moved reminder or a deleted list, had been sent. Now they finish only after these changes went out.
 
-### Mac 1.5 (38)
+### Mac 1.5 (39)
 
 Uploaded 25.12.2026; on the App Store: not yet.
 
@@ -397,6 +402,7 @@ Uploaded 25.12.2026; on the App Store: not yet.
 - **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
 - **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
 - **Check Your Password.** After you create a Blum account and check its recovery key, Rapid Reminders asks for the new password once more. If your password manager offers it, it has saved it. The check stays on this device, and Skip goes on without it.
+- **Passkeys for the Blum account.** Sign in with Face ID or Touch ID instead of your password, and confirm protected steps with a passkey instead of the password and the code. Settings › Account & Sync › Security › Passkeys lists, adds, renames and removes them. The passkey is saved in your password manager, for example iCloud Keychain or Proton Pass. Shown once the Blum account offers passkeys.
 
 ##### Improved
 
@@ -454,7 +460,7 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.2 (66)
+### iOS 1.4.2 (67)
 
 Uploaded 25.12.2026; on the App Store: 1.4.1.
 
@@ -462,6 +468,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 
 ##### New
 
+- Passkeys for the Blum account. Once the Blum account turns passkeys on, Security lists your passkeys with their password manager and when they were added and last used. Add Passkey… saves a passkey in iCloud Keychain, Proton Pass or another password manager you turned on in iOS; rename or remove one by swiping its row. When your account has a passkey, deleting the Blum account, two-factor settings, signing out other devices and the AI connector ask for the passkey first (Face ID) and need no code; Use Password Instead keeps the password. With two-factor authentication on, Use Passkey Instead below the code field signs you in with your password and a passkey instead of the code. Signing in without the password is available in Time Tracking Tool for Mac, Clever Calendar and Rapid Reminders. (Settings › Account & Sync › Security › Passkeys)
 - Two-factor authentication for the Blum account. Security now has Two-Factor Authentication: confirm with your password, scan the QR code or copy the setup key into your authenticator app or password manager, enter the first code and keep the backup codes, which Copy Backup Codes puts on the clipboard one per line. While it is on, New Backup Codes… replaces your backup codes and Turn Off Two-Factor Authentication… turns it off, each with your password and a code. (Settings › Account & Sync › Security)
 - Time Tracking Tool in German. The app follows the language of your iPhone and is now also available in German, including Help, What's New, the Siri phrases and the Home Screen quick actions. Counted texts use singular and plural ("1 hour", "2 hours").
 - One timer at a time. Starting a timer now stops the running one, as on the Mac and Windows, so time is no longer counted twice by accident. This applies to Start Timer, New Entry, Siri and Quick Start; when you remove the end of an entry in Edit Entry, the running timer stops at the current time. A running timer cannot start in the future. Turn on Allow several timers at once to keep several timers running; the setting applies to this iPhone only. (Settings › Timers)
@@ -504,7 +511,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 - Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 
-### Mac 1.1 (61)
+### Mac 1.1 (62)
 
 Uploaded 25.12.2026; on the App Store: not yet.
 

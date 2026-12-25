@@ -5,6 +5,8 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.2 (in development)
 
+- **New.** Passkeys for your Blum account. Under Settings › Account & Sync › Security › Passkeys you add, rename and remove passkeys, and "Sign In with Passkey" signs you in with Face ID or Touch ID instead of your password. A passkey also confirms steps such as deleting data and replaces the two-factor code. It works with iCloud Keychain, Proton Pass and other password managers. The passkey options appear once the Blum account turns them on.
+- **Fixed.** Settings › Calendars and Reminders no longer says "Shared with Time Tracking Tool on this device". Time Tracking Tool reads your calendars through your Blum account.
 - **Fixed.** No old Rapid Reminders user name appears anymore. The sync status lists "Rapid Reminders", and Settings › Calendars and Reminders says the lists come through your Blum account, with its e-mail address.
 - **New.** Single Rapid Reminders lists can be shown and hidden on iPhone and iPad as on the Mac: tap the list's name or its checkmark in the calendar list, or use its switch in Settings › Calendars and Reminders.
 - **Changed.** "Accounts on This Device" is now "Apple Calendar and Reminders". It explains what it is, names the accounts clearly ("On My iPhone" instead of "Default", "Subscribed Calendars" in your language) and lists every calendar and reminder list by name and colour, each with its own switch.
