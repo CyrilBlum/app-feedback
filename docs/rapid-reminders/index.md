@@ -1,6 +1,6 @@
 # Rapid Reminders
 
-Reusable checklists with sections, tags, repeats and optional dates, on iPhone and Mac. Tick an item to hide it, then type its title again when you need it next time. Local lists work without an account. An optional account adds synchronization between your devices, shared lists, calendar subscriptions and access from Apple Reminders.
+Reusable checklists with sections, tags, repeats and optional dates, on iPhone and Mac. Tick an item to hide it, then type its title again when you need it next time. Local lists work without an account. An optional Blum account adds synchronization between your devices, shared lists, calendar subscriptions and your lists in Clever Calendar.
 
 | | |
 | --- | --- |
@@ -26,7 +26,7 @@ You can keep using the app locally. Read [Sync, sharing and data](sync-and-data.
 
 - [Features](features.md): lists, reminders, repeats, search, widgets and shortcuts on the iPhone.
 - [Mac app](mac.md): the Mac window, keyboard shortcuts and the local interface for scripts (from version 1.3).
-- [Sync, sharing and data](sync-and-data.md): accounts, offline changes, sharing, encryption, Apple Reminders, calendar links, export and deletion.
+- [Sync, sharing and data](sync-and-data.md): the Blum account, offline changes, sharing, encryption, Clever Calendar, calendar links, export and deletion.
 - [Changelog](changelog.md): the changes also listed under **About & Usage › What's New**.
 - [Feedback and development](feedback.md): report a problem or suggest a feature.
 

@@ -6,7 +6,7 @@ Time Tracking Tool records time against projects, with tags and notes. The iPhon
 | --- | --- |
 | Platform | iPhone with iOS 17 or later. Mac implementation requires macOS 15 or later |
 | Language | English |
-| Account | Optional, for sync between devices |
+| Account | Optional Blum account, for sync between devices |
 | Storage | Local app database. Signing in enables sync of projects, tags, tag categories and entries |
 | Offline | Timers, editing and local reports work offline. Sync and fetching calendar feeds need a connection |
 
@@ -26,7 +26,7 @@ On Mac, open the menu bar item, choose a project and start a timer. Open the mai
     Check times yourself before billing or reporting. Time Tracking Tool does not verify completeness, accuracy or compliance with working-time rules. Storage, imports and sync can fail. Keep exports or backups of records you rely on. Use is at your own risk. Liability is limited only to the extent permitted by law, with mandatory liability, including intent and gross negligence, preserved.
 
 - [Features](features.md) explains the iPhone controls.
-- [Calendars, sync and data](data-and-sync.md) covers imports, accounts, the optional AI connector, recovery and deletion.
+- [Calendars, sync and data](data-and-sync.md) covers imports, the Blum account, Clever Calendar, the optional AI connector, recovery and deletion.
 - [Mac workflow](mac.md) explains the menu bar, reports and backups.
 - [Changelog](changelog.md) and [feedback](feedback.md) cover updates and support.
 

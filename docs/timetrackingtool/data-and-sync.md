@@ -12,11 +12,15 @@ Deleting a subscription asks for confirmation. It removes that subscription from
 
 ## Optional account and sync
 
-Available from iPhone version 1.4 and in the Mac implementation. Open **Settings › Account & Sync**. Choose **Create Account**, enter an e-mail address and password, save the recovery key, confirm the e-mail link and sign in. On another device, sign in to the same account.
+Sync uses a Blum account, one sign-in for Time Tracking Tool, Clever Calendar and Rapid Reminders. Each app keeps its own data. Open **Settings › Account & Sync** on iPhone or Mac and choose **Sign In…** or **Create Blum Account…**. When another Blum app on the same device is signed in, **Continue as …** uses that account. A new account confirms your e-mail address with an 8-digit code and then shows a recovery key: write it down or save it in a password manager, choose **I Have Saved It** and type back the two groups the app asks for. Under **Services**, choose **Turn On for Time Tracking Tool…** if it is not on yet. On another device, sign in to the same Blum account.
 
 Projects, tags, tag categories and entries sync between signed-in devices. The app encrypts these records on the device before sending them to the service. See the [privacy policy](https://cblum.ch/en/projects/timetrackingtool/privacy/) for account metadata, retention and service processing.
 
 Changes sync after editing and while the app is active. **Sync Now** requests a sync explicitly. If the status shows an error or pause, keep your local data and check the connection and account state before deleting or reinstalling anything. Offline changes wait for a later sync. A newer edit can replace an older edit made on another device.
+
+## Clever Calendar on the same device
+
+If Clever Calendar is on the same iPhone or Mac and signed in with the same Blum account, it shares its calendars with Time Tracking Tool automatically. **Browse Calendar** then shows the events of the last 60 and the next 14 days, and you can log them. Nothing has to be turned on in either app. Signing out of the Blum account in Clever Calendar ends the sharing.
 
 ## Optional AI connector
 
@@ -26,13 +30,19 @@ The connector works as one more synced device of your account. Open **Settings �
 
 While it is unlocked, the connector server can read everything in your account, and what the AI app reads is also processed by its provider. By default it keeps the key in memory only and locks after a restart or after 12 hours without use. **Stay unlocked on the server** under Advanced (up to iPhone 1.4 and Mac 1.0: **Stay Unlocked on the Server**; off by default, iOS 26 and macOS 26 or later) also stores the key on the server's disk so the connector keeps working after restarts. While that option is on, your data is no longer end-to-end encrypted towards the connector server. **Turn Off AI Connector…** (up to iPhone 1.4 and Mac 1.0: **Lock AI Connector**), or turning the option off, removes the server's copy. A copy taken from the server before that would stay usable, because the account key does not change. Changes made through the connector reach your devices with the next sync. The [privacy policy](https://cblum.ch/en/projects/timetrackingtool/privacy/) describes the connector in its own section.
 
-## Recovery and account changes
+## Account & Sync
 
-Keep the recovery key in a password manager or another safe place. **Recover** can set a new password using that key while keeping synced records. Without it, **E-mail Me a Reset Code** offers an account reset that deletes the server's synced data. The app explains that device copies remain and can be uploaded again. Preserve a device copy or backup before choosing a reset.
+Signed in, **Settings › Account & Sync** shows, from top to bottom:
 
-While signed in, you can change the password, request an e-mail address change and display an available recovery key. Other devices must sign in again after a password change. Finish an address change through the confirmation link sent to the new address.
+- the account row with your e-mail address,
+- **Services**: the apps that are on for this Blum account,
+- **Sync**: the last sync and **Sync Now**,
+- **Security**: **Change Password…**, **Two-Factor Authentication**, **Recovery Key…** and **Devices and Access**,
+- **Sign Out…**, **Delete Time Tracking Tool Data…** and **Delete Blum Account…**.
 
-**Sign Out** keeps the local data on that device. Signing in again merges it with the account. **Delete Account** requires the password and confirmation. It removes the live account and its server records. Local device copies remain and stop syncing. Retention of backup copies is described in the privacy policy.
+Keep the recovery key in a password manager or another safe place. **Forgot Password?** on the sign-in screen sets a new password with the recovery key and keeps your synced records, or uses a code by e-mail while another device is still signed in. Without either, **I Have Neither…** rebuilds the Blum account: entries on the server cannot be opened without a key, and the entries on your devices are kept and uploaded again. Preserve a device copy or backup first. If a service under **Services** later shows **Confirm…**, for example after the account was reset with the recovery key, choose it and confirm with your recovery key or the code sent by e-mail.
+
+**Sign Out…** keeps the local data on that device. Signing in again merges it with the account. **Delete Time Tracking Tool Data…** deletes your projects, tags and entries on the server; the copies on your devices stay and your other services stay. **Delete Blum Account…** asks for your password and deletes the Blum account and the server data of every service in it. Local device copies remain and stop syncing. Retention of backup copies is described in the privacy policy.
 
 ## Deletions and backups
 

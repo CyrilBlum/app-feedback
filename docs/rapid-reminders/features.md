@@ -28,7 +28,7 @@ The screenshots are real app views from version 1.1 (6), captured on 3 November 
 
 </div>
 
-The screenshot shows version 1.3. From version 1.4 the account and help buttons at the top are gone: a **Settings** row at the bottom of the sidebar gathers **Account & Sync** (account, Sync Now, Sync History, Sign Out…), **AI Assistants** (AI Connector…), **Your Data** (Export or Delete All Data, Import from Apple Reminders…), **Help**, **Feedback and Development** (Send Feedback…, Planned and in Progress, What's New) and **About** (version, Use at Your Own Risk, privacy policy, website). Home Screen Shortcuts are under Settings › Lists.
+The screenshot shows version 1.3. From version 1.4 the account and help buttons at the top are gone: a **Settings** row at the bottom of the sidebar gathers **Account & Sync** (Blum account, Sync Now, Sync History, security, sharing and access, Sign Out…; see [Account & Sync](sync-and-data.md#account-sync)), **AI Assistants** (AI Connector…), **Your Data** (Export or Delete All Data, Import from Apple Reminders…), **Help**, **Feedback and Development** (Send Feedback…, Planned and in Progress, What's New) and **About** (version, Use at Your Own Risk, privacy policy, website). Home Screen Shortcuts are under Settings › Lists.
 
 Open a smart-list card to see matching items across lists. **Today** also shows overdue reminders. A dated reminder can appear in a smart list without being moved from its own list.
 
@@ -148,8 +148,6 @@ Search on the main screen finds lists and reminders. Search inside a list limits
 ## Import from Apple Reminders
 
 From version 1.2, **Add List › Import from Apple Reminders…** copies lists from Apple Reminders. After you allow access, choose the lists. Each one becomes a new list in Rapid Reminders with its open reminders, due dates, notes, links, priorities and simple repeats. **Include completed reminders** adds the completed ones too. Apple Reminders is not changed. Importing the same list twice creates a second copy.
-
-To work on your Rapid Reminders lists inside Apple Reminders instead, see [Apple Reminders access](sync-and-data.md#apple-reminders-access).
 
 ## App icon, widgets and Apple Watch
 
