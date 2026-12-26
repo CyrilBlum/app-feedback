@@ -5,7 +5,7 @@ search:
 
 # TestFlight builds
 
-Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 25.12.2026.
+Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 26.12.2026.
 
 ## Better Baby Book
 
@@ -209,6 +209,20 @@ Uploaded 25.12.2026; on the App Store: 1.0.1.
 - **Changed.** Subscriptions and opened calendar files are read in the background, so the app stays responsive with large files. A subscription larger than 20 MB is no longer downloaded in full; it stops with an error.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
+
+## Cycloputer
+
+Guide: [Cycloputer](cycloputer/index.md)
+
+### iOS 1.6.1 (138)
+
+Uploaded 26.12.2026; on the App Store: 1.6.
+
+#### 1.6.1 (2026-12-26)
+
+##### Changed
+
+- The map opens closer to you. When you open Cycloputer, the map shows your surroundings a little closer than before. If you had zoomed out far, it no longer opens that wide view again but goes to your position. With a restored route the last view stays.
 
 ## Muscle Monitor
 
@@ -537,7 +551,7 @@ Guide: [Vocab Vault](vocab-vault/index.md)
 
 ### iOS 1.1.2 (20)
 
-Uploaded 22.12.2026; on the App Store: 1.1.1, App Store: waiting for review.
+Uploaded 22.12.2026; on the App Store: 1.1.1, App Store: pending developer release.
 
 #### 1.1.2 (2026-12-14)
 

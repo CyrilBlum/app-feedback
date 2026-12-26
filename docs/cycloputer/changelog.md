@@ -2,6 +2,12 @@
 
 The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.5: About › App Guide › What's New). Entries describe the app version shown; availability depends on the build installed.
 
+## 1.6.1 (2026-12-26)
+
+### Changed
+
+- The map opens closer to you. When you open Cycloputer, the map shows your surroundings a little closer than before. If you had zoomed out far, it no longer opens that wide view again but goes to your position. With a restored route the last view stays.
+
 ## 1.6 (2026-12-18)
 
 ### Added
