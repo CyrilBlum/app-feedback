@@ -12,6 +12,8 @@ These entries describe the current implementation and do not confirm App Store a
 - **Changed.** Sign-in, Create Blum Account and Change Password are left with "Cancel", which asks before it drops what you typed. Confirmation titles are questions ("Sign Out All Other Devices?"), and removing a passkey asks with the same kind of dialog as the other confirmations.
 - **Changed.** The security rows of the Blum account have symbols, empty lists of passkeys and connected assistants say what to do next, and notes about deleted items name the current place of Recently Deleted (Settings › Accounts › Blum Account; Mac: Settings › Account & Sync). On the Mac, Calendars and Reminders and AI Assistants come before Sign Out in the Account & Sync tab.
 
+- **Changed.** Search ignores accents, so "Muller" finds "Müller" and "cafe" finds "Café", as on Android and Windows.
+
 ## 1.0.2 (in review)
 
 - **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
