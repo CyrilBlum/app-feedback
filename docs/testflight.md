@@ -61,6 +61,8 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 
 - **Fixed.** An older copy of the calendar data put back on a device (from a backup, for example) no longer brings back events deleted since, and events received just before a sync broke off no longer count as changes made on this device. When changes from two devices meet without knowledge of each other, the newest one stays and Clever Calendar says which version it replaced, also when a deletion meets a change.
 
+- **Fixed.** All-day events keep their dates when you travel to another time zone or when they come from a device in another time zone; before, they could move to the neighbouring day or span two days.
+
 #### 1.0.2 (in review)
 
 - **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
@@ -141,7 +143,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.3 (128)
+### Mac 1.0.3 (129)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1.
 
@@ -157,6 +159,8 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 - **Changed.** Search ignores accents, so "Muller" finds "Müller" and "cafe" finds "Café", as on Android and Windows.
 
 - **Fixed.** An older copy of the calendar data put back on a device (from a backup, for example) no longer brings back events deleted since, and events received just before a sync broke off no longer count as changes made on this device. When changes from two devices meet without knowledge of each other, the newest one stays and Clever Calendar says which version it replaced, also when a deletion meets a change.
+
+- **Fixed.** All-day events keep their dates when you travel to another time zone or when they come from a device in another time zone; before, they could move to the neighbouring day or span two days.
 
 #### 1.0.2 (in review)
 
@@ -363,7 +367,7 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.5 (153)
+### iOS 1.2.5 (154)
 
 Uploaded 27.12.2026; on the App Store: 1.2.3.
 
@@ -425,7 +429,7 @@ Uploaded 27.12.2026; on the App Store: 1.2.3.
 - **Sync card stays in place.** The status card on the Sync tab keeps its size while a sync runs: the Stop button, the progress, the file name and a sync warning have their space reserved, so nothing below moves when a sync starts, stops or fails. Tap the warning to read all of it. *(Sync)*
 - **Badges right after a background sync.** When Pixel Porter is opened while a background sync runs, photos that sync uploads now get their "On server" badge as soon as it ends, not only the next time the app is opened. *(Gallery)*
 
-### Mac 1.0.6 (35)
+### Mac 1.0.6 (36)
 
 Uploaded 27.12.2026; on the App Store: 1.0.4.
 
