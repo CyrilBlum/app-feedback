@@ -28,13 +28,13 @@ From Mac version 1.0.2:
 
 - **Zoom.** Pinch on the trackpad or double-click to zoom a photo or video, double-click again to fit. ⌘+ and ⌘- zoom in steps, ⌘0 fits. Drag to move around while zoomed.
 - **Previous and next.** The arrow buttons, the ← and → keys or a swipe on the trackpad step through the gallery in its current order. R marks a photo as reviewed, X marks it for deletion, and the red button deletes all marked items after Photos asks for confirmation.
-- **Next Photo After Marking** (Settings › General, off by default) moves on as soon as you mark a photo.
+- **Auto-advance on delete** and **Auto-advance on review** (Settings › General, off by default) move on as soon as you mark a photo for deletion or as reviewed. Up to Mac 1.0.4 this was one setting, Next Photo After Marking.
 
 ## Settings
 
 | Tab | Contents |
 | --- | --- |
-| General | Open at login, Dock icon, sync on Wi-Fi and Ethernet only, Next Photo After Marking, On This Day, camera models |
+| General | Open at login, Dock icon, sync on Wi-Fi and Ethernet only, Auto-advance on delete and on review, On This Day, camera models |
 | Server | Local host, port, optional remote host and external port, user name, password, destination folder, Server Bin folder, Test Connection. HTTPS is on by default; self-signed certificates need an explicit toggle. From Mac 1.0.2, turning HTTPS off shows a warning |
 | Safety | Safety, liability and privacy notes (from Mac 1.0.3 the liability notice Use at Your Own Risk is under About), mirroring of local deletions, manual review, server changes, Server Bin retention, circuit breakers, checksum check before Free Up Space |
 | Albums | Back up the album structure in the server manifest |
