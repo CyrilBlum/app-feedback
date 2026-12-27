@@ -2,6 +2,17 @@
 
 The same changes are listed in Settings › What's New. These entries describe implemented changes and do not confirm App Store availability.
 
+## 1.4 (2026-12-27)
+
+### Improved
+
+- **Long histories.** Measurements are now stored in files of their own, so an import from Health can hold far more than the earlier limit of about 38,000 measurements. Your existing measurements move over by themselves at the first start; they are read back and compared before the old copy is removed.
+
+### Fixed
+
+- **Goal phases keep their days.** A goal phase now keeps its calendar days. After a trip across time zones its first and last day, and the dates in the CSV file, no longer move by a day.
+- **No export copies left behind.** The two CSV files that Export All Data hands to the share sheet are now removed from the app's temporary folder as soon as the share sheet closes, and Delete All Data removes them too.
+
 ## 1.3.2 (2026-12-22)
 
 ### Improved

@@ -276,7 +276,7 @@ Uploaded 25.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.4 (150)
+### iOS 1.2.4 (151)
 
 Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
 
@@ -594,3 +594,22 @@ Uploaded 27.12.2026; on the App Store: 1.1.2, App Store: prepare for submission.
 - Shake to undo leaves the open word alone. While you edit or practise a word, shaking the iPhone no longer undoes an earlier step, which could delete or change the word on screen. Close the form or the practice session first. After typing with a hardware keyboard, shaking undoes again as soon as the field is left. (Whole app)
 - Safer JSON import and faster edits. A JSON file with impossible scores or counters no longer makes the app close during practice, and entries without a word are left out. Adding, editing and deleting a word stay quick in a large library. (Settings › Your Data)
 - No English voice for other languages. A word in the language "Other" is read in the language recognised in its text. If none is recognised, the app says that no voice is available instead of reading it in English. (Words, Practice)
+
+## We Weight
+
+Guide: [We Weight](weweight/index.md)
+
+### iOS 1.4 (20)
+
+Uploaded 27.12.2026; on the App Store: 1.3.2, App Store: prepare for submission.
+
+#### 1.4 (2026-12-27)
+
+##### Improved
+
+- **Long histories.** Measurements are now stored in files of their own, so an import from Health can hold far more than the earlier limit of about 38,000 measurements. Your existing measurements move over by themselves at the first start; they are read back and compared before the old copy is removed.
+
+##### Fixed
+
+- **Goal phases keep their days.** A goal phase now keeps its calendar days. After a trip across time zones its first and last day, and the dates in the CSV file, no longer move by a day.
+- **No export copies left behind.** The two CSV files that Export All Data hands to the share sheet are now removed from the app's temporary folder as soon as the share sheet closes, and Delete All Data removes them too.

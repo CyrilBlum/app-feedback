@@ -7,10 +7,10 @@ We Weight keeps a weight log and a plan of self-chosen bulk, cut and maintenance
 | Platform | iPhone, iOS 18.5 or later. An Android version is in development and not yet available in any store, see [We Weight for Android](android.md). |
 | Interface | English |
 | Account | None for local use. A GitHub account and repository are needed only for optional repository exports. |
-| Storage | Measurements and goal phases are stored locally. The GitHub token is stored in the iOS Keychain. |
+| Storage | Measurements and goal phases are stored locally (from version 1.4 the measurements in files of their own, without the earlier limit of about 38,000). The GitHub token is stored in the iOS Keychain. |
 | Offline use | Local measurements, charts, goals and goal CSV files. GitHub actions and sending feedback need a connection. |
 
-This guide describes the current implementation. The App Store has version 1.3. Functions marked «from version 1.3.1» (Settings › Your Data, Select, Shake to Undo) come with version 1.3.1. The build installed on your device may differ; see the [changelog](changelog.md). Screenshots show version 1.3.1, build 16, captured on 09.12.2026 with fictional data on an isolated iPhone simulator.
+This guide describes the current implementation. The App Store has version 1.3.2; version 1.4 (longer histories, goal phases kept on their calendar days) is in preparation. Functions marked «from version 1.3.1» (Settings › Your Data, Select, Shake to Undo) are in every version since 1.3.1. The build installed on your device may differ; see the [changelog](changelog.md). Screenshots show version 1.3.1, build 16, captured on 09.12.2026 with fictional data on an isolated iPhone simulator.
 
 ## Getting started
 

@@ -25,7 +25,7 @@ If you refuse access, the app says so and keeps the measurements imported earlie
 | --- | --- |
 | Adding a measurement | The **+** button floats at the bottom of Weight Data. |
 | Deleting a measurement | Swipe left or touch and hold the row. |
-| Undo | After each change a message offers **Undo** (then **Redo**). An Undo button also sits in the top bar of the main screen, Weight Data and Goal History. Undo works until the app is closed. There is no shake gesture. |
+| Undo | After each change a message offers **Undo** (then **Redo**). An Undo button also sits in the top bar of the main screen, Weight Data and Goal History. Undo works until the app is closed. From version 1.2, shaking the phone asks to undo the last change, or to redo it after an undo (not while an editor is open). |
 | Export All Data | You pick a place in the Android file picker. Both CSV files go into a new folder named "We Weight Export" with the date. |
 | Goal CSV import and download | Through the Android file picker. |
 | What's New | Opens as a dialog with **Continue**. |
