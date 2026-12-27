@@ -6,6 +6,11 @@ These entries describe the current implementation and do not confirm App Store a
 ## 1.0.3 (in development)
 
 - **New.** Event details list the organiser and the invitees with their answer (accepted, declined, maybe, no answer yet) for events from calendar files, subscriptions and Apple Calendar. Clever Calendar shows them only; it sends no invitations.
+- **Fixed.** When the Blum account asks for the authentication code while you confirm with your password (for example to add a passkey or sign out other devices), the prompt opens again with the code field and keeps your password, instead of showing no field.
+- **Fixed.** When another account signs in on the same device without signing out first, the calendars of the account used before stay as copies on this device and are never uploaded to the new account.
+- **Changed.** Clever Calendar asks for permission to show notifications when there is a first alert to plan, for example right after you save an event with an alert, instead of at the first launch.
+- **Changed.** Sign-in, Create Blum Account and Change Password are left with "Cancel", which asks before it drops what you typed. Confirmation titles are questions ("Sign Out All Other Devices?"), and removing a passkey asks with the same kind of dialog as the other confirmations.
+- **Changed.** The security rows of the Blum account have symbols, empty lists of passkeys and connected assistants say what to do next, and notes about deleted items name the current place of Recently Deleted (Settings › Accounts › Blum Account; Mac: Settings › Account & Sync). On the Mac, Calendars and Reminders and AI Assistants come before Sign Out in the Account & Sync tab.
 
 ## 1.0.2 (in review)
 

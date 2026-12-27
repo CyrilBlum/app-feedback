@@ -8,23 +8,24 @@ Calendars you create stay in one file on the device. Subscriptions, imported cal
 
 Sync uses a Blum account, one sign-in for Time Tracking Tool, Clever Calendar and Rapid Reminders. Each app keeps its own data.
 
-1. Open **Settings › Account & Sync** (also **More › Account…**; Mac: **Clever Calendar › Settings › Account & Sync**, ⇧⌘,).
+1. Open **Settings › Accounts › Blum Account** (also **More › Account…**; Mac: **Clever Calendar › Settings › Account & Sync**, ⇧⌘,; up to version 1.0.1 on iPhone and iPad: **Settings › Account & Sync**).
 2. Choose **Sign In…**, or **Create Blum Account…** for a new account. When another Blum app on the device is signed in, **Continue as …** uses that account.
 3. A new account confirms your e-mail address with an 8-digit code. The app then shows the **recovery key**. Write it down or save it in a password manager, choose **I Have Saved It** and type back the two groups the app asks for.
 4. Under **Services**, choose **Turn On for Clever Calendar…** if Clever Calendar is not on yet.
 
 Your password never leaves the device unencrypted, and your calendars stay end-to-end encrypted. **Forgot Password?** on the sign-in screen sets a new password with the recovery key, or with a code by e-mail while another device is still signed in. If a service under **Services** later shows **Confirm…**, for example after the account was reset with the recovery key, choose it and confirm with your recovery key or the code sent by e-mail.
 
-## Account & Sync
+## Blum account settings
 
-Signed in, **Settings › Account & Sync** shows, from top to bottom:
+Signed in, **Settings › Accounts › Blum Account** (Mac: the **Account & Sync** tab) shows, from top to bottom:
 
 - the account row with your e-mail address,
 - **Services**: the apps that are on for this Blum account,
 - **Sync**: the last sync and **Sync Now**,
-- **Security**: **Change Password…**, **Two-Factor Authentication** (an authenticator app with ten backup codes, each usable once), **Recovery Key…** and **Devices and Access**,
+- **Security**: **Change Password…**, **Two-Factor Authentication** (an authenticator app with ten backup codes, each usable once), **Passkeys** (when the Blum account offers them), **Recovery Key…** and **Devices and Access**,
 - your **Display Name** (optional, shown to the people you share calendars with, next to your e-mail address) and your **Safety Code**,
 - **Recently Deleted**,
+- on the Mac, **Calendars and Reminders** and **AI Assistants**,
 - **Sign Out…**, **Delete Clever Calendar Data…** and **Delete Blum Account…**.
 
 ## Move calendars into the account
@@ -47,7 +48,7 @@ On iOS 26, iPadOS 26 and macOS 26 each account has post-quantum keys: calendar k
 
 ## Recently Deleted
 
-Events and calendars deleted from your account stay on the server, still encrypted, for 30 days. Open **Settings › Account & Sync › Recently Deleted** and restore them from there. An event can be restored while its calendar still exists. Owners restore calendars, owners and editors restore events.
+Events and calendars deleted from your account stay on the server, still encrypted, for 30 days. Open **Settings › Accounts › Blum Account › Recently Deleted** (Mac: **Settings › Account & Sync › Recently Deleted**) and restore them from there. An event can be restored while its calendar still exists. Owners restore calendars, owners and editors restore events.
 
 ## Share a calendar
 
@@ -61,7 +62,7 @@ The person gets an e-mail (in German and English, naming your e-mail address but
 
 ### Compare the safety code
 
-In the share list, each person's entry shows their **safety code** once their keys are known. The person sees the same code for themselves under **Settings › Account & Sync › Safety Code**. Compare the two on the phone or in person, not through a message the server could change. If they match, only this person can read the calendar. If not, remove the person. Accounts with post-quantum keys have 20-digit codes, older ones 12 digits.
+In the share list, each person's entry shows their **safety code** once their keys are known. The person sees the same code for themselves under **Settings › Accounts › Blum Account › Safety Code** (Mac: **Settings › Account & Sync**). Compare the two on the phone or in person, not through a message the server could change. If they match, only this person can read the calendar. If not, remove the person. Accounts with post-quantum keys have 20-digit codes, older ones 12 digits.
 
 ### Proposals and the activity centre
 
@@ -103,8 +104,8 @@ The server can read the calendars you give to the connector, so that the assista
 
 - **Export as .ics** in a calendar's settings saves or shares the calendar as an iCalendar file.
 - **Export All Calendars** under **Settings › Your Data**, in the calendar list and in the **More** menu (Mac: **File › Export All Calendars**, ⇧⌘E) exports several calendars at once. Your own calendars and those shared with you are chosen, subscriptions can be added. Choose one .ics file per calendar or all of them in one .zip file. A progress bar shows how far the export is, and **Cancel** stops it. Then send the files by mail, save them to Files or pass them on with AirDrop; on the Mac, **Save…** puts them into a folder. Calendars of your account are exported decrypted, because the files are your own copy, so keep them safe.
-- **Delete All Data** under **Settings › Your Data** removes your calendars and their events, on this device and in your account, and your subscriptions. It lists what goes and what stays, offers to export first and, when you are signed in, asks for your password. Calendars of your account can be restored for 30 days under **Settings › Account & Sync › Recently Deleted**. Calendars shared with you, the Birthdays calendar, the accounts on this device, your account and your settings stay.
-- **Delete Clever Calendar Data…** at the bottom of **Settings › Account & Sync** deletes your calendars on the server, including the ones you share; their members lose them. **Transfer Ownership…** first if others should keep them. Your Blum account and its other services stay.
+- **Delete All Data** under **Settings › Your Data** removes your calendars and their events, on this device and in your account, and your subscriptions. It lists what goes and what stays, offers to export first and, when you are signed in, asks for your password. Calendars of your account can be restored for 30 days under **Settings › Accounts › Blum Account › Recently Deleted** (Mac: **Settings › Account & Sync › Recently Deleted**). Calendars shared with you, the Birthdays calendar, the accounts on this device, your account and your settings stay.
+- **Delete Clever Calendar Data…** at the bottom of **Settings › Accounts › Blum Account** (Mac: **Settings › Account & Sync**) deletes your calendars on the server, including the ones you share; their members lose them. **Transfer Ownership…** first if others should keep them. Your Blum account and its other services stay.
 - **Delete Blum Account…** asks for your password and deletes the Blum account and the server data of every service in it. If another app still holds data, the screen names it and how to delete it, also on the web at cblum.ch/blum-account/delete. The calendars on your devices stay.
 - **Sign Out…** asks whether to sign out of Clever Calendar, sign out of the Blum account on this device (this also signs out the other Blum apps on it) or remove the account calendars from this device.
 

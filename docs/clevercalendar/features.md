@@ -105,7 +105,7 @@ The sidebar holds a mini month, the calendar list and the sync status. **⌘1** 
 | 2 | On This Device | Calendars that are not synced. The tick shows or hides a calendar on this device. |
 | 3 | Info | The calendar's settings: name, colour, style, statistics, sharing, export. |
 | 4 | My Account | Calendars synced with your account. The people symbol marks shared ones. |
-| 5 | Shared With Me | Calendars others share with you. Further down: subscriptions, accounts on this device, birthdays and the Sync section. |
+| 5 | Shared With Me | Calendars others share with you. Further down: subscriptions, Apple Calendar and Reminders, birthdays and the Sync section. |
 
 </div>
 </div>
@@ -115,7 +115,7 @@ The sidebar holds a mini month, the calendar list and the sync status. **⌘1** 
 - **Subscriptions:** **More › Add Subscription…** (see [Account, sync and sharing](sync-and-sharing.md#subscriptions)).
 - **Import and export:** **Import Events…** in a calendar's settings reads an .ics file or address; **Export as .ics** saves the calendar as a file, and **Export All Calendars** exports several at once (see [Export and delete](sync-and-sharing.md#export-and-delete)).
 - **Apple Calendar:** **More › Import from Apple Calendar…** (Mac: File menu) copies the calendars you choose once, with colours, repeat rules (including changed and removed occurrences) and alerts, for all time or a chosen period. Importing the same calendar again adds only new events. Apple's default alerts are not copied. Calendars Apple Calendar subscribes to are listed with a notice, because the system hides their address. A calendar marked "Read only (…)" may be a subscription kept by iCloud.
-- **Accounts on this device:** **Settings › Accounts on This Device › Choose Accounts…** shows the calendars and reminder lists of iCloud, Exchange, Google or CalDAV accounts live and lets you edit them. They are read for 3 months back and 9 months ahead and stay in their accounts. On the Mac, **Open Internet Accounts…** helps when an account needs a new sign-in.
+- **Apple Calendar and Reminders:** **Settings › Accounts › Apple Calendar and Reminders** (Mac: **Settings › Account & Sync**; up to version 1.0.1: **Settings › Accounts on This Device › Choose Accounts…**) shows the calendars and reminder lists of iCloud, Exchange, Google or CalDAV accounts live and lets you edit them. Each calendar and list has its own switch. They are read for 3 months back and 9 months ahead and stay in their accounts. On the Mac, **Open Internet Accounts…** helps when an account needs a new sign-in.
 - **Birthdays:** **Settings › Show Birthdays** adds a read-only Birthdays calendar from your contacts, with an optional alert. It is never synced.
 
 ## Settings

@@ -10,7 +10,7 @@ Clever Calendar is a calendar for iPhone, iPad and Mac. It shows events and remi
 | Storage | One data file on each device. With an account, encrypted copies on the sync server in Germany. |
 | Offline | Everything except sync, sharing, invitations, subscriptions, location suggestions and the AI connector. Changes made offline are sent at the next sync. |
 
-This guide describes the current implementation of version 1.0, which is on the App Store, and says where version 1.0.1 (in testing) differs. The build installed on your device may differ. Screenshots are real captures of version 1.0 (65) from new iOS simulators with the app's fictional demo data, taken on 08.12.2026.
+This guide describes version 1.0.2, which is in App Review; the App Store still has version 1.0.1, and the guide says where earlier versions differ. The build installed on your device may differ. On iPhone and iPad the Blum account is under **Settings › Accounts › Blum Account**; on the Mac the same screen is the **Account & Sync** tab of Settings. Screenshots are real captures of version 1.0 (65) from new iOS simulators with the app's fictional demo data, taken on 08.12.2026.
 
 !!! warning "Use at your own risk"
     Alerts, sync, subscriptions and shared calendars can be delayed, incomplete or fail, for example when the device is offline, notifications are turned off or a feed changes. Alerts are planned for the next 45 days each time the app is opened. Do not rely on Clever Calendar alone for appointments where a missed or wrong entry has serious consequences, such as medication, legal or travel deadlines.
@@ -20,9 +20,9 @@ This guide describes the current implementation of version 1.0, which is on the 
 ## Quick start
 
 1. Open Clever Calendar. A new installation starts without calendars. Tap **New Event** (+) and the first event creates a calendar for it.
-2. To bring existing calendars in, choose **More › Import from Apple Calendar…** (Mac: File menu) or show the calendars of the accounts on the device under **Settings › Accounts on This Device › Choose Accounts…**.
-3. To sync between devices, open **Settings › Account & Sync**, choose **Sign In…** or **Create Blum Account…**, confirm your e-mail address and save the recovery key the app shows. Then move calendars into the account (see [Account, sync and sharing](sync-and-sharing.md)).
-4. Allow notifications when the app asks, so that alerts can reach you.
+2. To bring existing calendars in, choose **More › Import from Apple Calendar…** (Mac: File menu) or show the calendars of the accounts on the device under **Settings › Accounts › Apple Calendar and Reminders** (up to version 1.0.1: **Settings › Accounts on This Device › Choose Accounts…**).
+3. To sync between devices, open **Settings › Accounts › Blum Account** (Mac: **Settings › Account & Sync**), choose **Sign In…** or **Create Blum Account…**, confirm your e-mail address and save the recovery key the app shows. Then move calendars into the account (see [Account, sync and sharing](sync-and-sharing.md)).
+4. Allow notifications when the app asks, so that alerts can reach you. From version 1.0.3 it asks when there is a first alert to plan, for example after you save an event with an alert.
 
 On the iPhone the toolbar at the bottom has **Today** on the left, the calendars in the middle and **More** on the right; search is at the top right. On the iPad the view picker at the top switches between Day, Week, Month, Year and List. On the Mac the sidebar holds a mini month, the calendar list and the sync status.
 
