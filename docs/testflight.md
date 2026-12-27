@@ -13,7 +13,7 @@ Guide: [Better Baby Book](better-baby-book/index.md)
 
 ### iOS 1.6.1 (47)
 
-Uploaded 27.12.2026; on the App Store: 1.6.0, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.6.0, App Store: waiting for review.
 
 #### 1.6.1 (2026-12-27)
 
@@ -38,7 +38,7 @@ Guide: [Clever Calendar](clevercalendar/index.md)
 
 ### iOS 1.0.2 (123)
 
-Uploaded 27.12.2026; on the App Store: 1.0.1.
+Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 
 #### 1.0.2 (in development)
 
@@ -115,7 +115,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 
 ### Mac 1.0.2 (123)
 
-Uploaded 27.12.2026; on the App Store: 1.0.1.
+Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 
 #### 1.0.2 (in development)
 
@@ -196,7 +196,7 @@ Guide: [Cycloputer](cycloputer/index.md)
 
 ### iOS 1.6.1 (139)
 
-Uploaded 27.12.2026; on the App Store: 1.6, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.6, App Store: waiting for review.
 
 #### 1.6.1 (2026-12-27)
 
@@ -253,12 +253,14 @@ Uploaded 25.12.2026; on the App Store: 1.0.3, App Store: prepare for submission.
 
 Guide: [Nifty Notes](nifty-notes/index.md)
 
-### iOS 1.0.1 (24)
+### iOS 1.0.1 (25)
 
-Uploaded 25.12.2026; on the App Store: not yet.
+Uploaded 27.12.2026; on the App Store: not yet.
 
 #### 1.0.1 (in development)
 
+- Shake the iPad to undo the last change: in a notebook the last stroke or page change, in the library a new, renamed, moved or trashed notebook or folder, a favourite or a cover. Undoing a new notebook moves it to the trash, and Redo brings it back.
+- A notebook with comments is now saved in a newer format that earlier versions of Nifty Notes refuse to open, instead of opening it and dropping its comments. Notebooks without comments stay readable everywhere. The privacy policy now also covers the PDF copies, the AI assistant that helps sort feedback, and your rights.
 - Settings can move all notebooks of this iPad to iCloud Drive. An annotated PDF next to each notebook then stays up to date for your Mac. If your notebooks are already in iCloud Drive, switch on Keep PDF Copies in Settings under Storage. A symbol at the bottom left of the page shows when changes are being saved and turns green once they are in iCloud.
 - The new Comment tool pins a note to a spot on the page. Only its icon is visible until you tap it with the Comment tool, and in an exported PDF the comment opens when you click the icon.
 - Tap a notebook in the Files app or receive one by AirDrop and it opens in Nifty Notes; one from outside your library is copied into it first. PDFs from other apps can be opened with Nifty Notes and become a new notebook.
@@ -284,7 +286,7 @@ Guide: [Pixel Porter](pixel-porter/index.md)
 
 ### iOS 1.2.4 (151)
 
-Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: waiting for review.
 
 #### 1.2.4 (2026-12-27)
 
@@ -334,7 +336,7 @@ Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
 
 ### Mac 1.0.5 (33)
 
-Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: waiting for review.
 
 #### 1.0.5 (2026-12-27)
 
@@ -597,7 +599,7 @@ Guide: [Vocab Vault](vocab-vault/index.md)
 
 ### iOS 1.1.3 (22)
 
-Uploaded 27.12.2026; on the App Store: 1.1.2, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.1.2, App Store: waiting for review.
 
 #### 1.1.3 (2026-12-27)
 
@@ -620,7 +622,7 @@ Guide: [We Weight](weweight/index.md)
 
 ### iOS 1.4 (20)
 
-Uploaded 27.12.2026; on the App Store: 1.3.2, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.3.2, App Store: waiting for review.
 
 #### 1.4 (2026-12-27)
 

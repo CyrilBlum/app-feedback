@@ -4,6 +4,8 @@ Entries describe the current development implementation. Availability depends on
 
 ## 1.0.1 (in development)
 
+- Shake the iPad to undo the last change: in a notebook the last stroke or page change, in the library a new, renamed, moved or trashed notebook or folder, a favourite or a cover. Undoing a new notebook moves it to the trash, and Redo brings it back.
+- A notebook with comments is now saved in a newer format that earlier versions of Nifty Notes refuse to open, instead of opening it and dropping its comments. Notebooks without comments stay readable everywhere. The privacy policy now also covers the PDF copies, the AI assistant that helps sort feedback, and your rights.
 - Settings can move all notebooks of this iPad to iCloud Drive. An annotated PDF next to each notebook then stays up to date for your Mac. If your notebooks are already in iCloud Drive, switch on Keep PDF Copies in Settings under Storage. A symbol at the bottom left of the page shows when changes are being saved and turns green once they are in iCloud.
 - The new Comment tool pins a note to a spot on the page. Only its icon is visible until you tap it with the Comment tool, and in an exported PDF the comment opens when you click the icon.
 - Tap a notebook in the Files app or receive one by AirDrop and it opens in Nifty Notes; one from outside your library is copied into it first. PDFs from other apps can be opened with Nifty Notes and become a new notebook.
