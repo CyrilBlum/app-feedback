@@ -2,6 +2,13 @@
 
 The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.5: About › App Guide › What's New). Entries describe the app version shown; availability depends on the build installed.
 
+## 1.6.2 (2026-12-27)
+
+### Fixed
+
+- The map stays where you move it. When the map follows your position and you move it away with your finger, following now stops, also during navigation. Tap the location button to follow your position again. Zooming in or out at your position keeps following.
+- More realistic travel times. Car routes now use the travel time of the route calculation, which knows speed limits, road types and traffic lights, instead of a fixed speed. The pace learnt from your rides no longer counts a break with a jumping GPS position, or the minutes before the start and after the end, as stops at traffic lights, and it adds at most twice the usual stop time.
+
 ## 1.6.1 (2026-12-27)
 
 ### Added

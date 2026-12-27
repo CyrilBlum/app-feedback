@@ -661,7 +661,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.1.
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 - Outlook calendar feeds. Calendar feeds from Outlook and Exchange that name Windows time zones (for example W. Europe Standard Time) now show their events at the right time instead of leaving them out, and long event titles keep the space where the feed folds them. (Calendars)
 
-### Mac 1.1.1 (64)
+### Mac 1.1.1 (65)
 
 Uploaded 27.12.2026; on the App Store: not yet.
 
