@@ -10,8 +10,13 @@ The same changes are listed in Settings › Feedback and Development › What's 
 
 ### Improved
 
+- **Previous values.** The previous values in a running workout appear faster with a long training history.
 - **Kettlebells in 3D.** Kettlebells in the 3D demonstrations rest on the back of the forearm in the rack and overhead, as in cleans, presses, jerks, snatches, front squats, floor presses and windmills, instead of hanging straight down from the fist. In the figure 8, the pass between the legs and the lunge pass through, the bell now goes from one hand to the other and the movement continues on the other side. The halos show the bell upside down and the plyo push-ups a bell standing on the floor.
 - **Chains and landmines in 3D.** The exercises with chains show chains that hang from the bar to the floor and pile up as the bar comes down, and the landmine and T-bar exercises show the bar turning in its floor socket with the plates following it.
+
+### Fixed
+
+- **Delete All Data.** Delete All Data also removes your goals.
 
 ## 1.0.4
 
