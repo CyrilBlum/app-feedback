@@ -44,7 +44,7 @@ Uploaded 27.12.2026; on the App Store: 1.6.0.
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.3 (128)
+### iOS 1.0.3 (129)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1.
 
@@ -692,9 +692,19 @@ No changelog entry for this version yet.
 
 Guide: [Vocab Vault](vocab-vault/index.md)
 
-### iOS 1.1.3 (22)
+### iOS 1.1.4 (23)
 
-Uploaded 27.12.2026; on the App Store: 1.1.2, App Store: waiting for review.
+Uploaded 27.12.2026; on the App Store: 1.1.2.
+
+#### 1.1.4 (2026-12-27)
+
+##### Improved
+
+- Arabic and Cyrillic word lists. Scanned pages in Russian, Ukrainian and Arabic are read in their own script. Before, Russian and Ukrainian words could come out as Latin letters that look alike. A further page of a list is read in the languages you chose for it. (Scan tab)
+
+##### Fixed
+
+- Smoother practice. Your answers are saved together a moment later instead of one by one, so the next card appears without delay, also in a large library. When you leave or close the app, they are saved at once and nothing is lost. (Practice)
 
 #### 1.1.3 (2026-12-27)
 

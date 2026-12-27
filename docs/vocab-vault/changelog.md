@@ -2,6 +2,16 @@
 
 Generated from the app's update history, also shown in Settings › About › What's New. Entries describe implemented changes and do not confirm App Store availability.
 
+## 1.1.4 (2026-12-27)
+
+### Improved
+
+- Arabic and Cyrillic word lists. Scanned pages in Russian, Ukrainian and Arabic are read in their own script. Before, Russian and Ukrainian words could come out as Latin letters that look alike. A further page of a list is read in the languages you chose for it. (Scan tab)
+
+### Fixed
+
+- Smoother practice. Your answers are saved together a moment later instead of one by one, so the next card appears without delay, also in a large library. When you leave or close the app, they are saved at once and nothing is lost. (Practice)
+
 ## 1.1.3 (2026-12-27)
 
 ### Improved
