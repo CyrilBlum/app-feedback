@@ -584,7 +584,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.
 - **CSV export in Excel.** The exported CSV file starts with a byte order mark, so Excel shows umlauts and other special characters correctly.
 - **Services and passkeys after a sign-in.** Account & Sync shows a service turned on on another device without signing in again, and creating a passkey right after a sign-in with an authentication code no longer fails.
 
-### Mac 1.5.1 (43)
+### Mac 1.5.1 (44)
 
 Uploaded 27.12.2026; on the App Store: not yet.
 
