@@ -12,9 +12,12 @@ Generated from the app's update history, also shown in Settings › About › Wh
 
 ### Fixed
 
-- Streak across time zones. Your streak counts the days on your device's calendar. Travelling west no longer breaks it. (Learn tab)
+- Streak across time zones. Your streak counts the days on your device's calendar. Travelling west no longer breaks it, and switching to another calendar in the Settings app (Buddhist, Japanese) no longer resets it. (Learn tab)
+- Shake to undo leaves the open word alone. While you edit or practise a word, shaking the iPhone no longer undoes an earlier step, which could delete or change the word on screen. Close the form or the practice session first. After typing with a hardware keyboard, shaking undoes again as soon as the field is left. (Whole app)
+- Safer JSON import and faster edits. A JSON file with impossible scores or counters no longer makes the app close during practice, and entries without a word are left out. Adding, editing and deleting a word stay quick in a large library. (Settings › Your Data)
+- No English voice for other languages. A word in the language "Other" is read in the language recognised in its text. If none is recognised, the app says that no voice is available instead of reading it in English. (Words, Practice)
 
-## 1.1.2 (2026-12-14)
+## 1.1.2 (2026-12-23)
 
 ### Improved
 
@@ -37,7 +40,7 @@ Generated from the app's update history, also shown in Settings › About › Wh
 
 - Filter by tag. The word list has a Tags filter next to the status filters, so you can show only the words of one tag. (Words tab)
 - Shake to undo. Adding, editing, deleting and importing words can be undone by shaking the iPhone, also Delete All Data. Practice answers are not undone. (Whole app)
-- Export and delete all data. Export every word with languages, tags, examples and progress, plus XP and streaks, as a JSON file, and import it again. Delete All Data removes your library after a confirmation. (Settings › All Data)
+- Export and delete all data. Export every word with languages, tags, examples and progress, plus XP and streaks, as a JSON file, and import it again. Delete All Data removes your library after a confirmation. (Settings › Your Data)
 
 ### Improved
 

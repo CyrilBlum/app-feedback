@@ -9,7 +9,7 @@ The app uses on-device text recognition to propose word pairs. Before importing:
 1. Check **Known Language (Left)** and **Target Language (Right)**. Use **Swap Columns** if they are reversed.
 2. Read every pair and correct recognition or column errors. Add a missing row or delete an unsuitable one.
 3. Select the pairs you want to keep. **Select All** and **Deselect All** change the selection together.
-4. Choose **Import … Words** and read the import result. Existing or repeated pairs are skipped.
+4. Choose **Import … Words** and read the import result. Existing or repeated pairs are skipped. From version 1.1.3 a pair counts as existing only when it is in the library in the same two languages; the same pair in other languages is added.
 
 Recognition can mismatch columns or languages. Review the text against the original before using it for practice. Generated phrases use local templates and should also be checked.
 
@@ -31,7 +31,11 @@ Book,Libro
 Garden,Jardín
 ```
 
-Keep each pair on one line. The importer reads text as UTF-8 or UTF-16. It skips pairs already in the library and repetitions in the file, comparing normalised case and whitespace. Accents remain significant. Read the result for imported and skipped counts.
+From version 1.1.2 the importer also reads semicolons or tabs as separators (as Excel writes them with Swiss or German settings), the character sets UTF-8, UTF-16 and Windows-1252, and line breaks inside quoted fields; a line break inside a word becomes a space. Up to version 1.1.1 it read only commas and UTF-8 or UTF-16, one pair per line. Files over 20 MB or 50,000 words are refused with a message.
+
+It skips pairs already in the library and repetitions in the file, comparing normalised case and whitespace. Accents remain significant. A CSV file has no languages, so its pairs are compared with the library in every language. Read the result for imported and skipped counts.
+
+From version 1.1.3 the export puts an apostrophe before a text that begins with =, +, - or @, so a spreadsheet does not run it as a formula. The import removes that apostrophe again. Older versions of the app keep it as part of the word. After an export the app confirms that the file was saved.
 
 From version 1.1.1 the import button is called **Import Vocabulary (CSV or JSON)** and also reads the JSON file described below.
 
@@ -41,7 +45,7 @@ CSV is a transfer format for pairs. Import does not restore scores, scheduling, 
 
 From version 1.1.1, **Settings › All Data** (from version 1.1.2: **Settings › Your Data**) has two actions.
 
-**Export All Data (JSON)** saves one JSON file with every word and its languages, tags, examples and learning progress, plus XP, streaks and achievements. Choose a destination. Vocab Vault does not encrypt the file. Importing it with **Import Vocabulary (CSV or JSON)** adds the words that are not in the library yet. XP and streaks are not restored.
+**Export All Data (JSON)** saves one JSON file with every word and its languages, tags, examples and learning progress, plus XP, streaks and achievements. Choose a destination. Vocab Vault does not encrypt the file. Importing it with **Import Vocabulary (CSV or JSON)** adds the words that are not in the library yet. XP and streaks are not restored. From version 1.1.3, impossible values in the file (scores or counters above 9,999 or below 0) are capped and entries without a word are left out.
 
 **Delete All Data** asks for confirmation, then deletes every word on this iPhone and the open scan draft and resets XP, streaks and achievements. Export all data first if you want to keep a copy. Shaking the iPhone brings the words back while the app stays open. XP and streaks cannot be restored.
 
