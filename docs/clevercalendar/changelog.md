@@ -14,6 +14,8 @@ These entries describe the current implementation and do not confirm App Store a
 
 - **Changed.** Search ignores accents, so "Muller" finds "Müller" and "cafe" finds "Café", as on Android and Windows.
 
+- **Fixed.** An older copy of the calendar data put back on a device (from a backup, for example) no longer brings back events deleted since, and events received just before a sync broke off no longer count as changes made on this device. When changes from two devices meet without knowledge of each other, the newest one stays and Clever Calendar says which version it replaced, also when a deletion meets a change.
+
 ## 1.0.2 (in review)
 
 - **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.

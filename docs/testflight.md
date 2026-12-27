@@ -44,7 +44,7 @@ Uploaded 27.12.2026; on the App Store: 1.6.0.
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.3 (126)
+### iOS 1.0.3 (128)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1.
 
@@ -58,6 +58,8 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 - **Changed.** The security rows of the Blum account have symbols, empty lists of passkeys and connected assistants say what to do next, and notes about deleted items name the current place of Recently Deleted (Settings › Accounts › Blum Account; Mac: Settings › Account & Sync). On the Mac, Calendars and Reminders and AI Assistants come before Sign Out in the Account & Sync tab.
 
 - **Changed.** Search ignores accents, so "Muller" finds "Müller" and "cafe" finds "Café", as on Android and Windows.
+
+- **Fixed.** An older copy of the calendar data put back on a device (from a backup, for example) no longer brings back events deleted since, and events received just before a sync broke off no longer count as changes made on this device. When changes from two devices meet without knowledge of each other, the newest one stays and Clever Calendar says which version it replaced, also when a deletion meets a change.
 
 #### 1.0.2 (in review)
 
@@ -139,7 +141,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.3 (127)
+### Mac 1.0.3 (128)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1.
 
@@ -153,6 +155,8 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 - **Changed.** The security rows of the Blum account have symbols, empty lists of passkeys and connected assistants say what to do next, and notes about deleted items name the current place of Recently Deleted (Settings › Accounts › Blum Account; Mac: Settings › Account & Sync). On the Mac, Calendars and Reminders and AI Assistants come before Sign Out in the Account & Sync tab.
 
 - **Changed.** Search ignores accents, so "Muller" finds "Müller" and "cafe" finds "Café", as on Android and Windows.
+
+- **Fixed.** An older copy of the calendar data put back on a device (from a backup, for example) no longer brings back events deleted since, and events received just before a sync broke off no longer count as changes made on this device. When changes from two devices meet without knowledge of each other, the newest one stays and Clever Calendar says which version it replaced, also when a deletion meets a change.
 
 #### 1.0.2 (in review)
 
