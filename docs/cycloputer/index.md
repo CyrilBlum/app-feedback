@@ -15,7 +15,7 @@ This guide describes the current app implementation. An installed App Store or T
 ## Quick start
 
 1. Browse the map or use the magnifying glass to search for a place. Use the map menu to open Settings and About.
-2. Tap Plan, zoom to the roads you want to use and tap to add waypoints. Check the route line and its source before relying on it.
+2. Tap Plan a route, zoom to the roads you want to use and tap to add waypoints. Check the route line and its source before relying on it.
 3. Choose Save in the editor to keep the route. Open Saved routes from the map menu to find it again, or use Import GPX route… to load a file.
 4. With a route loaded, choose Start navigation to follow it, or Simulate to preview it without riding.
 5. To record a ride, tap the red record control. Pause or resume from the recording dashboard. End ride asks for confirmation before saving the recording.

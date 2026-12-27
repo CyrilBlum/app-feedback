@@ -163,11 +163,15 @@ Uploaded 25.12.2026; on the App Store: 1.0.1.
 
 Guide: [Cycloputer](cycloputer/index.md)
 
-### iOS 1.6.1 (138)
+### iOS 1.6.1 (139)
 
-Uploaded 26.12.2026; on the App Store: 1.6, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.6, App Store: prepare for submission.
 
-#### 1.6.1 (2026-12-26)
+#### 1.6.1 (2026-12-27)
+
+##### Added
+
+- Shake to undo. Shake your iPhone to undo the last change: a deleted, renamed or saved route or ride, a pin, a folder, the home address or a setting. Shake again to redo it. In the route builder, shaking takes back the last drawing step as before, now with the system's question. While you record a ride or navigate, shaking does nothing.
 
 ##### Changed
 
@@ -249,7 +253,7 @@ Guide: [Pixel Porter](pixel-porter/index.md)
 
 ### iOS 1.2.4 (149)
 
-Uploaded 27.12.2026; on the App Store: 1.2.3.
+Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
 
 #### 1.2.4 (2026-12-27)
 
@@ -291,7 +295,7 @@ Uploaded 27.12.2026; on the App Store: 1.2.3.
 
 ### Mac 1.0.5 (31)
 
-Uploaded 27.12.2026; on the App Store: 1.0.4.
+Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: prepare for submission.
 
 #### 1.0.5 (2026-12-27)
 

@@ -2,7 +2,11 @@
 
 The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.5: About › App Guide › What's New). Entries describe the app version shown; availability depends on the build installed.
 
-## 1.6.1 (2026-12-26)
+## 1.6.1 (2026-12-27)
+
+### Added
+
+- Shake to undo. Shake your iPhone to undo the last change: a deleted, renamed or saved route or ride, a pin, a folder, the home address or a setting. Shake again to redo it. In the route builder, shaking takes back the last drawing step as before, now with the system's question. While you record a ride or navigate, shaking does nothing.
 
 ### Changed
 

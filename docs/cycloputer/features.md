@@ -40,7 +40,7 @@ Overlays control cycle routes, hiking routes, public transport stops and points 
 
 The position control cycles the map's follow mode. The compass returns the map to north.
 
-Open Search in the map menu for place/address search or nearby categories such as toilets and shops. Place/address search uses Apple. Nearby search uses Cycloputer's map data and works with the downloaded map. Tap a map symbol to inspect its name and kind. Public transport stops in Switzerland and supported railway stations abroad can show departures and a national railway link, which require a connection.
+Tap the magnifying glass on the map to search for a place or an address or for nearby categories such as toilets and shops. Place/address search uses Apple. Nearby search uses Cycloputer's map data and works with the downloaded map. Tap a map symbol to inspect its name and kind. Public transport stops in Switzerland and supported railway stations abroad can show departures and a national railway link, which require a connection.
 
 ### Mountain panorama
 
@@ -104,7 +104,7 @@ Tilting the map with two fingers on the flat map also opens the 3D view. In Tilt
 
 ## Plan and inspect a route
 
-Tap Plan to enter the Route builder. Tap the map to add waypoints; each tap continues from the last point. Tap or drag a waypoint to select it; a red button above it deletes it, and the next tap on the map only releases the selection. Put your finger on the route line and drag it: the route is recalculated through your finger while you drag, and a new waypoint appears where you let go, already selected. The editor offers:
+Tap Plan a route to enter the Route builder. Tap the map to add waypoints; each tap continues from the last point. Tap or drag a waypoint to select it; a red button above it deletes it, and the next tap on the map only releases the selection. Put your finger on the route line and drag it: the route is recalculated through your finger while you drag, and a new waypoint appears where you let go, already selected. The editor offers:
 
 | Control | Use |
 | --- | --- |
@@ -136,7 +136,7 @@ The speed pedelec mode is for e-bikes up to 45 km/h. With the offline routing pa
 | 3 | Folder | Choose a folder before saving |
 | 4 | Alternatives | Riding time and distance of each proposal; tap one or its grey line to select it |
 | 5 | Drag hint | Drag the line to change the route |
-| 6 | Start navigation | Navigate without saving; the proposal is discarded when the navigation ends |
+| 6 | Start navigation | Navigate without saving first; when the navigation ends, the app asks whether to save the route |
 | 7 | Save | Keep the proposal as a saved route |
 | 8 | Route figures | Distance, climb and riding time of the selected proposal |
 
@@ -175,9 +175,13 @@ The route and elevation source labels distinguish imported GPX data, calculated 
 
 Road and gradient preferences affect local routing with the offline routing package. They are not guarantees about the surface or difficulty of a route. See [how routing is selected](routing-and-data.md#route-calculation).
 
+### Edit a saved route
+
+From version 1.6, Edit Route and Reverse Route are in the details of a saved planned route and in its Actions menu in Saved Routes. The route builder opens with the route's waypoints. When you save, choose whether to replace the saved route or to save a copy. A file without saved waypoints gets new ones along its line, and the app says so first.
+
 ### Riding time
 
-Riding time uses the elevation profile and a speed on level ground for each travel mode (Settings › General › Riding time estimate).
+Riding time uses the elevation profile and a speed on level ground for each travel mode (Settings › General › Travel time estimate).
 
 | Travel mode | How the time is calculated |
 | --- | --- |
@@ -186,7 +190,7 @@ Riding time uses the elevation profile and a speed on level ground for each trav
 | Hiking | DIN 33466 hiking rule: 300 m ascent or 500 m descent per hour at 4 km/h on the flat |
 | Car | The set speed; terrain is ignored |
 
-Without an elevation profile the time is the distance at the set speed. Stops, traffic, surfaces and wind are not included. During navigation the arrival time is the current time plus the time for the rest of the route, updated with every position.
+Without an elevation profile the time is the distance at the set speed. From version 1.6 the time for bicycle and speed pedelec includes stops at junctions, traffic lights and giving way, more in town with many turns than on country roads. From at least three recorded bicycle rides of 2 km or more, Cycloputer also learns your speed and your stops; you can switch this off in Settings › General. Traffic, surfaces and wind are not included. During navigation the arrival time is updated with every position and moves towards your actual pace since the start.
 
 ## Saved routes and file exchange
 
@@ -214,17 +218,27 @@ Without an elevation profile the time is the distance at the set speed. Stops, t
 
 Search by name filters the list; swipe down on the list if the search field is hidden.
 
+From version 1.6 you can open GPX files from Mail, Files or Safari in Cycloputer. They are copied to Saved Routes. Import GPX accepts several files at once.
+
 ### Saved pins
 
 Long-press anywhere on the map, or tap a map symbol such as a peak or stop, and save the place as a pin from its «Go to» card. Pins appear on the map in their folder's colour and are listed in Map menu › Saved pins, grouped by the same folders as saved routes. From version 1.5, Select in Saved pins picks several or all pins to move them into a folder, share them as one GPX file of waypoints, or delete them with one confirmation.
 
-Recorded rides show distance, moving time and climb. Routes appear on the map in their folder's colour. Importing another file with the same name creates a separate copy. Sharing GPX or KML creates a readable file containing location information. Deleting a saved route asks for confirmation. Without an account it cannot be undone. Deleting a folder keeps its routes. The active recording cannot be renamed or deleted.
+Recorded rides show distance, moving time and climb. Routes appear on the map in their folder's colour. Importing another file with the same name creates a separate copy. Sharing GPX or KML creates a readable file containing location information. Deleting a saved route asks for confirmation. From version 1.6.1 you can take it back by shaking the iPhone (see [Undo by shaking](#undo-by-shaking)); with the account it also stays in Recently Deleted. Deleting a folder keeps its routes. The active recording cannot be renamed or deleted.
 
 ### Backup badge and Recently Deleted
 
 With the optional account, each route and pin in the lists shows whether it is in your backup: a tick when the backup has the version on this iPhone, the circular arrows while a change still waits to be sent (from version 1.5.1 also after you edit an item that was backed up before), a warning sign after a sync error.
 
 From version 1.5.1, routes, pins and folders deleted on any of your devices stay in Settings › Account & Sync › Recently Deleted for 30 days. Their names are decrypted on the iPhone; the server only keeps the encrypted copy. Restore brings an item back on all your devices with their next sync, and Delete Now (swipe left) removes the copy for good. If a sync would delete more than 25 items from your backup at once, Cycloputer asks first: Delete from Backup sends the deletions, Keep in Backup brings the items back to this iPhone. Deleting many routes or pins yourself with Select does not ask a second time.
+
+From version 1.6, a route deleted on another device also stays on this iPhone for 30 days under Kept on This iPhone in Recently Deleted, even after you sign out. Delete Now on another device does not remove this copy.
+
+From version 1.6, the app may ask once after the update about routes, pins or folders that are in your backup but missing on this iPhone. Choose Keep in Backup if you do not remember deleting them; they then come back to this iPhone. The app also asks before deletions from another device remove more than 25 items from this iPhone within 24 hours: Keep and Back Up Again keeps them here and returns them to the backup, Delete on This iPhone removes them.
+
+### Undo by shaking
+
+From version 1.6.1, shake the iPhone to undo your last change: saving, renaming or deleting a route or ride, moving it into a folder, saving the edits of a saved route, adding, renaming, moving or deleting pins, creating, editing or deleting folders, setting or removing the home address, and changing settings. The iPhone asks "Undo …" first; shake again to redo. Only that change is taken back, later changes stay. In the route builder, shaking takes back the last drawing step. While you record a ride or navigate, shaking does nothing, so a bumpy road never brings up the question.
 
 ## Navigation and simulation
 
@@ -289,7 +303,22 @@ Simulate previews the route without recording a real ride. Its controls let you 
 
 ## Recording and settings
 
-The red record control starts a ride. The dashboard shows speed, distance and time. Use Pause or Resume as needed. End ride opens a confirmation with End and Save Ride. A recording that has ended cannot be continued.
+The red record control starts a ride. The dashboard shows speed, distance, moving time and, next to it, the time with stops. Use Pause or Resume as needed. End ride opens a confirmation with End and Save Ride. A recording that has ended cannot be continued.
+
+### Ride figures
+
+From version 1.6 the moving time leaves out stops at lights and breaks, even if you did not pause the recording. The time with stops stays next to it. The average speed is calculated from the moving time, also for rides you recorded earlier.
+
+The button Large figures on the ride card shows speed, distance, moving time and ascent, or your heart rate with a sensor, across the whole screen. Pause and End ride stay below. One tap brings the map back.
+
+After you save a ride, a card shows its distance, moving time, average and maximum speed, ascent and, if recorded, heart rate. Rename… changes the name of the ride, and Show on Map opens it. If you save a ride while navigating, the card appears after the navigation.
+
+While you record, a route on the map has its own row with Start, Save and Close, so you can start it without ending the ride.
+
+### Home address and controls
+
+From version 1.6 you set your home address in Settings › Home and Controls or with the house on a place's card. Navigate Home then calculates the route from your position and starts the navigation. Control Center, the Lock Screen and the Action button can hold controls to navigate home, to a saved pin or to your last destination, to start, pause and end a ride and to show your position. Siri and Spotlight know the same actions. The Ride widget on the Lock Screen shows whether a ride is being recorded or paused. The home address stays on the iPhone.
+
 
 Settings › General offers metric or imperial units, the speeds for the riding time estimate, map type and appearance, voice guidance, offline data, Keep display on and Battery saver. Settings › Climb View controls grade segments, colours and the summit celebration.
 
