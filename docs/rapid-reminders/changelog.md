@@ -2,6 +2,23 @@
 
 The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.3: About & Usage › What's New). These entries describe implemented changes and do not confirm App Store availability.
 
+## 1.5.1 (2026-12-27)
+
+### New
+
+- **Alerts for This List.** Each list's menu has Alerts for This List. Lists someone else shares with you no longer alert for every reminder a member adds; turn it on for the lists you want alerts from. Your own lists alert as before.
+
+### Improved
+
+- **Empty smart lists.** Today, Scheduled, All and Flagged offer New Reminder when they are empty.
+- **Very large text.** At the largest text sizes, New List and New Reminder no longer show cut titles and placeholders.
+
+### Fixed
+
+- **Undone deletions.** A reminder, section or list whose deletion you undo leaves Recently Deleted, and an undone reminder no longer reopens a completed one of the same name.
+- **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code.
+- **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
+
 ## 1.5 (2026-12-21)
 
 ### New
