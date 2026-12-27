@@ -251,7 +251,7 @@ Uploaded 25.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.4 (149)
+### iOS 1.2.4 (150)
 
 Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
 
@@ -269,9 +269,12 @@ Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
 - **Server and Sync.** The server settings are now called Server and Sync and follow the layout of the other apps: a status line on top shows the server and user Pixel Porter signs in with, a failed connection and the last sync, then come the sign-in fields, Connect… and Test Connection, and Remove Server Login… at the bottom. Connect… saves and then tests, with the result on the screen. Fields have the same names on iPhone and Mac, password managers offer the saved login, the note on remote access says that the app tries the server for 2 seconds before the remote host, and in Settings the section comes after the app's own sections. *(Settings)*
 - **Taking over a backup asks first.** A new iPhone or Mac, or Pixel Porter after a reinstall, no longer takes over the backup that another installation wrote to the same folder without asking. Pixel Porter names that device and its last sync and takes the backup over only after you confirm. Background syncs never take a backup over. *(Sync)*
 - **Server reset names offloaded photos.** The dialogs that delete the backup on the server now say how many offloaded photos and videos exist only there. *(Settings)*
+- **Auto-advance per mark.** Settings now has two switches instead of Next Photo After Marking: Auto-advance on delete and Auto-advance on review. If the former setting was on, both are on. *(Settings)*
+- **Long tasks can be stopped.** Free Up Space can be stopped while it checks the server copies, before anything is removed, and Restore All can be stopped too. The Sync tab also stays responsive with many photos. *(Sync)*
 
 ##### Fixed
 
+- **Clearer status while syncing.** While a sync runs, the Sync tab no longer says that reconciliation is required, and it no longer starts with the progress of the previous sync. Photos that arrive during a sync are uploaded right after it, without another tap on Sync. *(Sync)*
 - **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every tap, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding. *(Gallery)*
 - **Photos that are only on the server stay known.** If the backup list was missing on the server, or after you reset the sync state, Pixel Porter treated offloaded photos and items in the Server Bin as not uploaded yet and could lose track of them. It now keeps them, unless you delete the backup itself. *(Deletions)*
 - **Missing answers are not taken for deletions.** A server error, an empty or unavailable photo library, or older app data after restoring a device backup could look as if photos had been deleted. Pixel Porter now recognizes these cases, deletes nothing and compares with the server first. *(Sync)*
@@ -292,6 +295,9 @@ Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
 - **Server Bin actions check the current state.** Moving items to the Server Bin or deleting them on the server now skips items whose photo is back in Apple Photos, and waits while a sync runs. *(Deletions)*
 - **Incomplete server deletions are reported.** If the server could not delete every file of the backup folder, Pixel Porter now says so instead of reporting success. *(Settings)*
 - **Review marks are kept.** When an older copy of the sync records meets a newer backup, review marks set on this iPhone since the last sync are now kept together with those of the backup. *(Gallery)*
+- **Camera models with similar names.** Turning off one camera model no longer keeps photos of a model with a similar name from uploading, or the reverse, for example iPhone 14 Pro and iPhone 14 Pro Max. *(Settings)*
+- **Weekly reminders follow the notification setting.** Weekly reminders that you never turned on show as off until notifications are allowed for Pixel Porter. Before, they showed as on although iOS delivered nothing. *(Settings)*
+- **Save errors are reported.** If Pixel Porter cannot save review marks or your decision to keep and upload a photo again, for example because the device is full, it now says so instead of losing the change.
 
 ### Mac 1.0.5 (31)
 
@@ -314,9 +320,12 @@ Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: prepare for submission.
 - **Taking over a backup asks first.** A new iPhone or Mac, or Pixel Porter after a reinstall, no longer takes over the backup that another installation wrote to the same folder without asking. Pixel Porter names that device and its last sync and takes the backup over only after you confirm. Background syncs never take a backup over.
 - **Captions on server fields.** Port, External Port, Destination Folder and Server Bin Folder in Settings › Server and Sync now show their name above the field, also when it is filled in.
 - **Wipe names offloaded photos.** The dialog that wipes the backup on the server now says how many offloaded photos and videos exist only there.
+- **Auto-advance per mark.** Settings now has two switches instead of Next Photo After Marking: Auto-advance on delete and Auto-advance on review. If the former setting was on, both are on.
+- **Long tasks can be stopped.** Free Up Space can be stopped while it checks the server copies, before anything is removed. Stop during a sync shows Stopping… until the current file is done. *(Sync)*
 
 ##### Fixed
 
+- **Clearer status while syncing.** A sync no longer starts with the progress of the previous one. Photos that arrive during a sync are uploaded right after it, without another click on Sync. *(Sync)*
 - **Gallery stays responsive in large libraries.** Marking photos as reviewed or for deletion no longer regroups the whole library after every mark, and many changes in Photos at once, for example while photos download from iCloud, are applied together. In large libraries both could make the gallery and the photo viewer stop responding.
 - **Photos that are only on the server stay known.** If the backup list was missing on the server, or after you reset the sync state, Pixel Porter treated offloaded photos and items in the Server Bin as not uploaded yet and could lose track of them. It now keeps them, unless you delete the backup itself.
 - **Missing answers are not taken for deletions.** A server error, an empty or unavailable photo library, or older app data after restoring a device backup could look as if photos had been deleted. Pixel Porter now recognizes these cases, deletes nothing and compares with the server first.
@@ -334,6 +343,8 @@ Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: prepare for submission.
 - **Right singular and plural.** Messages with a count now use the right singular or plural form in English and German, for example "1 file" instead of "1 file(s)".
 - **Server Bin actions check the current state.** Moving items to the Server Bin or deleting them on the server now skips items whose photo is back in Apple Photos, and waits while a sync runs.
 - **Incomplete server deletions are reported.** If the server could not delete every file of the backup folder, Pixel Porter now says so instead of reporting success.
+- **Camera models with similar names.** Turning off one camera model no longer keeps photos of a model with a similar name from uploading, or the reverse, for example iPhone 14 Pro and iPhone 14 Pro Max. *(Settings)*
+- **Save errors are reported.** If Pixel Porter cannot save review marks or your decision to keep and upload a photo again, for example because the device is full, it now says so instead of losing the change.
 
 ## Rapid Reminders
 
@@ -341,7 +352,7 @@ Guide: [Rapid Reminders](rapid-reminders/index.md)
 
 ### iOS 1.5 (57)
 
-Uploaded 25.12.2026; on the App Store: 1.4.
+Uploaded 25.12.2026; on the App Store: 1.4, App Store: prepare for submission.
 
 #### 1.5 (2026-12-21)
 
@@ -401,7 +412,7 @@ Uploaded 25.12.2026; on the App Store: 1.4.
 
 ### Mac 1.5 (39)
 
-Uploaded 25.12.2026; on the App Store: not yet.
+Uploaded 25.12.2026; on the App Store: not yet, App Store: developer rejected.
 
 #### 1.5 (2026-12-21)
 
@@ -479,7 +490,7 @@ Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
 ### iOS 1.4.2 (67)
 
-Uploaded 25.12.2026; on the App Store: 1.4.1.
+Uploaded 25.12.2026; on the App Store: 1.4.1, App Store: prepare for submission.
 
 #### 1.4.2 (2026-12-22)
 
@@ -530,6 +541,26 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 
 ### Mac 1.1 (62)
 
-Uploaded 25.12.2026; on the App Store: not yet.
+Uploaded 25.12.2026; on the App Store: not yet, App Store: developer rejected.
 
 No changelog entry for this version yet.
+
+## Vocab Vault
+
+Guide: [Vocab Vault](vocab-vault/index.md)
+
+### iOS 1.1.3 (21)
+
+Uploaded 27.12.2026; on the App Store: 1.1.2, App Store: prepare for submission.
+
+#### 1.1.3 (2026-12-27)
+
+##### Improved
+
+- Umlauts without an umlaut key. When practising, "ue", "oe" and "ae" count as fully correct for "ü", "ö" and "ä", just as "ss" already did for "ß". "fuer" is right for "für". (Practice)
+- Same word in other languages. A scanned word pair that you already have in other languages is now added instead of skipped as a duplicate. A CSV file has no languages, so its pairs are still compared in every language. (Scan tab)
+- CSV export without formula risk. A word that begins with =, +, - or @ is exported with a leading apostrophe, so a spreadsheet does not run it as a formula. Vocab Vault removes the apostrophe again when it imports the file. An export now confirms that it was saved. (Settings › Your Data)
+
+##### Fixed
+
+- Streak across time zones. Your streak counts the days on your device's calendar. Travelling west no longer breaks it. (Learn tab)
