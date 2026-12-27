@@ -341,7 +341,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.3.
 
 Guide: [Nifty Notes](nifty-notes/index.md)
 
-### iOS 1.0.1 (25)
+### iOS 1.0.1 (26)
 
 Uploaded 27.12.2026; on the App Store: not yet.
 
@@ -622,7 +622,7 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.3 (71)
+### iOS 1.4.3 (72)
 
 Uploaded 27.12.2026; on the App Store: 1.4.1.
 
@@ -636,10 +636,13 @@ Uploaded 27.12.2026; on the App Store: 1.4.1.
 
 - Outlook feeds in every time zone. Calendar feeds from Outlook and Exchange are read in every Windows time zone, not only the common ones. Events whose time zone is still unknown are counted below the calendar instead of being left out without a word. Quick Start and Siri no longer write the English note "Quick Start" into the new entry, and calendar accounts on this iPhone and subscribed calendars are listed under names in your language. (Calendars)
 - German web pages in German. With the app in German, the links to the product page, the privacy policy and Clever Calendar open the German pages. (Settings › About)
+- Restored backups are recognised. When this device's data and its sync history come back together from an older backup, the app now notices it at the next sync. Your edits from the backup no longer overwrite newer changes from your other devices, even with a wrong clock: edits the account already changed since are listed, and you choose which copy to keep. (Settings › Account & Sync)
+- Deleting the account turns the AI connector off. Delete Blum Account… turns the AI connector off first, so the connector server deletes its copy of your account key at once instead of at its next restart. (Settings › Account & Sync › Delete Blum Account…)
 
 ##### Fixed
 
 - Passkey errors name the reason. When a passkey request fails, the message says why and names the error code instead of only "Something went wrong". Right after an update, Add Passkey… waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004, and when the password confirmation needs your authentication code, it opens again with the code field. (Settings › Account & Sync › Security › Passkeys)
+- Calendar, Entries and Monthly Overview layout. With large text sizes or in German on a small iPhone, the Calendar buttons and the "Mark as OK" button of overlapping entries move to their own row instead of cutting the words off. In the Monthly Overview, the small bar of a day with entries in several projects stays inside its day. (Calendar, Entries, Monthly Overview)
 
 #### 1.4.2 (2026-12-22)
 
@@ -690,7 +693,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.1.
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 - Outlook calendar feeds. Calendar feeds from Outlook and Exchange that name Windows time zones (for example W. Europe Standard Time) now show their events at the right time instead of leaving them out, and long event titles keep the space where the feed folds them. (Calendars)
 
-### Mac 1.1.1 (65)
+### Mac 1.1.1 (66)
 
 Uploaded 27.12.2026; on the App Store: not yet.
 
