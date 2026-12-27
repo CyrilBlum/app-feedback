@@ -40,7 +40,7 @@ If the manifest or the destination folder disappears while local records still s
 | Download (preview, restore, import) | `GET` |
 | Purge, reset | `DELETE` |
 
-TLS certificates are verified by default. Self-signed certificates must be allowed explicitly per connection. The local host is probed first with a 2 s timeout, then the remote host.
+TLS certificates are verified by default. Self-signed certificates must be allowed explicitly per connection. From iPhone 1.2.5 (153) and Mac 1.0.6 (35), a certificate the system does not trust is then accepted only after its SHA-256 fingerprint was trusted with Test Connection, and any other certificate is refused until it is trusted in turn; settings from earlier versions keep the first certificate the app meets. Publicly trusted certificates are not pinned, so renewals keep working. The local host is probed first with a 2 s timeout, then the remote host.
 
 ## Deletions from the iPhone
 

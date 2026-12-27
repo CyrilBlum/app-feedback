@@ -126,7 +126,7 @@ Each action asks for confirmation. Cleaned-up files can be restored to their ori
 | 2 | Local host | Address on the home network, probed first (2 s timeout) |
 | 3 | Port | Synology WebDAV: 5006 (HTTPS); most others: 443 |
 | 4 | Remote host | Optional address for outside the home network (DDNS or public name), used when the local probe fails |
-| 5 | HTTPS | On by default. Self-signed certificates need an explicit toggle |
+| 5 | HTTPS | On by default. Self-signed certificates need an explicit toggle; from 1.2.5 (153) a certificate the system does not trust is accepted only after you compare its SHA-256 fingerprint and trust it with Test Connection |
 
 </div>
 

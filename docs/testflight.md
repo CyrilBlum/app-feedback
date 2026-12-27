@@ -364,6 +364,7 @@ Uploaded 27.12.2026; on the App Store: 1.2.3.
 ##### Improved
 
 - **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index. *(Sync)*
+- **Self-signed certificates are checked.** With Allow Self-Signed Certificates on, Pixel Porter now accepts only a certificate whose fingerprint you checked and trusted with Test Connection, instead of any certificate. Settings from earlier versions keep the certificate the app meets first and refuse any other. *(Server tab)*
 
 ##### Fixed
 
@@ -416,7 +417,7 @@ Uploaded 27.12.2026; on the App Store: 1.2.3.
 - **Sync card stays in place.** The status card on the Sync tab keeps its size while a sync runs: the Stop button, the progress, the file name and a sync warning have their space reserved, so nothing below moves when a sync starts, stops or fails. Tap the warning to read all of it. *(Sync)*
 - **Badges right after a background sync.** When Pixel Porter is opened while a background sync runs, photos that sync uploads now get their "On server" badge as soon as it ends, not only the next time the app is opened. *(Gallery)*
 
-### Mac 1.0.6 (34)
+### Mac 1.0.6 (35)
 
 Uploaded 27.12.2026; on the App Store: 1.0.4.
 
@@ -425,6 +426,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.4.
 ##### Improved
 
 - **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index.
+- **Self-signed certificates are checked.** With Allow Self-Signed Certificates on, Pixel Porter now accepts only a certificate whose fingerprint you checked and trusted with Test Connection, instead of any certificate. Settings from earlier versions keep the certificate the app meets first and refuse any other.
 
 ##### Fixed
 

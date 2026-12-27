@@ -7,6 +7,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 ### Improved
 
 - **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index. *(Sync)*
+- **Self-signed certificates are checked.** With Allow Self-Signed Certificates on, Pixel Porter now accepts only a certificate whose fingerprint you checked and trusted with Test Connection, instead of any certificate. Settings from earlier versions keep the certificate the app meets first and refuse any other. *(Server tab)*
 
 ### Fixed
 

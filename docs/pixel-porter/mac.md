@@ -35,7 +35,7 @@ From Mac version 1.0.2:
 | Tab | Contents |
 | --- | --- |
 | General | Open at login, Dock icon, sync on Wi-Fi and Ethernet only, Auto-advance on delete and on review, On This Day, camera models |
-| Server | Local host, port, optional remote host and external port, user name, password, destination folder, Server Bin folder, Test Connection. HTTPS is on by default; self-signed certificates need an explicit toggle. From Mac 1.0.2, turning HTTPS off shows a warning |
+| Server | Local host, port, optional remote host and external port, user name, password, destination folder, Server Bin folder, Test Connection. HTTPS is on by default; self-signed certificates need an explicit toggle, and from Mac 1.0.6 (35) a certificate the system does not trust is accepted only after you compare its SHA-256 fingerprint and trust it with Test Connection. From Mac 1.0.2, turning HTTPS off shows a warning |
 | Safety | Safety, liability and privacy notes (from Mac 1.0.3 the liability notice Use at Your Own Risk is under About), mirroring of local deletions, manual review, server changes, Server Bin retention, circuit breakers, checksum check before Free Up Space |
 | Albums | Back up the album structure in the server manifest |
 | Diagnostics | Logs and transfer protocol, reset of the local sync database, wiping the remote backup (danger zone, asks first) |
