@@ -606,9 +606,9 @@ Uploaded 27.12.2026; on the App Store: 1.4.1.
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
 - Outlook calendar feeds. Calendar feeds from Outlook and Exchange that name Windows time zones (for example W. Europe Standard Time) now show their events at the right time instead of leaving them out, and long event titles keep the space where the feed folds them. (Calendars)
 
-### Mac 1.1 (63)
+### Mac 1.1.1 (64)
 
-Uploaded 27.12.2026; on the App Store: not yet, App Store: waiting for review.
+Uploaded 27.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.
 
@@ -639,9 +639,20 @@ Uploaded 27.12.2026; on the App Store: 1.1.2, App Store: waiting for review.
 
 Guide: [We Weight](weweight/index.md)
 
-### iOS 1.4 (20)
+### iOS 1.4.1 (21)
 
-Uploaded 27.12.2026; on the App Store: 1.3.2, App Store: waiting for review.
+Uploaded 27.12.2026; on the App Store: 1.3.2.
+
+#### 1.4.1 (2026-12-27)
+
+##### New
+
+- **Copies of unreadable data.** If We Weight ever finds stored data it cannot read, it keeps an unchanged copy. Settings › Your Data › Export Copies of Unreadable Data now hands these copies to the share sheet, so that you can keep them or have them recovered.
+
+##### Improved
+
+- **A question for unusual weights.** When a typed weight or goal target is below 20 kg or above 500 kg, We Weight asks before saving it, so that a missing digit or a weight in pounds does not end up in your history. Save Anyway keeps it.
+- **Warning for public repositories.** Test Repository now says so when the GitHub repository is public, because anyone could then read the uploaded weight history. Make it private on GitHub before uploading.
 
 #### 1.4 (2026-12-27)
 

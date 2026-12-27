@@ -2,6 +2,17 @@
 
 The same changes are listed in Settings › What's New. These entries describe implemented changes and do not confirm App Store availability.
 
+## 1.4.1 (2026-12-27)
+
+### New
+
+- **Copies of unreadable data.** If We Weight ever finds stored data it cannot read, it keeps an unchanged copy. Settings › Your Data › Export Copies of Unreadable Data now hands these copies to the share sheet, so that you can keep them or have them recovered.
+
+### Improved
+
+- **A question for unusual weights.** When a typed weight or goal target is below 20 kg or above 500 kg, We Weight asks before saving it, so that a missing digit or a weight in pounds does not end up in your history. Save Anyway keeps it.
+- **Warning for public repositories.** Test Repository now says so when the GitHub repository is public, because anyone could then read the uploaded weight history. Make it private on GitHub before uploading.
+
 ## 1.4 (2026-12-27)
 
 ### Improved
