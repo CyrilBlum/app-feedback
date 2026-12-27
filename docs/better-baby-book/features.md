@@ -51,11 +51,13 @@ The tabs at the bottom switch between "Übersicht" (Overview), "Meilensteine" (M
 
 </div>
 
-Further down, "Konto und Synchronisation" (Account and sync) has "Familien-Synchronisation (E2EE)" (Family sync) for sign-in, family and sharing, and "Ihre Daten" (Your data) has "Daten exportieren" (Export data) and "Kind aus Datei importieren" (Import child from file), which opens a ZIP or JSON backup. Up to version 1.5.1 these were in the tab "Profil".
+Further down, "Konto und Synchronisierung" (Account and sync) has "Familien-Synchronisierung (E2EE)" (Family sync) for sign-in, family and sharing, and "Ihre Daten" (Your data) has "Daten exportieren" (Export data) and "Kind aus Datei importieren" (Import child from file), which opens a ZIP or JSON backup. Up to version 1.5.1 these were in the tab "Profil".
 
-From version 1.5.2 the tab is called "Einstellungen" and its sections are "Kinder und Profile" (Children and profiles), "Gesundheit" (Health), "Konto und Synchronisation" (Account and sync), "Ihre Daten" (Your data), "Hilfe" (Help), "Feedback und Entwicklung" (Feedback and development) and "Über" (About).
+From version 1.5.2 the tab is called "Einstellungen" and its sections are "Kinder und Profile" (Children and profiles), "Gesundheit" (Health), "Konto und Synchronisierung" (Account and sync), "Ihre Daten" (Your data), "Hilfe" (Help), "Feedback und Entwicklung" (Feedback and development) and "Über" (About).
 
 Under "Einstellungen" (up to version 1.5.1 "Profil") you manage the children. You can edit name, date of birth and photo, add more children and switch between profiles. Events and daily logs always belong to the selected child, so check which profile is active before you add an entry.
+
+From version 1.6.1, "Einstellungen › Ihre Daten" shows "Tracking-Einträge ohne Kind" (Tracking entries without a child) when older versions left tracking entries under a child that no longer exists, after merging two children with the same name. Each entry shows its value; assign it to a child you choose or delete it. Shaking the iPhone undoes the deletion.
 
 From version 1.6.0 a deleted child stays on the device for 30 days under "Einstellungen › Kinder und Profile › Zuletzt gelöscht" (Recently deleted), with its entries, photos and recordings, also when another family device deleted it. "Wiederherstellen" (Restore) brings it back as a new, unshared child; share it again if you want to. The server still deletes a shared child at once. See [Backup and deletion](backup-and-deletion.md).
 
@@ -89,7 +91,7 @@ Swipe down on the list to show the search field, which searches milestones, quot
 
 "Meilensteine" contains predefined developmental steps and check-ups. You can also create your own events, enter date and notes and add photos. Check-up entries can hold weight, length and head circumference.
 
-A reference age is not a deadline by which a child must have reached a step. Experience points and levels are a playful view of the recorded memories, not an assessment of development.
+A reference age is not a deadline by which a child must have reached a step. Experience points and levels ("Stufe", up to version 1.5.x "Level") are a playful view of the recorded memories, not an assessment of development.
 
 ## Gallery
 
@@ -188,7 +190,7 @@ This information is for orientation only. Discuss questions about your child's c
 
 ## Export and restore
 
-"Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your data › Export data; up to version 1.5.1 "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export") offers a ZIP data archive, from version 1.6.0 (44) a photo album and a PDF photo book. The ZIP is for backups and later import, the PDF for viewing or printing. From version 1.6.0, with more than one child, "Alle N Kinder exportieren" (Export all N children) creates one ZIP per child in one step and shares them together. Details and limits are in [Backup and deletion](backup-and-deletion.md).
+"Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your data › Export data; up to version 1.5.1 "Profil › Daten-Export & Sicherung › Vollständiger Daten-Export") offers a ZIP data archive, from version 1.6.0 (44) a photo album ("Fotoalbum", also in the gallery) and the memory book "Erinnerungsbuch (PDF)" (up to version 1.5.x "PDF-Präsentation / Fotobuch"). The ZIP is for backups and later import, the PDFs for viewing or printing. From version 1.6.0, with more than one child, "Alle N Kinder exportieren" (Export all N children) creates one ZIP per child in one step and shares them together. Details and limits are in [Backup and deletion](backup-and-deletion.md).
 
 "Fotoalbum gestalten …" (Design photo album …) lays out the photos of the active child's events as a print-ready PDF in the style of a yearly photo book: white pages with a 7 mm margin and 7 mm between photos, one large photo per page with smaller ones beside it, each photo filling its frame and cropped as little as possible. Options:
 

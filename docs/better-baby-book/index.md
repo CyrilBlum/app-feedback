@@ -1,6 +1,6 @@
 # Better Baby Book
 
-Better Baby Book keeps memories and daily logs for your children. You record milestones, photos, quotes and measurements and can turn them into a photo book or a file backup. Local use needs no sync account. With the optional family sync you share selected children with other family members.
+Better Baby Book keeps memories and daily logs for your children. You record milestones, photos, quotes and measurements and can turn them into a memory book, a photo album or a file backup. Local use needs no sync account. With the optional family sync you share selected children with other family members.
 
 This guide describes the current development state. Some functions may be missing in an older installed version or in the version offered in the App Store. The [changelog](changelog.md) names the version of each change.
 

@@ -14,8 +14,8 @@
 
 | No. | Element | Function |
 | --- | --- | --- |
-| 1 | "ZIP-Archiv exportieren & teilen" (Export & share ZIP archive) | Creates the data archive and then opens the share sheet. |
-| 2 | "PDF-Buch generieren & teilen" (Generate & share PDF book) | Creates the photo book for viewing or printing. |
+| 1 | "ZIP-Archiv exportieren und teilen" (Export and share ZIP archive) | Creates the data archive and then opens the share sheet. |
+| 2 | "Erinnerungsbuch erstellen und teilen" (Create and share memory book; up to version 1.5.x "PDF-Buch generieren & teilen") | Creates the memory book for viewing or printing. |
 
 </div>
 
@@ -26,11 +26,12 @@ Open "Einstellungen › Ihre Daten › Daten exportieren" (Settings › Your dat
 | Output | Purpose and content |
 | --- | --- |
 | "Vollständiges Daten-Archiv (ZIP)" (Full data archive) | JSON data for import, readable CSV tables and the available photos and voice recordings |
-| "PDF-Präsentation / Fotobuch" (PDF presentation / photo book) | Memory album for viewing, sharing or printing |
+| "Erinnerungsbuch (PDF)" (Memory book; up to version 1.5.x "PDF-Präsentation / Fotobuch") | Profile, milestones, quotes and photos on landscape A4 for viewing, sharing or printing |
+| "Fotoalbum" (Photo album, from version 1.6.0, also in the gallery) | Print-ready PDF of the events' photos in the style of a yearly album |
 
 From version 1.6.0, with more than one child, the export screen also offers "Alle N Kinder exportieren" (Export all N children). It creates one ZIP archive per child, named after the child, and shares them together. Each archive is imported on its own.
 
-Choose "ZIP-Archiv exportieren & teilen" or "PDF-Buch generieren & teilen" and save the result in a trusted place using the share sheet. Check the file after the export. The app cannot put missing media files into an archive.
+Choose "ZIP-Archiv exportieren und teilen" or "Erinnerungsbuch erstellen und teilen" and save the result in a trusted place using the share sheet. Check the file after the export. The app cannot put missing media files into an archive.
 
 !!! warning "Export files are not encrypted"
     PDF, ZIP, JSON and CSV files are not protected by the family password. Anyone with access to an export can read its content. The app cannot later delete files that were sent or copied elsewhere.
