@@ -502,7 +502,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.1 (62)
+### iOS 1.5.1 (63)
 
 Uploaded 27.12.2026; on the App Store: 1.4.
 
@@ -705,7 +705,7 @@ No changelog entry for this version yet.
 
 Guide: [Vocab Vault](vocab-vault/index.md)
 
-### iOS 1.1.4 (23)
+### iOS 1.1.4 (24)
 
 Uploaded 27.12.2026; on the App Store: 1.1.2.
 
