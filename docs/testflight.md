@@ -208,7 +208,7 @@ Guide: [Muscle Monitor](moremuscle/index.md)
 
 ### iOS 1.0.4 (29)
 
-Uploaded 25.12.2026; on the App Store: 1.0.3.
+Uploaded 25.12.2026; on the App Store: 1.0.3, App Store: prepare for submission.
 
 #### 1.0.4
 
@@ -375,9 +375,9 @@ Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: prepare for submission.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (57)
+### iOS 1.5 (59)
 
-Uploaded 25.12.2026; on the App Store: 1.4, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.4, App Store: prepare for submission.
 
 #### 1.5 (2026-12-21)
 
@@ -435,9 +435,9 @@ Uploaded 25.12.2026; on the App Store: 1.4, App Store: prepare for submission.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 - **Syncing waits for your latest changes.** When a sync was already running, for example while a new list was being encrypted, pull to refresh and "Retry Sync" could finish before your latest changes, such as a moved reminder or a deleted list, had been sent. Now they finish only after these changes went out.
 
-### Mac 1.5 (39)
+### Mac 1.5 (40)
 
-Uploaded 25.12.2026; on the App Store: not yet, App Store: developer rejected.
+Uploaded 27.12.2026; on the App Store: not yet, App Store: developer rejected.
 
 #### 1.5 (2026-12-21)
 
@@ -515,7 +515,7 @@ Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
 ### iOS 1.4.2 (68)
 
-Uploaded 27.12.2026; on the App Store: 1.4.1, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.4.1, App Store: waiting for review.
 
 #### 1.4.2 (2026-12-22)
 
@@ -568,7 +568,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.1, App Store: prepare for submission.
 
 ### Mac 1.1 (63)
 
-Uploaded 27.12.2026; on the App Store: not yet, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: not yet, App Store: waiting for review.
 
 No changelog entry for this version yet.
 
@@ -576,7 +576,7 @@ No changelog entry for this version yet.
 
 Guide: [Vocab Vault](vocab-vault/index.md)
 
-### iOS 1.1.3 (21)
+### iOS 1.1.3 (22)
 
 Uploaded 27.12.2026; on the App Store: 1.1.2, App Store: prepare for submission.
 
@@ -590,4 +590,7 @@ Uploaded 27.12.2026; on the App Store: 1.1.2, App Store: prepare for submission.
 
 ##### Fixed
 
-- Streak across time zones. Your streak counts the days on your device's calendar. Travelling west no longer breaks it. (Learn tab)
+- Streak across time zones. Your streak counts the days on your device's calendar. Travelling west no longer breaks it, and switching to another calendar in the Settings app (Buddhist, Japanese) no longer resets it. (Learn tab)
+- Shake to undo leaves the open word alone. While you edit or practise a word, shaking the iPhone no longer undoes an earlier step, which could delete or change the word on screen. Close the form or the practice session first. After typing with a hardware keyboard, shaking undoes again as soon as the field is left. (Whole app)
+- Safer JSON import and faster edits. A JSON file with impossible scores or counters no longer makes the app close during practice, and entries without a word are left out. Adding, editing and deleting a word stay quick in a large library. (Settings › Your Data)
+- No English voice for other languages. A word in the language "Other" is read in the language recognised in its text. If none is recognised, the app says that no voice is available instead of reading it in English. (Words, Practice)
