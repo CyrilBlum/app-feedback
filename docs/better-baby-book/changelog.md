@@ -2,6 +2,14 @@
 
 The same list is in the app under Einstellungen › Feedback und Entwicklung › Neuigkeiten (up to version 1.5.1: Profil › Feedback und Entwicklung › Neuigkeiten). The app is in German, so locations are given with the app's German labels. Availability depends on the version installed.
 
+## 1.6.2 (2026-12-27)
+
+### Improved
+
+- **Search without exact spelling.** Search in milestones and the gallery now ignores upper and lower case, accents and umlauts: Mueller and Muller find Müller, and Zoe finds Zoé. *(Meilensteine, Galerie)*
+- **Question before unusual birth values.** If the birth weight, length or head circumference in the health booklet is far outside the usual values, for example 3 g instead of 3400 g, the app asks before saving, as the quick log does. *(Einstellungen › Gesundheit › Gesundheitsheft)*
+- **Undo adding a child and assigning entries.** Shaking now also undoes adding a child, as long as it is not shared; the child stays under Einstellungen › Kinder und Profile › Zuletzt gelöscht for 30 days. Assigning the tracking entries without a child can be undone the same way; if the child was shared, the entries also disappear again on the family's other devices. *(Ganze App)*
+
 ## 1.6.1 (2026-12-27)
 
 ### Added

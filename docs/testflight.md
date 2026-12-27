@@ -11,9 +11,17 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Better Baby Book](better-baby-book/index.md)
 
-### iOS 1.6.1 (47)
+### iOS 1.6.2 (48)
 
-Uploaded 27.12.2026; on the App Store: 1.6.0, App Store: waiting for review.
+Uploaded 27.12.2026; on the App Store: 1.6.0.
+
+#### 1.6.2 (2026-12-27)
+
+##### Improved
+
+- **Search without exact spelling.** Search in milestones and the gallery now ignores upper and lower case, accents and umlauts: Mueller and Muller find Müller, and Zoe finds Zoé. *(Meilensteine, Galerie)*
+- **Question before unusual birth values.** If the birth weight, length or head circumference in the health booklet is far outside the usual values, for example 3 g instead of 3400 g, the app asks before saving, as the quick log does. *(Einstellungen › Gesundheit › Gesundheitsheft)*
+- **Undo adding a child and assigning entries.** Shaking now also undoes adding a child, as long as it is not shared; the child stays under Einstellungen › Kinder und Profile › Zuletzt gelöscht for 30 days. Assigning the tracking entries without a child can be undone the same way; if the child was shared, the entries also disappear again on the family's other devices. *(Ganze App)*
 
 #### 1.6.1 (2026-12-27)
 
@@ -326,9 +334,9 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.4 (151)
+### iOS 1.2.5 (152)
 
-Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: waiting for review.
+Uploaded 27.12.2026; on the App Store: 1.2.3.
 
 #### 1.2.4 (2026-12-27)
 
@@ -376,9 +384,9 @@ Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: waiting for review.
 - **Sync card stays in place.** The status card on the Sync tab keeps its size while a sync runs: the Stop button, the progress, the file name and a sync warning have their space reserved, so nothing below moves when a sync starts, stops or fails. Tap the warning to read all of it. *(Sync)*
 - **Badges right after a background sync.** When Pixel Porter is opened while a background sync runs, photos that sync uploads now get their "On server" badge as soon as it ends, not only the next time the app is opened. *(Gallery)*
 
-### Mac 1.0.5 (33)
+### Mac 1.0.6 (34)
 
-Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: waiting for review.
+Uploaded 27.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (2026-12-27)
 
