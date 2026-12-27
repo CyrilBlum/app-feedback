@@ -623,7 +623,7 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.3 (72)
+### iOS 1.4.3 (74)
 
 Uploaded 27.12.2026; on the App Store: 1.4.1.
 
@@ -644,6 +644,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.1.
 
 - Passkey errors name the reason. When a passkey request fails, the message says why and names the error code instead of only "Something went wrong". Right after an update, Add Passkey… waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004, and when the password confirmation needs your authentication code, it opens again with the code field. (Settings › Account & Sync › Security › Passkeys)
 - Calendar, Entries and Monthly Overview layout. With large text sizes or in German on a small iPhone, the Calendar buttons and the "Mark as OK" button of overlapping entries move to their own row instead of cutting the words off. In the Monthly Overview, the small bar of a day with entries in several projects stays inside its day. In Settings, the sync status next to Account & Sync is no longer cut off. (Calendar, Entries, Monthly Overview)
+- No empty keyboard after a menu. The invisible helper that makes Shake to Undo work can no longer bring up an empty keyboard when a menu or picker closes. (Whole app)
 
 #### 1.4.2 (2026-12-22)
 
@@ -717,6 +718,7 @@ Uploaded 27.12.2026; on the App Store: 1.1.2.
 ##### Fixed
 
 - Smoother practice. Your answers are saved together a moment later instead of one by one, so the next card appears without delay, also in a large library. When you leave or close the app, they are saved at once and nothing is lost. (Practice)
+- No empty keyboard after a menu. The invisible helper that makes Shake to Undo work can no longer bring up an empty keyboard when a menu or picker closes. (Whole app)
 
 #### 1.1.3 (2026-12-27)
 

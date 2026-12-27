@@ -11,6 +11,7 @@ Generated from the app's update history, also shown in Settings › About › Wh
 ### Fixed
 
 - Smoother practice. Your answers are saved together a moment later instead of one by one, so the next card appears without delay, also in a large library. When you leave or close the app, they are saved at once and nothing is lost. (Practice)
+- No empty keyboard after a menu. The invisible helper that makes Shake to Undo work can no longer bring up an empty keyboard when a menu or picker closes. (Whole app)
 
 ## 1.1.3 (2026-12-27)
 
