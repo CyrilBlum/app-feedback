@@ -2,6 +2,17 @@
 
 Generated from the iPhone app's release notes, also shown under Tools › What's New. Entries describe implemented changes and do not confirm App Store availability. Mac-specific features are documented separately in the Mac workflow.
 
+## 1.4.3 (2026-12-27)
+
+### Improved
+
+- Outlook feeds in every time zone. Calendar feeds from Outlook and Exchange are read in every Windows time zone, not only the common ones. Events whose time zone is still unknown are counted below the calendar instead of being left out without a word. Quick Start and Siri no longer write the English note "Quick Start" into the new entry, and calendar accounts on this iPhone and subscribed calendars are listed under names in your language. (Calendars)
+- German web pages in German. With the app in German, the links to the product page, the privacy policy and Clever Calendar open the German pages. (Settings › About)
+
+### Fixed
+
+- Passkey errors name the reason. When a passkey request fails, the message says why and names the error code instead of only "Something went wrong". (Settings › Account & Sync › Security › Passkeys)
+
 ## 1.4.2 (2026-12-22)
 
 ### New
