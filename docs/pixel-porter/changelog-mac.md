@@ -2,11 +2,23 @@
 
 All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New in Pixel Porter (up to Mac 1.0.2: Help › What's New). iPhone versions: [changelog](changelog.md).
 
-## 1.0.5 (2026-12-22)
+## 1.0.5 (2026-12-27)
 
 ### New
 
 - **Adjust date and time.** In the photo viewer's Information panel, Adjust… next to Date Taken changes the date of a photo or video in Apple Photos, as in the Photos app. The original file and the copy on the server stay unchanged.
+- **Remove the saved password.** Remove Server Login… deletes the saved server password from this device after a confirmation; your photos stay on the device and on the server. The password field no longer shows the saved password, Save asks before the saved password is used for a new server or user, and a hint explains app passwords for servers with two-factor sign-in, for example Nextcloud.
+- **Hourly sync and a welcome.** The new setting "Sync every hour while Pixel Porter runs" in Settings › General is off by default. On the first launch, a short welcome explains that the Mac shows the iPhone's backup and offers to set up the server.
+- **Undo and Redo in the Edit menu.** Edit › Undo (⌘Z) and Redo (⇧⌘Z) now undo and redo changes of review or deletion marks and of settings. Syncs, deletions, restores and the server login are not undone this way.
+
+### Improved
+
+- **Freezes are recorded.** If Pixel Porter stops responding for a few seconds, the activity log now records it together with the last action, also when the app is quit afterwards. The exported log includes it, so you can send it with your feedback.
+- **Server and Sync.** The server settings are now called Server and Sync and follow the layout of the other apps: a status line on top shows the server and user Pixel Porter signs in with, a failed connection and the last sync, then come the sign-in fields, Connect… and Test Connection, and Remove Server Login… at the bottom. Connect… saves and then tests, with the result on the screen. Fields have the same names on iPhone and Mac, password managers offer the saved login, the note on remote access says that the app tries the server for 2 seconds before the remote host, and in Settings the section comes after the app's own sections.
+- **The Mac stays awake during a sync.** The Mac stays awake during a sync, a restore of offloaded items and an import from the server, so long backups no longer stop when it goes to sleep while idle. Opening Sync or the gallery also no longer lists the whole backup folder each time.
+- **Taking over a backup asks first.** A new iPhone or Mac, or Pixel Porter after a reinstall, no longer takes over the backup that another installation wrote to the same folder without asking. Pixel Porter names that device and its last sync and takes the backup over only after you confirm. Background syncs never take a backup over.
+- **Captions on server fields.** Port, External Port, Destination Folder and Server Bin Folder in Settings › Server and Sync now show their name above the field, also when it is filled in.
+- **Wipe names offloaded photos.** The dialog that wipes the backup on the server now says how many offloaded photos and videos exist only there.
 
 ### Fixed
 
@@ -14,7 +26,19 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 - **Photos that are only on the server stay known.** If the backup list was missing on the server, or after you reset the sync state, Pixel Porter treated offloaded photos and items in the Server Bin as not uploaded yet and could lose track of them. It now keeps them, unless you delete the backup itself.
 - **Missing answers are not taken for deletions.** A server error, an empty or unavailable photo library, or older app data after restoring a device backup could look as if photos had been deleted. Pixel Porter now recognizes these cases, deletes nothing and compares with the server first.
 - **Files with the same name are not overwritten.** Moving a file to the Server Bin or restoring it could replace another file with the same name. Both files are now kept. Before moving or deleting files, Pixel Porter also checks that the server folder belongs to your library.
-- **Free Up Space survives an interruption.** If the app was closed while Apple Photos was removing photos, the next sync could take them for photos you had deleted. Pixel Porter now notes them before they are removed. Photos you edited since the last sync stay in Apple Photos until the edit is uploaded.
+- **Free Up Space survives an interruption.** If the app was closed while Apple Photos was removing photos, the next sync could take them for photos you had deleted. The same could happen when Pixel Porter compared the library while photos were being removed. It now notes the photos before they are removed and compares only afterwards. Photos you edited since the last sync stay in Apple Photos until the edit is uploaded.
+- **Server settings change only when you save.** Leaving the Server tab or closing Settings no longer saves the server settings by itself or stops a running sync. Your edits stay in the form until you choose Save or Discard, Test Connection checks the form without saving it, and changing the server, user or backup folder while photos are tracked asks first.
+- **Clearer connection errors.** A rejected sign-in, an untrusted certificate and an unreadable backup folder each have their own message that says what to do next, instead of "cancelled" or another device's folder. The warning about unencrypted connections also appears for an address entered with http://.
+- **Long transfers and network changes.** Large videos over a slow remote connection are no longer cut off after one hour. When the device leaves the home network during a sync, Pixel Porter switches to the remote address once and continues, and a server folder deleted while the app was running is created again at the next sync.
+- **Less memory and data for large libraries.** Free Up Space with checksum verification no longer loads large videos into memory, and the first backup of a large library sends much less data. Deletions and the Server Bin load small thumbnails only when their rows appear, instead of downloading every original at each refresh.
+- **The iPhone's backup cannot be wiped from the Mac.** Wipe Remote Backup is no longer offered and is refused when the folder is the iPhone's backup, because it holds the only copies of photos freed up on the iPhone.
+- **Checksum check without extra storage.** Free Up Space with "Verify server checksums" now checks each file while it downloads and keeps nothing on the device, so it also works when storage is nearly full. A server error for one item keeps only that item on the device; a lost connection still stops Free Up Space before anything is removed.
+- **Fewer uploads of the backup list.** A sync with nothing new no longer uploads the server's backup list twice, and during a long first backup over a slow connection the list is written less often. Setting the clock back during a backup no longer pauses saving the progress.
+- **Server changes stay inside the backup.** Entries in the server's backup list whose paths lead outside the backup folder or the Server Bin are ignored, and Pixel Porter refuses to delete or move anything outside these folders.
+- **Old settings stay when the password cannot be saved.** Saving the server settings no longer switches to the new server when the password cannot be saved in Keychain; the previous settings and password stay as they were.
+- **Right singular and plural.** Messages with a count now use the right singular or plural form in English and German, for example "1 file" instead of "1 file(s)".
+- **Server Bin actions check the current state.** Moving items to the Server Bin or deleting them on the server now skips items whose photo is back in Apple Photos, and waits while a sync runs.
+- **Incomplete server deletions are reported.** If the server could not delete every file of the backup folder, Pixel Porter now says so instead of reporting success.
 
 ## 1.0.4 (2026-12-21)
 

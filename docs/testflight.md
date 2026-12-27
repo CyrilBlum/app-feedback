@@ -5,58 +5,7 @@ search:
 
 # TestFlight builds
 
-Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 26.12.2026.
-
-## Better Baby Book
-
-Guide: [Better Baby Book](better-baby-book/index.md)
-
-### iOS 1.6.0 (45)
-
-Uploaded 25.12.2026; on the App Store: 1.5.1, App Store: pending developer release.
-
-#### 1.6.0 (2026-12-18)
-
-##### Added
-
-- **Photo album.** Design the photo album in the gallery with «Fotoalbum» (Photo album) or under Einstellungen › Ihre Daten › Daten exportieren (Settings › Your data › Export data). It lays out the photos of your entries as a print-ready PDF in the style of a yearly album: white pages, one large photo per page with smaller ones beside it. You choose the format (landscape 40 × 29 cm, square 30 × 30 cm, A4 landscape or portrait), how many photos go on a page, whether a date is printed on the photos (year, month and year, or day, month and year), whether the entries' titles and notes appear, a title page and a period, for example a whole year. A preview shows the album before you share it. Photos from health entries are included only if you choose so, and very large albums are split into several PDF files. You pick the cover photo yourself or let the app choose it. *(Galerie › Fotoalbum)*
-- **Teeth.** Under Übersicht › Wachstum › Zähne (Overview › Growth › Teeth), tap a milk tooth in the chart and enter when it came through. Teeth are coloured by the days since then, from yellow (recent) to dark red, and a list shows date and age. For shared children all family devices sync the teeth end-to-end encrypted. With the first tooth the app offers to set the milestone «Erster Zahndurchbruch» (first tooth) with the same date. The health booklet also has a row «Milchzähne» (milk teeth). After the first 60 days the list and the colour scale count in months and years. *(Übersicht › Wachstum › Zähne)*
-- **Your child's details at first start.** After the notice at first start, the app asks once «Wer ist Ihr Kind?» (Who is your child?), with an empty name field and no gender preselected, so name, gender and date of birth are right from the beginning. A child entered there is kept when you later add, import or join a family's child; only the untouched «Mein Baby» (My baby) is replaced. If you want to join a family or restore a backup, you can skip the step or join directly. *(Start)*
-- **Health booklet: contacts, birth, allergies and medication.** Under Einstellungen › Gesundheit › Gesundheitsheft (Settings › Health › Health booklet) you record contacts for each child (paediatrician, midwife, parent counselling, emergency), birth data (week of pregnancy, measurements, APGAR, vitamin K, newborn screening, hearing test, hip ultrasound), allergies and medication. For shared children all family devices sync this information encrypted. Older app versions can only read a child with this information, so update all family devices. *(Einstellungen › Gesundheit)*
-- **Export all children at once.** With several children, "Alle Kinder exportieren" (Export all children) creates a separate ZIP archive for each child in one step and shares them together. Each archive can later be imported on its own. *(Einstellungen › Ihre Daten › Daten exportieren)*
-- **Shake to undo.** If you changed or deleted an entry, a milestone, a measurement or a profile, shake the iPhone and tap «Widerrufen» (Undo). Deleted entries come back with their photos. With a keyboard, use ⌘Z. Undo is available until the app is closed and syncs like any other change for shared children. It now also works while an entry, the growth charts, a quick log, the health booklet, a tooth, the export or the photo album is open. *(ganze App)*
-- **Restore deleted children.** A deleted child stays on this device for 30 days under Einstellungen › Zuletzt gelöscht (Settings › Recently deleted), with its entries, photos and recordings, even if it was deleted on another family device. "Wiederherstellen" (Restore) brings it back as an unshared child. On the server a child is still deleted immediately. *(Einstellungen › Kinder und Profile)*
-
-##### Improved
-
-- **Fever in young babies.** For children under 3 months the app shows a temperature from 38.0 °C as «Fieber» (fever) and asks you to contact your paediatrician right away. The age at the time of the measurement counts. The temperature field starts empty (with the hint «z. B. 37.2»), values are rounded to 0.1 °C, and values outside 33 to 44 °C cannot be saved. Below 36.0 °C the app shows «Niedrige Temperatur» (low temperature) for babies under 3 months and asks you to warm the child, measure again and contact your paediatrician right away if the value stays low. *(Übersicht › Schnell-Eintrag › Temperatur)*
-- **Clearer growth charts.** The chart opens with the zoom that fits the child's age, shows the birth value from the health booklet as a point «Geburt» (birth) and explains the coloured band in one line. For «Divers / Keine Angabe» (diverse / not specified) it says that the boys' curves are used. The zoom is kept per child, the temperature chart opens with a period that shows the newest measurement, and implausible birth values are left out. For preterm babies a line points to the corrected age. *(Übersicht › Wachstum)*
-- **Faster gallery with swiping.** Gallery and timeline load downscaled photos in the background and need much less memory with many photos. The search field in milestones and gallery is visible again. A photo opens with all photos of the view: swipe to the next one, and a tap shows the whole note. *(Galerie)*
-- **Milestones by age.** The list shows reached milestones by date, newest first, then the open ones by recommended age. The overview suggests milestones that fit the child's age instead of pregnancy milestones after the birth. *(Meilensteine)*
-- **Breastfeeding: last side.** The «Stillen» (breastfeeding) tile shows the last side and how long ago it was (for example «R vor 2 Std.», R 2 h ago), and a new breastfeeding starts with the other side. *(Übersicht › Schnell-Eintrag)*
-- **Memory book and export.** The former PDF export is called «Erinnerungsbuch (PDF)» (memory book). When shared it is named «Erinnerungsbuch_Firstname_Lastname.pdf». It no longer stretches photos, crops none by more than about a third, embeds them at print size so it can be sent by mail or messenger, shows all quotes, counts bottle feeds apart from breastfeeding, shows notes on up to eight lines and says «Stufe» instead of «Level». It contains the health data page, the photos from health entries and their notes only when «Seite mit Gesundheitsdaten» (health data page) is on. Exports keep running for a while when you switch apps. The CSV files in the ZIP export have the right number of columns again, text that starts like a spreadsheet formula is saved as text, and the archive unpacks into a folder with name and date. The ZIP export's description says that it holds the health booklet, the teeth and all measurements unencrypted. «Abbrechen» (Cancel) stops the book right away, and profile.csv gives the date of birth without an invented time. Untouched milestone descriptions from the app are not printed. *(Einstellungen › Ihre Daten › Daten exportieren)*
-- **Photos in entries.** Up to 50 photos can be picked at once for an entry. Photos already in the entry are skipped, and the app asks about photos from other entries. The duplicate notice always offers «Überspringen» (Skip) and «Trotzdem hinzufügen» (Add anyway), «Speichern» (Save) waits until all photos are added, and a photo from before the birth no longer sets the entry's date. *(Timeline › Eintrag)*
-- **Turning off sharing.** Turning off sharing for a child now asks first and explains that the family keeps its copy. When you sign out, children under «Zuletzt gelöscht» (Recently deleted) whose last copy is on this device stay, and the dialog says how many stay and how many are removed. *(Einstellungen › Konto und Synchronisierung)*
-- **Better protected families.** Invite codes are longer (BABY-XXXXX-XXXXX); previous short codes were replaced, and you find the new one in «Familien-Synchronisierung» (family sync). Joining a family needs the family password as well as the code. Signing out also ends the session on the server when the device is online. A copied invite code stays on this device and is removed from the clipboard after 10 minutes, and after too many attempts the app says how long to wait. Older app versions can no longer join a family protected this way; update all devices of the family. *(Einstellungen › Konto und Synchronisierung)*
-- **Clearer texts and VoiceOver.** The entry editor says «Eintrag löschen» (Delete entry), the «Stillen» tile shows the time in full, and Wachstum › Letzte Messungen (Growth › Latest measurements) calls a bottle feed «Letztes Fläschchen» (last bottle). VoiceOver reads the plus and minus buttons and the sliders for weight, length and temperature with value and unit. The quick log tiles have the same height, and the overview's length chip shows 52.5 cm instead of 52 cm. The «Geburt» label in the growth charts is no longer cut off. For milestones the app's description is only a grey placeholder in the note field. In the gallery's «Zitate» (quotes) filter the «Zitat» button adds a quote. *(Eintrag, Übersicht, Wachstum)*
-- **Accessibility.** Values in the overview and the timeline have more contrast, the milestone celebration follows «Reduce Motion» and is a dialog for VoiceOver, cards are buttons, the badge says «Stufe» (level) instead of «LEVEL», and rows wrap at very large text sizes. The section is called «Konto und Synchronisierung» (Account and sync) as in the other apps. *(Übersicht, Einstellungen)*
-- **Photos sorted by the entry's date and shown full screen.** The gallery orders and dates photos by the date of their entry instead of the date they were taken, so they appear in the same order as in the timeline. Tap a photo in an open entry to view it full screen, zoom in and swipe through the others. *(Galerie, Eintrag bearbeiten)*
-
-##### Fixed
-
-- **Weight in grams.** A weight entered in grams (for example 3620) is saved as 3.62 kg, with the note «Als Gramm gelesen» (read as grams). It used to become 40 kg. The measurement fields no longer change your input while you type, the app asks before saving unusual values, and a first measurement starts with an empty field instead of an invented value. A weight saved that way earlier (for example 3620 kg) is corrected when you save it again. From 5 years the limits are 100 kg and 200 cm. *(Übersicht › Schnell-Eintrag)*
-- **Safer import.** A crafted backup or family entry can no longer delete app data through an unusual photo name, and a ZIP archive that would unpack to a huge size is refused. Uncompressed and damaged archives are handled safely too. *(Einstellungen › Ihre Daten)*
-- **Largest text size and large backups.** At the largest text size, category and type of entry open a list instead of cutting off the selected value. Importing a large ZIP backup runs in the background and shows its progress. *(Eintrag bearbeiten, Einstellungen › Ihre Daten)*
-- **Entries and photos are no longer lost.** What you add, change or delete while the app loads the family's photos is kept. Children with the same name stay separate and are no longer merged at launch. Deleting an entry keeps photos that a profile or another entry still uses. A separate "Birth" entry keeps its text and photos, and an interrupted deletion of a child is finished cleanly at the next launch. Signing out also removes the photos and recordings of shared children from this device. *(ganze App)*
-- **Lost data comes back from the family.** If a data file on this device is missing or damaged, the app first loads the shared children from the family again before it uploads anything. If a file can only be read later, for example before the device is first unlocked, the app waits and overwrites nothing. If you sign out during that time, it removes the shared children as soon as the file can be read. «Alle Daten löschen», signing out and changing the family stop a running sync. *(ganze App)*
-- **Open forms no longer overwrite anything.** If the family changed an entry, a measurement, a profile or the health booklet while you were editing it, the app saves only what you changed yourself. If both changed the same field, your input wins. «Widerrufen» (undo) also reverts only your own change, for example of a milestone marked as reached. If the family kept editing an entry that was deleted, their version stays. *(Eintrag, Messung und Profil bearbeiten, Gesundheitsheft)*
-
-#### 1.5.2 (2026-12-14)
-
-##### Improved
-
-- **Settings reorganised.** The "Profil" tab is now called "Einstellungen" (Settings) and has a gear symbol. After children and health come "Konto und Synchronisation" (Account and sync), "Ihre Daten" (Your data: export, import and "Alle Daten löschen"), "Hilfe" (Help), "Feedback und Entwicklung" (Feedback and development) and "Über" (About) with version and build. The liability notice is under "Über › Nutzung auf eigenes Risiko". *(Einstellungen)*
-- **More consistent dialogs and empty lists.** Before deleting a child, an event or all data, the app asks with a menu at the bottom of the screen. An empty gallery, timeline and tracking history show the same kind of notice. Buttons that ask first end with "…". *(ganze App)*
+Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 27.12.2026.
 
 ## Clever Calendar
 
@@ -216,7 +165,7 @@ Guide: [Cycloputer](cycloputer/index.md)
 
 ### iOS 1.6.1 (138)
 
-Uploaded 26.12.2026; on the App Store: 1.6.
+Uploaded 26.12.2026; on the App Store: 1.6, App Store: prepare for submission.
 
 #### 1.6.1 (2026-12-26)
 
@@ -298,15 +247,24 @@ Uploaded 25.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.4 (143)
+### iOS 1.2.4 (149)
 
-Uploaded 22.12.2026; on the App Store: 1.2.2.
+Uploaded 27.12.2026; on the App Store: 1.2.3.
 
-#### 1.2.4 (2026-12-22)
+#### 1.2.4 (2026-12-27)
 
 ##### New
 
 - **Adjust date and time.** In Photo Info, Adjust Date & Time changes the date of a photo or video in Apple Photos, as in the Photos app. The original file stays unchanged. With a server, the next sync saves the new date in the backup without uploading the files again. *(Gallery)*
+- **Remove the saved password.** Remove Server Login… deletes the saved server password from this device after a confirmation; your photos stay on the device and on the server. The password field no longer shows the saved password, Save asks before the saved password is used for a new server or user, and a hint explains app passwords for servers with two-factor sign-in, for example Nextcloud. *(Server and Sync)*
+- **Shake to undo.** Shake your iPhone to undo the last change of review or deletion marks or of a setting; iOS asks whether to undo it, and shaking again offers Redo. Syncs, deletions, restores and the server login are not undone this way. *(Gallery)*
+
+##### Improved
+
+- **Freezes are recorded.** If Pixel Porter stops responding for a few seconds, the activity log now records it together with the last action, also when the app is closed afterwards. Export Diagnostic Log includes it, so you can send it with your feedback. *(Settings)*
+- **Server and Sync.** The server settings are now called Server and Sync and follow the layout of the other apps: a status line on top shows the server and user Pixel Porter signs in with, a failed connection and the last sync, then come the sign-in fields, Connect… and Test Connection, and Remove Server Login… at the bottom. Connect… saves and then tests, with the result on the screen. Fields have the same names on iPhone and Mac, password managers offer the saved login, the note on remote access says that the app tries the server for 2 seconds before the remote host, and in Settings the section comes after the app's own sections. *(Settings)*
+- **Taking over a backup asks first.** A new iPhone or Mac, or Pixel Porter after a reinstall, no longer takes over the backup that another installation wrote to the same folder without asking. Pixel Porter names that device and its last sync and takes the backup over only after you confirm. Background syncs never take a backup over. *(Sync)*
+- **Server reset names offloaded photos.** The dialogs that delete the backup on the server now say how many offloaded photos and videos exist only there. *(Settings)*
 
 ##### Fixed
 
@@ -314,29 +272,44 @@ Uploaded 22.12.2026; on the App Store: 1.2.2.
 - **Photos that are only on the server stay known.** If the backup list was missing on the server, or after you reset the sync state, Pixel Porter treated offloaded photos and items in the Server Bin as not uploaded yet and could lose track of them. It now keeps them, unless you delete the backup itself. *(Deletions)*
 - **Missing answers are not taken for deletions.** A server error, an empty or unavailable photo library, or older app data after restoring a device backup could look as if photos had been deleted. Pixel Porter now recognizes these cases, deletes nothing and compares with the server first. *(Sync)*
 - **Files with the same name are not overwritten.** Moving a file to the Server Bin or restoring it could replace another file with the same name. Both files are now kept. Before moving or deleting files, Pixel Porter also checks that the server folder belongs to your library. *(Deletions)*
-- **Free Up Space survives an interruption.** If the app was closed while Apple Photos was removing photos, the next sync could take them for photos you had deleted. Pixel Porter now notes them before they are removed. Photos you edited since the last sync stay in Apple Photos until the edit is uploaded. *(Sync)*
+- **Free Up Space survives an interruption.** If the app was closed while Apple Photos was removing photos, the next sync could take them for photos you had deleted. The same could happen when Pixel Porter compared the library while photos were being removed. It now notes the photos before they are removed and compares only afterwards. Photos you edited since the last sync stay in Apple Photos until the edit is uploaded. *(Sync)*
 - **Later edits are uploaded too.** If you edited a photo again after its first edit had been uploaded, the server kept the earlier version. The next sync uploads the current version of these photos, so it can take longer once. *(Sync)*
+- **Server settings change only when you save.** Leaving the Server tab or closing Settings no longer saves the server settings by itself or stops a running sync. Your edits stay in the form until you choose Save or Discard, Test Connection checks the form without saving it, and changing the server, user or backup folder while photos are tracked asks first. *(Server tab)*
+- **Clearer connection errors.** A rejected sign-in, an untrusted certificate and an unreadable backup folder each have their own message that says what to do next, instead of "cancelled" or another device's folder. The warning about unencrypted connections also appears for an address entered with http://. *(Sync)*
+- **Long transfers and network changes.** Large videos over a slow remote connection are no longer cut off after one hour. When the device leaves the home network during a sync, Pixel Porter switches to the remote address once and continues, and a server folder deleted while the app was running is created again at the next sync. *(Sync)*
+- **Less memory and data for large libraries.** Free Up Space with checksum verification no longer loads large videos into memory, and the first backup of a large library sends much less data. Deletions and the Server Bin load small thumbnails only when their rows appear, instead of downloading every original at each refresh. *(Sync)*
+- **Background sync runs.** Background sync now runs when iOS grants time for it; until now it was registered but never scheduled. It never runs at the same time as a sync or another server action of the app. *(Sync)*
+- **Checksum check without extra storage.** Free Up Space with "Verify server checksums" now checks each file while it downloads and keeps nothing on the device, so it also works when storage is nearly full. A server error for one item keeps only that item on the device; a lost connection still stops Free Up Space before anything is removed. *(Sync)*
+- **Fewer uploads of the backup list.** A sync with nothing new no longer uploads the server's backup list twice, and during a long first backup over a slow connection the list is written less often. Setting the clock back during a backup no longer pauses saving the progress. *(Sync)*
+- **Server changes stay inside the backup.** Entries in the server's backup list whose paths lead outside the backup folder or the Server Bin are ignored, and Pixel Porter refuses to delete or move anything outside these folders. *(Sync)*
+- **Old settings stay when the password cannot be saved.** Saving the server settings no longer switches to the new server when the password cannot be saved in Keychain; the previous settings and password stay as they were. *(Sync)*
+- **Right singular and plural.** Messages with a count now use the right singular or plural form in English and German, for example "1 file" instead of "1 file(s)".
+- **Messages appear on every tab.** The results and errors of Free Up Space, restores, Server Bin actions and resets now appear where you started them. Before, they were only shown once you opened the Server tab. *(Settings)*
+- **Server Bin actions check the current state.** Moving items to the Server Bin or deleting them on the server now skips items whose photo is back in Apple Photos, and waits while a sync runs. *(Deletions)*
+- **Incomplete server deletions are reported.** If the server could not delete every file of the backup folder, Pixel Porter now says so instead of reporting success. *(Settings)*
+- **Review marks are kept.** When an older copy of the sync records meets a newer backup, review marks set on this iPhone since the last sync are now kept together with those of the backup. *(Gallery)*
 
-#### 1.2.3 (2026-12-21)
+### Mac 1.0.5 (31)
 
-##### Improved
+Uploaded 27.12.2026; on the App Store: 1.0.4.
 
-- **Crash reports in the diagnostic log.** If Pixel Porter closes unexpectedly or stops responding, the system hands the app a report later. Export Diagnostic Log now includes these reports, so you can send them with your feedback. *(Settings)*
-
-##### Fixed
-
-- **Fewer unexpected closes with large libraries.** Pixel Porter now uses much less memory when you browse photos, open offloaded items and look at the Deletions tab. Before, it could close unexpectedly on iPhones with many photos or with large videos on the server. Photos in the viewer now load at up to 4096 pixels on the long side, as on the Mac. *(Gallery)*
-- **Photo viewer stays responsive while marking.** Marking photos as reviewed or for deletion no longer checks the whole library after every tap. In large libraries this could make the photo viewer stop responding. *(Gallery)*
-
-### Mac 1.0.5 (25)
-
-Uploaded 22.12.2026; on the App Store: 1.0.4.
-
-#### 1.0.5 (2026-12-22)
+#### 1.0.5 (2026-12-27)
 
 ##### New
 
 - **Adjust date and time.** In the photo viewer's Information panel, Adjust… next to Date Taken changes the date of a photo or video in Apple Photos, as in the Photos app. The original file and the copy on the server stay unchanged.
+- **Remove the saved password.** Remove Server Login… deletes the saved server password from this device after a confirmation; your photos stay on the device and on the server. The password field no longer shows the saved password, Save asks before the saved password is used for a new server or user, and a hint explains app passwords for servers with two-factor sign-in, for example Nextcloud.
+- **Hourly sync and a welcome.** The new setting "Sync every hour while Pixel Porter runs" in Settings › General is off by default. On the first launch, a short welcome explains that the Mac shows the iPhone's backup and offers to set up the server.
+- **Undo and Redo in the Edit menu.** Edit › Undo (⌘Z) and Redo (⇧⌘Z) now undo and redo changes of review or deletion marks and of settings. Syncs, deletions, restores and the server login are not undone this way.
+
+##### Improved
+
+- **Freezes are recorded.** If Pixel Porter stops responding for a few seconds, the activity log now records it together with the last action, also when the app is quit afterwards. The exported log includes it, so you can send it with your feedback.
+- **Server and Sync.** The server settings are now called Server and Sync and follow the layout of the other apps: a status line on top shows the server and user Pixel Porter signs in with, a failed connection and the last sync, then come the sign-in fields, Connect… and Test Connection, and Remove Server Login… at the bottom. Connect… saves and then tests, with the result on the screen. Fields have the same names on iPhone and Mac, password managers offer the saved login, the note on remote access says that the app tries the server for 2 seconds before the remote host, and in Settings the section comes after the app's own sections.
+- **The Mac stays awake during a sync.** The Mac stays awake during a sync, a restore of offloaded items and an import from the server, so long backups no longer stop when it goes to sleep while idle. Opening Sync or the gallery also no longer lists the whole backup folder each time.
+- **Taking over a backup asks first.** A new iPhone or Mac, or Pixel Porter after a reinstall, no longer takes over the backup that another installation wrote to the same folder without asking. Pixel Porter names that device and its last sync and takes the backup over only after you confirm. Background syncs never take a backup over.
+- **Captions on server fields.** Port, External Port, Destination Folder and Server Bin Folder in Settings › Server and Sync now show their name above the field, also when it is filled in.
+- **Wipe names offloaded photos.** The dialog that wipes the backup on the server now says how many offloaded photos and videos exist only there.
 
 ##### Fixed
 
@@ -344,7 +317,19 @@ Uploaded 22.12.2026; on the App Store: 1.0.4.
 - **Photos that are only on the server stay known.** If the backup list was missing on the server, or after you reset the sync state, Pixel Porter treated offloaded photos and items in the Server Bin as not uploaded yet and could lose track of them. It now keeps them, unless you delete the backup itself.
 - **Missing answers are not taken for deletions.** A server error, an empty or unavailable photo library, or older app data after restoring a device backup could look as if photos had been deleted. Pixel Porter now recognizes these cases, deletes nothing and compares with the server first.
 - **Files with the same name are not overwritten.** Moving a file to the Server Bin or restoring it could replace another file with the same name. Both files are now kept. Before moving or deleting files, Pixel Porter also checks that the server folder belongs to your library.
-- **Free Up Space survives an interruption.** If the app was closed while Apple Photos was removing photos, the next sync could take them for photos you had deleted. Pixel Porter now notes them before they are removed. Photos you edited since the last sync stay in Apple Photos until the edit is uploaded.
+- **Free Up Space survives an interruption.** If the app was closed while Apple Photos was removing photos, the next sync could take them for photos you had deleted. The same could happen when Pixel Porter compared the library while photos were being removed. It now notes the photos before they are removed and compares only afterwards. Photos you edited since the last sync stay in Apple Photos until the edit is uploaded.
+- **Server settings change only when you save.** Leaving the Server tab or closing Settings no longer saves the server settings by itself or stops a running sync. Your edits stay in the form until you choose Save or Discard, Test Connection checks the form without saving it, and changing the server, user or backup folder while photos are tracked asks first.
+- **Clearer connection errors.** A rejected sign-in, an untrusted certificate and an unreadable backup folder each have their own message that says what to do next, instead of "cancelled" or another device's folder. The warning about unencrypted connections also appears for an address entered with http://.
+- **Long transfers and network changes.** Large videos over a slow remote connection are no longer cut off after one hour. When the device leaves the home network during a sync, Pixel Porter switches to the remote address once and continues, and a server folder deleted while the app was running is created again at the next sync.
+- **Less memory and data for large libraries.** Free Up Space with checksum verification no longer loads large videos into memory, and the first backup of a large library sends much less data. Deletions and the Server Bin load small thumbnails only when their rows appear, instead of downloading every original at each refresh.
+- **The iPhone's backup cannot be wiped from the Mac.** Wipe Remote Backup is no longer offered and is refused when the folder is the iPhone's backup, because it holds the only copies of photos freed up on the iPhone.
+- **Checksum check without extra storage.** Free Up Space with "Verify server checksums" now checks each file while it downloads and keeps nothing on the device, so it also works when storage is nearly full. A server error for one item keeps only that item on the device; a lost connection still stops Free Up Space before anything is removed.
+- **Fewer uploads of the backup list.** A sync with nothing new no longer uploads the server's backup list twice, and during a long first backup over a slow connection the list is written less often. Setting the clock back during a backup no longer pauses saving the progress.
+- **Server changes stay inside the backup.** Entries in the server's backup list whose paths lead outside the backup folder or the Server Bin are ignored, and Pixel Porter refuses to delete or move anything outside these folders.
+- **Old settings stay when the password cannot be saved.** Saving the server settings no longer switches to the new server when the password cannot be saved in Keychain; the previous settings and password stay as they were.
+- **Right singular and plural.** Messages with a count now use the right singular or plural form in English and German, for example "1 file" instead of "1 file(s)".
+- **Server Bin actions check the current state.** Moving items to the Server Bin or deleting them on the server now skips items whose photo is back in Apple Photos, and waits while a sync runs.
+- **Incomplete server deletions are reported.** If the server could not delete every file of the backup folder, Pixel Porter now says so instead of reporting success.
 
 ## Rapid Reminders
 
@@ -544,26 +529,3 @@ Uploaded 25.12.2026; on the App Store: 1.4.1.
 Uploaded 25.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.
-
-## Vocab Vault
-
-Guide: [Vocab Vault](vocab-vault/index.md)
-
-### iOS 1.1.2 (20)
-
-Uploaded 22.12.2026; on the App Store: 1.1.1, App Store: pending developer release.
-
-#### 1.1.2 (2026-12-14)
-
-##### Improved
-
-- Settings in a clearer order. Vocab Vault's own settings (daily target, audio and speech, gamification) come first, followed by Your Data (formerly All Data), Help, Feedback and Development and About. What's New is under Feedback and Development, the About section shows the version with its build number and has the notice Use at Your Own Risk, the privacy policy and the website. (Settings)
-- Clearer confirmations and empty lists. Deleting a word or all data asks in a dialog with a visible title. An empty or filtered word list explains what to do next. (Words tab and Settings)
-- Import lists from Excel. The CSV import also reads files with semicolons or tabs and the character sets Excel uses. Line breaks in example sentences no longer turn into false word pairs. (Settings › Your Data)
-
-##### Fixed
-
-- Scanned word pairs stay together. When a word on a scanned page is missing, short or has an extra line, the pairs below it no longer shift by one row. A word without a partner in its row is left out. (Scan tab)
-- Right answers count. The quiz no longer marks the right choice as wrong when a word has synonyms or notes, such as "house, home" or "casa (f)". (Practice)
-- Nothing gets lost in the background. An open word form and a running practice session stay when iOS closes the app in the background. A wrong device clock no longer ends your streak or hides words, and undoing an edit keeps what you have practised since. (Whole app)
-- Your chosen language stays. A language you choose for a new word is no longer changed by the detection while you type. (Add Word)
