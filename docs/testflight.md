@@ -326,7 +326,7 @@ Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
 - **Sync card stays in place.** The status card on the Sync tab keeps its size while a sync runs: the Stop button, the progress, the file name and a sync warning have their space reserved, so nothing below moves when a sync starts, stops or fails. Tap the warning to read all of it. *(Sync)*
 - **Badges right after a background sync.** When Pixel Porter is opened while a background sync runs, photos that sync uploads now get their "On server" badge as soon as it ends, not only the next time the app is opened. *(Gallery)*
 
-### Mac 1.0.5 (32)
+### Mac 1.0.5 (33)
 
 Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: prepare for submission.
 
@@ -378,7 +378,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: prepare for submission.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5 (59)
+### iOS 1.5 (60)
 
 Uploaded 27.12.2026; on the App Store: 1.4, App Store: prepare for submission.
 
@@ -399,6 +399,7 @@ Uploaded 27.12.2026; on the App Store: 1.4, App Store: prepare for submission.
 - **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
 - **Check Your Password.** After you create a Blum account and check its recovery key, Rapid Reminders asks for the new password once more. If your password manager offers it, it has saved it. The check stays on this device, and Skip goes on without it.
 - **Passkeys for the Blum account.** Sign in with Face ID or Touch ID instead of your password, and confirm protected steps with a passkey instead of the password and the code. Settings › Account & Sync › Security › Passkeys lists, adds, renames and removes them. The passkey is saved in your password manager, for example iCloud Keychain or Proton Pass. Shown once the Blum account offers passkeys.
+- **Shake to undo.** Shake the iPhone to undo adding, editing, completing, moving, flagging or deleting a reminder and changes to a list's name, colour or symbol; on the Mac use Edit › Undo (⌘Z) and Redo. A reminder changed on another device meanwhile is left as it is.
 
 ##### Improved
 
@@ -419,6 +420,7 @@ Uploaded 27.12.2026; on the App Store: 1.4, App Store: prepare for submission.
 - **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
 - **Two-factor state at a glance.** Account & Sync shows On or Off next to Two-Factor Authentication, as in the Android and Windows apps.
 - **Your Blum account e-mail instead of the old user name.** Account & Sync, its Services row and the notice about lists from another account name the e-mail of your Blum account. The old Rapid Reminders user name no longer appears there.
+- **Safer reminder links.** The link of a reminder opens only when it is a web, mail or phone link, as on Android and Windows. Shared lists and assistants can write links; other kinds are shown but not opened.
 
 ##### Fixed
 
@@ -437,6 +439,9 @@ Uploaded 27.12.2026; on the App Store: 1.4, App Store: prepare for submission.
 - **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 - **Syncing waits for your latest changes.** When a sync was already running, for example while a new list was being encrypted, pull to refresh and "Retry Sync" could finish before your latest changes, such as a moved reminder or a deleted list, had been sent. Now they finish only after these changes went out.
+- **Allow alerts right in the app.** If the app was only allowed to show the number on its icon, Settings sent you to the system settings, where there was nothing to turn on. Now Allow Alerts in Settings › Alerts turns them on. With banners off, alerts still go to the Lock Screen and Notification Center.
+- **CSV export in Excel.** The exported CSV file starts with a byte order mark, so Excel shows umlauts and other special characters correctly.
+- **Services and passkeys after a sign-in.** Account & Sync shows a service turned on on another device without signing in again, and creating a passkey right after a sign-in with an authentication code no longer fails.
 
 ### Mac 1.5 (40)
 
@@ -459,6 +464,7 @@ Uploaded 27.12.2026; on the App Store: not yet, App Store: developer rejected.
 - **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
 - **Check Your Password.** After you create a Blum account and check its recovery key, Rapid Reminders asks for the new password once more. If your password manager offers it, it has saved it. The check stays on this device, and Skip goes on without it.
 - **Passkeys for the Blum account.** Sign in with Face ID or Touch ID instead of your password, and confirm protected steps with a passkey instead of the password and the code. Settings › Account & Sync › Security › Passkeys lists, adds, renames and removes them. The passkey is saved in your password manager, for example iCloud Keychain or Proton Pass. Shown once the Blum account offers passkeys.
+- **Shake to undo.** Shake the iPhone to undo adding, editing, completing, moving, flagging or deleting a reminder and changes to a list's name, colour or symbol; on the Mac use Edit › Undo (⌘Z) and Redo. A reminder changed on another device meanwhile is left as it is.
 
 ##### Improved
 
@@ -479,6 +485,7 @@ Uploaded 27.12.2026; on the App Store: not yet, App Store: developer rejected.
 - **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
 - **Two-factor state at a glance.** Account & Sync shows On or Off next to Two-Factor Authentication, as in the Android and Windows apps.
 - **Your Blum account e-mail instead of the old user name.** Account & Sync, its Services row and the notice about lists from another account name the e-mail of your Blum account. The old Rapid Reminders user name no longer appears there.
+- **Safer reminder links.** The link of a reminder opens only when it is a web, mail or phone link, as on Android and Windows. Shared lists and assistants can write links; other kinds are shown but not opened.
 
 ##### Fixed
 
@@ -497,6 +504,9 @@ Uploaded 27.12.2026; on the App Store: not yet, App Store: developer rejected.
 - **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
 - **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
 - **Syncing waits for your latest changes.** When a sync was already running, for example while a new list was being encrypted, pull to refresh and "Retry Sync" could finish before your latest changes, such as a moved reminder or a deleted list, had been sent. Now they finish only after these changes went out.
+- **Allow alerts right in the app.** If the app was only allowed to show the number on its icon, Settings sent you to the system settings, where there was nothing to turn on. Now Allow Alerts in Settings › Alerts turns them on. With banners off, alerts still go to the Lock Screen and Notification Center.
+- **CSV export in Excel.** The exported CSV file starts with a byte order mark, so Excel shows umlauts and other special characters correctly.
+- **Services and passkeys after a sign-in.** Account & Sync shows a service turned on on another device without signing in again, and creating a passkey right after a sign-in with an authentication code no longer fails.
 
 ## Screen Snip Studio
 
