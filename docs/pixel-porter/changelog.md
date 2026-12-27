@@ -2,6 +2,17 @@
 
 All changes to Pixel Porter, newest first. The same list is in the app under Settings › Feedback and Development › What's New (Mac: Help › What's New in Pixel Porter).
 
+## 1.2.5 (2026-12-27)
+
+### Improved
+
+- **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index. *(Sync)*
+
+### Fixed
+
+- **Edits are named as edits.** When a sync sends edited versions of photos that are already on the server, the progress line, the pending count and the messages now call them edits instead of new uploads, for example "3 new photos, 2 edits". *(Sync)*
+- **Sizes stay visible when sorting by size.** If Photos changes a photo while the gallery is sorted by file size, its size stays visible until the new size is known, instead of changing to "…". *(Gallery)*
+
 ## 1.2.4 (2026-12-27)
 
 ### New
