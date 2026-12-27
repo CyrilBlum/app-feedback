@@ -234,9 +234,16 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 
 Guide: [Cycloputer](cycloputer/index.md)
 
-### iOS 1.6.1 (139)
+### iOS 1.6.2 (140)
 
-Uploaded 27.12.2026; on the App Store: 1.6, App Store: waiting for review.
+Uploaded 27.12.2026; on the App Store: 1.6.
+
+#### 1.6.2 (2026-12-27)
+
+##### Fixed
+
+- The map stays where you move it. When the map follows your position and you move it away with your finger, following now stops, also during navigation. Tap the location button to follow your position again. Zooming in or out at your position keeps following.
+- More realistic travel times. Car routes now use the travel time of the route calculation, which knows speed limits, road types and traffic lights, instead of a fixed speed. The pace learnt from your rides no longer counts a break with a jumping GPS position, or the minutes before the start and after the end, as stops at traffic lights, and it adds at most twice the usual stop time.
 
 #### 1.6.1 (2026-12-27)
 
@@ -593,7 +600,7 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.3 (70)
+### iOS 1.4.3 (71)
 
 Uploaded 27.12.2026; on the App Store: 1.4.1.
 
