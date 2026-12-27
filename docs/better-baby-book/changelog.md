@@ -2,6 +2,23 @@
 
 The same list is in the app under Einstellungen › Feedback und Entwicklung › Neuigkeiten (up to version 1.5.1: Profil › Feedback und Entwicklung › Neuigkeiten). The app is in German, so locations are given with the app's German labels. Availability depends on the version installed.
 
+## 1.6.1 (2026-12-27)
+
+### Added
+
+- **Tracking entries without a child.** Older versions could leave tracking entries behind when two children with the same name were merged, and those entries appeared nowhere. If there are any, Einstellungen › Ihre Daten (Settings › Your data) shows the row «Tracking-Einträge ohne Kind» (tracking entries without a child), where you assign them to a child or delete them. The list shows each entry's value, and deleting can be undone by shaking. *(Einstellungen › Ihre Daten)*
+
+### Improved
+
+- **More readable notices.** Orange notices and warnings, for example about the family password or the sync, are darker in the light appearance and therefore easy to read. *(Ganze App)*
+
+### Fixed
+
+- **Unshared children stay unshared.** A child you stop sharing under Einstellungen › Konto und Synchronisierung (Settings › Account and sync) was shared again at the next sync once another family member had changed it. Now it stays unshared: the family's changes still arrive, but this device no longer uploads your changes to that child until you share it again. *(Einstellungen › Konto und Synchronisierung)*
+- **Lost photos come back by themselves.** If a photo or recording of a shared child is missing on this device, the next sync downloads the file from the family account. Before, this only happened after the child was changed again on another device. If a file cannot be loaded at the moment, the sync still uploads your other changes. *(Synchronisierung)*
+- **«Alle Daten löschen» also removes kept copies.** «Alle Daten löschen» (Delete all data) now also removes the kept copies of data files that could not be read at launch. They hold the same child data. *(Einstellungen › Ihre Daten)*
+- **Keyboard in the health booklet.** In the health booklet, «Fertig» (Done) above the keyboard closes the number and phone pads, and swiping the list hides them. *(Einstellungen › Gesundheit › Gesundheitsheft)*
+
 ## 1.6.0 (2026-12-18)
 
 ### Added
