@@ -3,7 +3,11 @@
 These entries describe the current implementation and do not confirm App Store availability. Versions marked as in development are not on the App Store yet.
 
 
-## 1.0.2 (in development)
+## 1.0.3 (in development)
+
+- **New.** Event details list the organiser and the invitees with their answer (accepted, declined, maybe, no answer yet) for events from calendar files, subscriptions and Apple Calendar. Clever Calendar shows them only; it sends no invitations.
+
+## 1.0.2 (in review)
 
 - **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
 - **Fixed.** Results and errors of actions inside Settings, the calendar list and a calendar's settings (for example "Link copied.", restoring from Recently Deleted or an AI connector error) now appear right there, not only after the sheet is closed.

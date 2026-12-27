@@ -38,9 +38,9 @@ Guide: [Clever Calendar](clevercalendar/index.md)
 
 ### iOS 1.0.2 (124)
 
-Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: waiting for review.
 
-#### 1.0.2 (in development)
+#### 1.0.2 (in review)
 
 - **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
 - **Fixed.** Results and errors of actions inside Settings, the calendar list and a calendar's settings (for example "Link copied.", restoring from Recently Deleted or an AI connector error) now appear right there, not only after the sheet is closed.
@@ -120,11 +120,15 @@ Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.2 (124)
+### Mac 1.0.3 (125)
 
-Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.0.1.
 
-#### 1.0.2 (in development)
+#### 1.0.3 (in development)
+
+- **New.** Event details list the organiser and the invitees with their answer (accepted, declined, maybe, no answer yet) for events from calendar files, subscriptions and Apple Calendar. Clever Calendar shows them only; it sends no invitations.
+
+#### 1.0.2 (in review)
 
 - **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
 - **Fixed.** Results and errors of actions inside Settings, the calendar list and a calendar's settings (for example "Link copied.", restoring from Recently Deleted or an AI connector error) now appear right there, not only after the sheet is closed.
