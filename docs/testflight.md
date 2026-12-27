@@ -132,7 +132,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.3 (125)
+### Mac 1.0.3 (126)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1.
 
@@ -247,6 +247,10 @@ Guide: [Muscle Monitor](moremuscle/index.md)
 Uploaded 27.12.2026; on the App Store: 1.0.3.
 
 #### 1.0.5
+
+##### New
+
+- **Progress and goals in the Overview.** For each exercise and muscle group the app shows whether you are making progress, are on a plateau or in decline, from the trend of your estimated 1RM or best sets over the last weeks. Set goals for body weight, an exercise's 1RM, a weight for reps or workouts per week, with a target date. Goals stay on this iPhone.
 
 ##### Improved
 
@@ -458,7 +462,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.1 (61)
+### iOS 1.5.1 (62)
 
 Uploaded 27.12.2026; on the App Store: 1.4.
 
@@ -579,7 +583,7 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.3 (69)
+### iOS 1.4.3 (70)
 
 Uploaded 27.12.2026; on the App Store: 1.4.1.
 
