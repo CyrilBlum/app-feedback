@@ -42,6 +42,13 @@ Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 
 #### 1.0.2 (in development)
 
+- **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
+- **Fixed.** Results and errors of actions inside Settings, the calendar list and a calendar's settings (for example "Link copied.", restoring from Recently Deleted or an AI connector error) now appear right there, not only after the sheet is closed.
+- **Fixed.** Shaking the iPhone while an event's form or details are open no longer undoes a change behind them, such as adding the event you are editing. After typing with a hardware keyboard, ⌘Z and shaking undo again at once, and no empty keyboard comes up over a menu.
+- **Fixed.** With very large text, calendar names in the calendar list no longer break inside words; the symbols for shared, subscribed and published calendars move under the name.
+- **Fixed.** "Sign Out of Blum Account on This Device" says so when the Blum account could not be reached, so you know this device may still be listed in Devices and Access for a while.
+- **Fixed.** The explanation in Import from Apple Calendar is in German on a German device, and the privacy summary no longer mentions the former "instant changes" of Rapid Reminders.
+
 - **Fixed.** calendars you add, rename, hide or delete while a sync is running stay as you left them, and "Keep Them" for held deletions also works during a sync.
 - **Fixed.** an event that was changed on another device after you deleted it here (for example offline) stays, and Undo takes back only your own change: changes from elsewhere stay, and an event deleted elsewhere is no longer brought back by saving it.
 - **Fixed.** ticking off a later day of a repeating reminder keeps it on that day, ticked-off reminders no longer alert, and Save in the editor keeps changes made elsewhere meanwhile.
@@ -118,6 +125,13 @@ Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 
 #### 1.0.2 (in development)
+
+- **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
+- **Fixed.** Results and errors of actions inside Settings, the calendar list and a calendar's settings (for example "Link copied.", restoring from Recently Deleted or an AI connector error) now appear right there, not only after the sheet is closed.
+- **Fixed.** Shaking the iPhone while an event's form or details are open no longer undoes a change behind them, such as adding the event you are editing. After typing with a hardware keyboard, ⌘Z and shaking undo again at once, and no empty keyboard comes up over a menu.
+- **Fixed.** With very large text, calendar names in the calendar list no longer break inside words; the symbols for shared, subscribed and published calendars move under the name.
+- **Fixed.** "Sign Out of Blum Account on This Device" says so when the Blum account could not be reached, so you know this device may still be listed in Devices and Access for a while.
+- **Fixed.** The explanation in Import from Apple Calendar is in German on a German device, and the privacy summary no longer mentions the former "instant changes" of Rapid Reminders.
 
 - **Fixed.** calendars you add, rename, hide or delete while a sync is running stay as you left them, and "Keep Them" for held deletions also works during a sync.
 - **Fixed.** an event that was changed on another device after you deleted it here (for example offline) stays, and Undo takes back only your own change: changes from elsewhere stay, and an event deleted elsewhere is no longer brought back by saving it.
@@ -224,6 +238,18 @@ Uploaded 25.12.2026; on the App Store: 1.0.3, App Store: prepare for submission.
 - **How you feel that day.** After a workout, sliders record how you feel that day: feeling, motivation, tiredness and muscle soreness. You can rate how clean each exercise was there too, and change everything later under Edit Workout. All ratings are optional, appear in the workout history and are part of the CSV export.
 - **A small celebration.** Finishing a workout ends with a small celebration: your new achievements, such as personal records, milestones, weeks in a row and most volume, and the key figures of the workout.
 - **Kilograms or pounds per exercise.** Tap the unit above the weights in a workout and choose where it applies: only this exercise (kept for all future workouts), all exercises with the same equipment, for example all cable exercises, or all exercises of the workout. Settings › Weight Units by Exercise shows and changes the units of equipment and exercises. Logged weights stay the same; totals and body weight use the general unit.
+- **Shake to undo.** Shake your iPhone to undo the last change: a deleted, added or edited workout, a program, gym, measurement or own exercise. The iPhone asks before it undoes, and shaking again offers Redo. Only what that step changed goes back. In a running workout, shaking does nothing, so carrying the iPhone never asks; there a removed set or exercise shows an Undo button for a few seconds.
+- **Delete several at once.** Workout History in + and the program library have Select: choose several workouts or programs and delete them with one question.
+- **Achievements in the history.** A finished workout opened later from the history shows the achievements it earned, as right after the workout.
+- **Open program files from Files and Mail.** A CSV or Excel program file opens in Muscle Monitor from Files, Mail or the share sheet and goes straight to the program import.
+- **Hide in the app switcher.** Settings › Privacy › Hide in App Switcher covers your workouts and body data in the app switcher and while the app is in the background. It applies to this iPhone only and is off unless you turn it on.
+- **Unsaved changes are kept.** If the iPhone ends the app while you edit a program, an own exercise or a finished workout, your changes are there again the next time you open that editor, with a button to discard them.
+- **Lateral raises and Y raises.** Twelve new exercises with 3D demonstrations: cable lateral raises with one or both arms, in front of or behind the body, leaning away or with the pulley at hip height, bent-over raises, rear delt flies, front raises, and Y raises with cables or dumbbells.
+
+##### Improved
+
+- **Cleaner curls in 3D.** In the reverse barbell curl and 30 other curls only the forearms move. Wrist curls and wrist extensions over a bench show the knees on the floor and the forearms flat on the bench.
+- **The grip in 3D.** The 3D demonstrations show the grip. Hands with palm and thumb turn over, under or neutral as the exercise asks, wrists bend in wrist curls and wrist circles, and twisting crunches turn along the spine.
 
 ##### Fixed
 
@@ -248,6 +274,7 @@ Uploaded 25.12.2026; on the App Store: 1.0.3, App Store: prepare for submission.
 - **Bars on the Overview.** The small bar charts on the Overview show their bars, and the sets per muscle cover the same seven days as the bars.
 - **Very large text.** With very large text, the cards of the Overview stand below each other instead of cutting off titles and values, and workout days, filter buttons, titles and the keypad of a running workout are no longer cut off.
 - **Reset in Account.** In Settings › Account, the third choice is now called Reset and is no longer cut off on smaller iPhones.
+- **Workout time and a changed clock.** The duration of a running workout stays right when the clock of the iPhone is changed.
 
 ## Nifty Notes
 
@@ -388,7 +415,7 @@ Guide: [Rapid Reminders](rapid-reminders/index.md)
 
 ### iOS 1.5 (60)
 
-Uploaded 27.12.2026; on the App Store: 1.4, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.4, App Store: waiting for review.
 
 #### 1.5 (2026-12-21)
 
@@ -453,7 +480,7 @@ Uploaded 27.12.2026; on the App Store: 1.4, App Store: prepare for submission.
 
 ### Mac 1.5 (41)
 
-Uploaded 27.12.2026; on the App Store: not yet, App Store: developer rejected.
+Uploaded 27.12.2026; on the App Store: not yet, App Store: waiting for review.
 
 #### 1.5 (2026-12-21)
 

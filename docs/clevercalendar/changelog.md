@@ -5,6 +5,13 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.2 (in development)
 
+- **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
+- **Fixed.** Results and errors of actions inside Settings, the calendar list and a calendar's settings (for example "Link copied.", restoring from Recently Deleted or an AI connector error) now appear right there, not only after the sheet is closed.
+- **Fixed.** Shaking the iPhone while an event's form or details are open no longer undoes a change behind them, such as adding the event you are editing. After typing with a hardware keyboard, ⌘Z and shaking undo again at once, and no empty keyboard comes up over a menu.
+- **Fixed.** With very large text, calendar names in the calendar list no longer break inside words; the symbols for shared, subscribed and published calendars move under the name.
+- **Fixed.** "Sign Out of Blum Account on This Device" says so when the Blum account could not be reached, so you know this device may still be listed in Devices and Access for a while.
+- **Fixed.** The explanation in Import from Apple Calendar is in German on a German device, and the privacy summary no longer mentions the former "instant changes" of Rapid Reminders.
+
 - **Fixed.** calendars you add, rename, hide or delete while a sync is running stay as you left them, and "Keep Them" for held deletions also works during a sync.
 - **Fixed.** an event that was changed on another device after you deleted it here (for example offline) stays, and Undo takes back only your own change: changes from elsewhere stay, and an event deleted elsewhere is no longer brought back by saving it.
 - **Fixed.** ticking off a later day of a repeating reminder keeps it on that day, ticked-off reminders no longer alert, and Save in the editor keeps changes made elsewhere meanwhile.
