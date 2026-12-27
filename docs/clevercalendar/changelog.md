@@ -18,6 +18,12 @@ These entries describe the current implementation and do not confirm App Store a
 
 - **Fixed.** All-day events keep their dates when you travel to another time zone or when they come from a device in another time zone; before, they could move to the neighbouring day or span two days.
 
+- **Changed.** Search forgives small typos, so "Dentsit" finds "Dentist" and "Zahnarz" finds "Zahnarzttermin", as on Android and Windows.
+
+- **New.** When a calendar file contains events that repeat in a way Clever Calendar does not support (for example several times a day), the import says so before and after importing. Such events are imported as single events on their first date.
+
+- **New.** Alerts that could not be shown while Clever Calendar was closed (for example events added on another device in the meantime) appear at the next start in one notification, "Missed: …", at most a day back.
+
 ## 1.0.2 (in review)
 
 - **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
