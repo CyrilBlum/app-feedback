@@ -52,7 +52,7 @@ Sections you do not want to see can be switched off under **Settings › Feature
 | 1 | Toolbar | Calendar (week and month), new program, and the menu with the program library, exercises, gyms and all workouts. |
 | 2 | Week strip | Planned and trained days. The arrows show other weeks. |
 | 3 | Active program | The current cycle and the next workout day, or **Create program**. |
-| 4 | Exercise library | All exercises with their 3D demonstrations (887 in version 1.0, 889 from version 1.0.1). |
+| 4 | Exercise library | All exercises with their 3D demonstrations (887 in version 1.0, 889 from version 1.0.1, 902 from version 1.0.4). |
 | 5 | Workout library | Finished workouts. **Expand** shows more. |
 
 </div>
@@ -64,7 +64,7 @@ Sections you do not want to see can be switched off under **Settings › Feature
 
 - **Generate for me**: answer questions about goal (build muscle, get stronger, stay fit), experience, training days, time per workout and gym. The app suggests a complete plan that you can change before you save it.
 - **Start from scratch**: add days and exercises yourself. Tap an exercise to change sets, reps, RIR target and rest. Swipe to remove it, hold and drag to reorder. A day without exercises is a rest day. If you leave with unsaved changes, the app asks before discarding them.
-- **Import a file**: load a program from a CSV or Excel file (.xlsx), for example one exported from this app. English and German column headers and exercise names are recognised. Rows the app cannot match are listed so you can add those exercises in the editor.
+- **Import a file**: load a program from a CSV or Excel file (.xlsx), for example one exported from this app. From version 1.0.4 you can also open such a file from Files or Mail with Muscle Monitor; the import opens directly. English and German column headers and exercise names are recognised. Rows the app cannot match are listed so you can add those exercises in the editor.
 - **Import from MacroFactor Workouts** (from version 1.0.1): choose the Excel file that MacroFactor Workouts exports for a program. Workouts, sets, rep ranges, RIR, rest, cycles and deload are taken over. Exercises with another name are matched to the closest one in the library, and exercises the library does not have become your own exercises.
 
 A cycle is the list of days in the program, done once. The program ends after the last cycle. Optional settings:
@@ -72,7 +72,7 @@ A cycle is the list of days in the program, done once. The program ends after th
 - **Deload** every few cycles: a lighter cycle with fewer sets and more reps in reserve.
 - **Periodisation**: linear (each cycle lowers the rep range by two and moves a little closer to failure), undulating (heavy, medium and light days take turns within a cycle) or block (the first third builds volume, the middle third raises the load, the last third peaks with low reps). Without periodisation the targets stay the same and you progress by adding weight or reps.
 
-**Activate** makes a program the active one. Only one program is active. A program can be restarted at cycle 1, ended, duplicated, exported as CSV or deleted. Finished workouts are kept in each case.
+**Activate** makes a program the active one. Only one program is active. A program can be restarted at cycle 1, ended, duplicated, exported as CSV or deleted. Finished workouts are kept in each case. From version 1.0.4 **Select** in the program library chooses several programs (or **Select All**) and deletes them after one question.
 
 ### Gyms
 
@@ -143,11 +143,13 @@ The rest timer starts by itself after each ticked-off set, unless you turn off *
 
 ### Pause, finish and edit
 
-A paused workout does not count the time while paused. **Finish** saves only sets you ticked off; open sets are dropped. If no set is ticked off, you can keep training or discard the workout. Discarding asks for confirmation and cannot be undone.
+A paused workout does not count the time while paused. **Finish** saves only sets you ticked off; open sets are dropped. If no set is ticked off, you can keep training or discard the workout. Discarding asks for confirmation; from version 1.0.4 a shake right after brings the workout back (see [Undo](#undo)).
 
 The estimated one-rep maximum (1RM) uses the Epley and Brzycki formulas, with RIR counted as extra reps. It is an estimate.
 
-Finished workouts open from the workout library or **+ › Workout History**. There you can repeat a workout, delete it, or edit sets, weights, reps, RIR, notes and exercises.
+Finished workouts open from the workout library or **+ › Workout History**. There you can repeat a workout, delete it, or edit sets, weights, reps, RIR, notes and exercises. From version 1.0.4 a finished workout also shows its achievements, and **Select** in the history deletes several workouts after one question.
+
+The workout time follows the iPhone's running clock from version 1.0.4: changing the time or time zone during a workout no longer changes its duration.
 
 ### Lock Screen and Apple Watch
 
@@ -209,6 +211,14 @@ Create an exercise with **+** in the library, or from an empty search result. Gi
 
 Levels covers squat, bench press, deadlift, overhead press and barbell row. The app takes your best completed set of 1 to 12 reps in the period, estimates the 1RM, divides it by your latest body weight and compares the result with guide values. Per-side entries include the bar of the workout's gym, otherwise 20 kg. Without a body weight, Levels asks you to log one with +. The figures are rough estimates and not medical or training advice. Do not test a maximum weight without warming up, safety equipment and a spotter. Tap a lift to see its 3D demonstration.
 
+## Undo
+
+From version 1.0.4, shaking the iPhone undoes the last change, with the system's **Undo** question: deleted or edited workouts (one or several), discarded workouts, programs, gyms, measurements and your own exercises. A shake right after another shake offers **Redo**. While a workout runs on screen, shaking does nothing; removing a set or exercise or replacing an exercise shows an **Undo** button for a few seconds instead. Shake to Undo can be turned off in the iOS Settings under **Accessibility › Touch**.
+
+## Unsaved changes
+
+From version 1.0.4 the program, workout and own-exercise editors keep unsaved changes on this iPhone when the app goes to the background, for 7 days. The next time you open the editor, a note says the changes were restored, with **Discard**. If the record was changed elsewhere in the meantime (for example on another device), the editor says so and offers **Use My Changes** or **Discard**.
+
 ## Shortcuts (+)
 
 The + button opens these shortcuts:
@@ -241,6 +251,7 @@ From version 1.0.3 the Settings tab has these sections, in this order:
 - **Units and Language**: kilograms or pounds, centimetres or inches. **Language** opens the app's page in the iOS Settings, where you choose English or German.
 - **Feature Settings**: which Overview sections appear, rest timer, first day of the week, default gym, shortcuts, exercises and **Data Visibility**.
 - **Appearance**: system, light or dark.
+- **Privacy** (from version 1.0.4): **Hide in App Switcher** covers the screen in the app switcher and while the app is in the background. Off by default, this iPhone only.
 - **Account & Sync**: **Account** (see [Account, sync and data](account-and-data.md)).
 - **AI Assistants**: **AI Connector…** (see [AI connector](account-and-data.md#ai-connector)).
 - **Your Data**: **Data Export** and **Delete Data…**.

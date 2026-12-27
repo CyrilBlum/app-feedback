@@ -36,7 +36,7 @@ Uploaded 27.12.2026; on the App Store: 1.6.0, App Store: waiting for review.
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.2 (123)
+### iOS 1.0.2 (124)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 
@@ -120,7 +120,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-### Mac 1.0.2 (123)
+### Mac 1.0.2 (124)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1, App Store: prepare for submission.
 
@@ -226,9 +226,9 @@ Uploaded 27.12.2026; on the App Store: 1.6, App Store: waiting for review.
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.4 (29)
+### iOS 1.0.4 (30)
 
-Uploaded 25.12.2026; on the App Store: 1.0.3, App Store: prepare for submission.
+Uploaded 27.12.2026; on the App Store: 1.0.3, App Store: waiting for review.
 
 #### 1.0.4
 

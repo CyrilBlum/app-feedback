@@ -10,6 +10,18 @@ The same changes are listed in Settings › Feedback and Development › What's 
 - **How you feel that day.** After a workout, sliders record how you feel that day: feeling, motivation, tiredness and muscle soreness. You can rate how clean each exercise was there too, and change everything later under Edit Workout. All ratings are optional, appear in the workout history and are part of the CSV export.
 - **A small celebration.** Finishing a workout ends with a small celebration: your new achievements, such as personal records, milestones, weeks in a row and most volume, and the key figures of the workout.
 - **Kilograms or pounds per exercise.** Tap the unit above the weights in a workout and choose where it applies: only this exercise (kept for all future workouts), all exercises with the same equipment, for example all cable exercises, or all exercises of the workout. Settings › Weight Units by Exercise shows and changes the units of equipment and exercises. Logged weights stay the same; totals and body weight use the general unit.
+- **Shake to undo.** Shake your iPhone to undo the last change: a deleted, added or edited workout, a program, gym, measurement or own exercise. The iPhone asks before it undoes, and shaking again offers Redo. Only what that step changed goes back. In a running workout, shaking does nothing, so carrying the iPhone never asks; there a removed set or exercise shows an Undo button for a few seconds.
+- **Delete several at once.** Workout History in + and the program library have Select: choose several workouts or programs and delete them with one question.
+- **Achievements in the history.** A finished workout opened later from the history shows the achievements it earned, as right after the workout.
+- **Open program files from Files and Mail.** A CSV or Excel program file opens in Muscle Monitor from Files, Mail or the share sheet and goes straight to the program import.
+- **Hide in the app switcher.** Settings › Privacy › Hide in App Switcher covers your workouts and body data in the app switcher and while the app is in the background. It applies to this iPhone only and is off unless you turn it on.
+- **Unsaved changes are kept.** If the iPhone ends the app while you edit a program, an own exercise or a finished workout, your changes are there again the next time you open that editor, with a button to discard them.
+- **Lateral raises and Y raises.** Twelve new exercises with 3D demonstrations: cable lateral raises with one or both arms, in front of or behind the body, leaning away or with the pulley at hip height, bent-over raises, rear delt flies, front raises, and Y raises with cables or dumbbells.
+
+### Improved
+
+- **Cleaner curls in 3D.** In the reverse barbell curl and 30 other curls only the forearms move. Wrist curls and wrist extensions over a bench show the knees on the floor and the forearms flat on the bench.
+- **The grip in 3D.** The 3D demonstrations show the grip. Hands with palm and thumb turn over, under or neutral as the exercise asks, wrists bend in wrist curls and wrist circles, and twisting crunches turn along the spine.
 
 ### Fixed
 
@@ -34,6 +46,7 @@ The same changes are listed in Settings › Feedback and Development › What's 
 - **Bars on the Overview.** The small bar charts on the Overview show their bars, and the sets per muscle cover the same seven days as the bars.
 - **Very large text.** With very large text, the cards of the Overview stand below each other instead of cutting off titles and values, and workout days, filter buttons, titles and the keypad of a running workout are no longer cut off.
 - **Reset in Account.** In Settings › Account, the third choice is now called Reset and is no longer cut off on smaller iPhones.
+- **Workout time and a changed clock.** The duration of a running workout stays right when the clock of the iPhone is changed.
 
 ## 1.0.3
 

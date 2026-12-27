@@ -1,6 +1,6 @@
 # Muscle Monitor
 
-Muscle Monitor (called More Muscle until version 1.0.1) is a workout log for iPhone. You log sets with weight, reps and reps in reserve (RIR), plan training programs in cycles, follow your progress and watch each exercise of the library (887 in version 1.0, 890 from version 1.0.1) as a moving 3D figure. It works without an account. An optional account syncs your data between devices with end-to-end encryption.
+Muscle Monitor (called More Muscle until version 1.0.1) is a workout log for iPhone. You log sets with weight, reps and reps in reserve (RIR), plan training programs in cycles, follow your progress and watch each exercise of the library (887 in version 1.0, 890 from version 1.0.1, 902 from version 1.0.4) as a moving 3D figure. It works without an account. An optional account syncs your data between devices with end-to-end encryption.
 
 | Item | Behaviour |
 | --- | --- |
@@ -10,7 +10,7 @@ Muscle Monitor (called More Muscle until version 1.0.1) is a workout log for iPh
 | Storage | One data file on the iPhone. Progress photos in a separate folder on the iPhone, never synced or exported. |
 | Offline | Everything except sync, account actions, sending feedback and the links to this guide and the tracker |
 
-This guide describes the current implementation, version 1.0.1. Version 1.0 is on the [App Store](https://apps.apple.com/ch/app/muscle-monitor/id6844282335). Functions marked "from version 1.0.1" arrive with the next update, and the build installed on your device may differ. Screenshots are real captures of version 1.0 (4) from a new iOS simulator with the app's fictional demo data, taken on 08.12.2026.
+This guide describes the current implementation, version 1.0.4 (submitted for review on 27.12.2026). Version 1.0.3 is on the [App Store](https://apps.apple.com/ch/app/muscle-monitor/id6844282335). Functions marked "from version 1.0.4" arrive with that update, and the build installed on your device may differ. Screenshots are real captures of version 1.0 (4) from a new iOS simulator with the app's fictional demo data, taken on 08.12.2026; some screens look different in later versions.
 
 ## Before you start
 
