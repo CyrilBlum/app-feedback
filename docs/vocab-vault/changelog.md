@@ -2,19 +2,33 @@
 
 Generated from the app's update history, also shown in Settings › About › What's New. Entries describe implemented changes and do not confirm App Store availability.
 
+## 1.1.3 (2026-12-27)
+
+### Improved
+
+- Umlauts without an umlaut key. When practising, "ue", "oe" and "ae" count as fully correct for "ü", "ö" and "ä", just as "ss" already did for "ß". "fuer" is right for "für". (Practice)
+- Same word in other languages. A scanned word pair that you already have in other languages is now added instead of skipped as a duplicate. A CSV file has no languages, so its pairs are still compared in every language. (Scan tab)
+- CSV export without formula risk. A word that begins with =, +, - or @ is exported with a leading apostrophe, so a spreadsheet does not run it as a formula. Vocab Vault removes the apostrophe again when it imports the file. An export now confirms that it was saved. (Settings › Your Data)
+
+### Fixed
+
+- Streak across time zones. Your streak counts the days on your device's calendar. Travelling west no longer breaks it. (Learn tab)
+
 ## 1.1.2 (2026-12-14)
 
 ### Improved
 
 - Settings in a clearer order. Vocab Vault's own settings (daily target, audio and speech, gamification) come first, followed by Your Data (formerly All Data), Help, Feedback and Development and About. What's New is under Feedback and Development, the About section shows the version with its build number and has the notice Use at Your Own Risk, the privacy policy and the website. (Settings)
 - Clearer confirmations and empty lists. Deleting a word or all data asks in a dialog with a visible title. An empty or filtered word list explains what to do next. (Words tab and Settings)
-- Import lists from Excel. The CSV import also reads files with semicolons or tabs and the character sets Excel uses. Line breaks in example sentences no longer turn into false word pairs. (Settings › Your Data)
+- Import lists from Excel. The CSV import also reads files with semicolons or tabs and the character sets Excel uses. Line breaks in example sentences no longer turn into false word pairs. Files over 20 MB or 50,000 words are refused with a message. (Settings › Your Data)
 
 ### Fixed
 
 - Scanned word pairs stay together. When a word on a scanned page is missing, short or has an extra line, the pairs below it no longer shift by one row. A word without a partner in its row is left out. (Scan tab)
-- Right answers count. The quiz no longer marks the right choice as wrong when a word has synonyms or notes, such as "house, home" or "casa (f)". (Practice)
+- Right answers count. The quiz no longer marks the right choice as wrong when a word has synonyms or notes, such as "house, home" or "casa (f)". Words that share a translation no longer appear together in one question, so a question can have fewer than four choices. (Practice)
 - Nothing gets lost in the background. An open word form and a running practice session stay when iOS closes the app in the background. A wrong device clock no longer ends your streak or hides words, and undoing an edit keeps what you have practised since. (Whole app)
+- Up to date after midnight. Today's progress, due words and your streak stay correct when the app is open past midnight or when the clock or time zone changes. (Learn and Words tabs)
+- No English voice for other languages. When the iPhone has no voice for a language, the app says so instead of reading the word with an English voice. (Words tab and Practice)
 - Your chosen language stays. A language you choose for a new word is no longer changed by the detection while you type. (Add Word)
 
 ## 1.1.1 (2026-12-09)
