@@ -4,6 +4,10 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 
 ## 1.4.3 (2026-12-27)
 
+### New
+
+- Repeating events in calendar feeds. Repeating events of a calendar feed (daily, weekly, monthly, yearly, also "every last Friday") show every occurrence in the suggestions, not only the first. Skipped and moved occurrences are left out or shown at their new time. (Calendars)
+
 ### Improved
 
 - Outlook feeds in every time zone. Calendar feeds from Outlook and Exchange are read in every Windows time zone, not only the common ones. Events whose time zone is still unknown are counted below the calendar instead of being left out without a word. Quick Start and Siri no longer write the English note "Quick Start" into the new entry, and calendar accounts on this iPhone and subscribed calendars are listed under names in your language. (Calendars)
@@ -11,7 +15,7 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 
 ### Fixed
 
-- Passkey errors name the reason. When a passkey request fails, the message says why and names the error code instead of only "Something went wrong". (Settings › Account & Sync › Security › Passkeys)
+- Passkey errors name the reason. When a passkey request fails, the message says why and names the error code instead of only "Something went wrong". Right after an update, Add Passkey… waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004, and when the password confirmation needs your authentication code, it opens again with the code field. (Settings › Account & Sync › Security › Passkeys)
 
 ## 1.4.2 (2026-12-22)
 

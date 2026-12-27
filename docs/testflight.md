@@ -44,7 +44,7 @@ Uploaded 27.12.2026; on the App Store: 1.6.0.
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.3 (125)
+### iOS 1.0.3 (126)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1.
 
@@ -252,7 +252,7 @@ Uploaded 27.12.2026; on the App Store: 1.6, App Store: waiting for review.
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.5 (31)
+### iOS 1.0.5 (32)
 
 Uploaded 27.12.2026; on the App Store: 1.0.3.
 
@@ -490,7 +490,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.
 ##### Fixed
 
 - **Undone deletions.** A reminder, section or list whose deletion you undo leaves Recently Deleted, and an undone reminder no longer reopens a completed one of the same name.
-- **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code.
+- **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code. Right after an update, Add Passkey waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004.
 - **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
 
 #### 1.5 (2026-12-21)
@@ -554,7 +554,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.
 - **CSV export in Excel.** The exported CSV file starts with a byte order mark, so Excel shows umlauts and other special characters correctly.
 - **Services and passkeys after a sign-in.** Account & Sync shows a service turned on on another device without signing in again, and creating a passkey right after a sign-in with an authentication code no longer fails.
 
-### Mac 1.5.1 (42)
+### Mac 1.5.1 (43)
 
 Uploaded 27.12.2026; on the App Store: not yet.
 
@@ -572,7 +572,7 @@ Uploaded 27.12.2026; on the App Store: not yet.
 ##### Fixed
 
 - **Undone deletions.** A reminder, section or list whose deletion you undo leaves Recently Deleted, and an undone reminder no longer reopens a completed one of the same name.
-- **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code.
+- **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code. Right after an update, Add Passkey waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004.
 - **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
 
 ## Screen Snip Studio
@@ -599,6 +599,10 @@ Uploaded 27.12.2026; on the App Store: 1.4.1.
 
 #### 1.4.3 (2026-12-27)
 
+##### New
+
+- Repeating events in calendar feeds. Repeating events of a calendar feed (daily, weekly, monthly, yearly, also "every last Friday") show every occurrence in the suggestions, not only the first. Skipped and moved occurrences are left out or shown at their new time. (Calendars)
+
 ##### Improved
 
 - Outlook feeds in every time zone. Calendar feeds from Outlook and Exchange are read in every Windows time zone, not only the common ones. Events whose time zone is still unknown are counted below the calendar instead of being left out without a word. Quick Start and Siri no longer write the English note "Quick Start" into the new entry, and calendar accounts on this iPhone and subscribed calendars are listed under names in your language. (Calendars)
@@ -606,7 +610,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.1.
 
 ##### Fixed
 
-- Passkey errors name the reason. When a passkey request fails, the message says why and names the error code instead of only "Something went wrong". (Settings › Account & Sync › Security › Passkeys)
+- Passkey errors name the reason. When a passkey request fails, the message says why and names the error code instead of only "Something went wrong". Right after an update, Add Passkey… waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004, and when the password confirmation needs your authentication code, it opens again with the code field. (Settings › Account & Sync › Security › Passkeys)
 
 #### 1.4.2 (2026-12-22)
 

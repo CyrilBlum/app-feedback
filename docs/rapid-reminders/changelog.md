@@ -16,7 +16,7 @@ The same changes are listed in the app under Settings › Feedback and Developme
 ### Fixed
 
 - **Undone deletions.** A reminder, section or list whose deletion you undo leaves Recently Deleted, and an undone reminder no longer reopens a completed one of the same name.
-- **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code.
+- **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code. Right after an update, Add Passkey waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004.
 - **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
 
 ## 1.5 (2026-12-21)
