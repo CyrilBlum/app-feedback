@@ -44,6 +44,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 - **Incomplete server deletions are reported.** If the server could not delete every file of the backup folder, Pixel Porter now says so instead of reporting success.
 - **Camera models with similar names.** Turning off one camera model no longer keeps photos of a model with a similar name from uploading, or the reverse, for example iPhone 14 Pro and iPhone 14 Pro Max. *(Settings)*
 - **Save errors are reported.** If Pixel Porter cannot save review marks or your decision to keep and upload a photo again, for example because the device is full, it now says so instead of losing the change.
+- **Sync card stays in place.** The sync card in Sync keeps its size while a sync, restore or import runs, and a sync warning appears inside it, so nothing below moves when a sync starts, stops or fails.
 
 ## 1.0.4 (2026-12-21)
 

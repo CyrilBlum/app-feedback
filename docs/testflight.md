@@ -323,6 +323,8 @@ Uploaded 27.12.2026; on the App Store: 1.2.3, App Store: prepare for submission.
 - **Camera models with similar names.** Turning off one camera model no longer keeps photos of a model with a similar name from uploading, or the reverse, for example iPhone 14 Pro and iPhone 14 Pro Max. *(Settings)*
 - **Weekly reminders follow the notification setting.** Weekly reminders that you never turned on show as off until notifications are allowed for Pixel Porter. Before, they showed as on although iOS delivered nothing. *(Settings)*
 - **Save errors are reported.** If Pixel Porter cannot save review marks or your decision to keep and upload a photo again, for example because the device is full, it now says so instead of losing the change.
+- **Sync card stays in place.** The status card on the Sync tab keeps its size while a sync runs: the Stop button, the progress, the file name and a sync warning have their space reserved, so nothing below moves when a sync starts, stops or fails. Tap the warning to read all of it. *(Sync)*
+- **Badges right after a background sync.** When Pixel Porter is opened while a background sync runs, photos that sync uploads now get their "On server" badge as soon as it ends, not only the next time the app is opened. *(Gallery)*
 
 ### Mac 1.0.5 (32)
 
@@ -370,6 +372,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: prepare for submission.
 - **Incomplete server deletions are reported.** If the server could not delete every file of the backup folder, Pixel Porter now says so instead of reporting success.
 - **Camera models with similar names.** Turning off one camera model no longer keeps photos of a model with a similar name from uploading, or the reverse, for example iPhone 14 Pro and iPhone 14 Pro Max. *(Settings)*
 - **Save errors are reported.** If Pixel Porter cannot save review marks or your decision to keep and upload a photo again, for example because the device is full, it now says so instead of losing the change.
+- **Sync card stays in place.** The sync card in Sync keeps its size while a sync, restore or import runs, and a sync warning appears inside it, so nothing below moves when a sync starts, stops or fails.
 
 ## Rapid Reminders
 
