@@ -5,7 +5,7 @@ Time Tracking Tool records time against projects, with tags and notes. The iPhon
 | | |
 | --- | --- |
 | Platform | iPhone with iOS 17 or later. Mac implementation requires macOS 15 or later |
-| Language | English |
+| Language | English and German (follows the language of the device) |
 | Account | Optional Blum account, for sync between devices |
 | Storage | Local app database. Signing in enables sync of projects, tags, tag categories and entries |
 | Offline | Timers, editing and local reports work offline. Sync and fetching calendar feeds need a connection |

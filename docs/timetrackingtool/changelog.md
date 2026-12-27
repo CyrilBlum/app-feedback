@@ -35,6 +35,7 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 - New recovery key with your other Blum apps. New Recovery Key… now also works when Clever Calendar or Rapid Reminders are on your Blum account. The Blum account takes the new key first, then Time Tracking Tool, and the last page names the apps that still need your old key, so keep that one as well. (Settings › Account & Sync › Security › Recovery Key…)
 - Clever Calendar in Services. Account & Sync › Services now also lists Clever Calendar, whose calendars Time Tracking Tool shows next to your time: On, to be confirmed in Clever Calendar, or not used, with a hint to sign in to Clever Calendar with the same Blum account. Notices about data of another account name the e-mail of your Blum account. (Settings › Account & Sync › Services)
 - Clever Calendar through your Blum account. Clever Calendar's account calendars and subscriptions now come through your Blum account from the Clever Calendar server, end-to-end encrypted and read only, instead of a copy on the same device. They appear on iPhone and Mac also where Clever Calendar is not installed, and stay readable offline. Calendars Clever Calendar keeps only on one device are no longer included. (Calendars)
+- Passkey for a new recovery key. New Recovery Key… can be confirmed with a passkey, without password or code. Creating a passkey right after a sign-in with an authentication code no longer fails, and Account & Sync shows apps turned on on another device without signing in again. On the Mac, the passkey sign-in button stays readable when the window is in the background. (Settings › Account & Sync › Security)
 
 ### Fixed
 
@@ -48,6 +49,7 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 - Stops from outside the app sync right away. A stop from the Lock Screen, Siri or Control Center, or a change just before you lock the iPhone, now reaches your other devices right away instead of at the next launch.
 - Planned and in Progress lists open issues only. Planned and in Progress no longer shows finished issues. (Settings › Feedback and Development)
 - Large uploads sync in smaller parts. Many large changes at once are now sent to the sync server in several smaller parts, so the server no longer refuses them for their size.
+- Outlook calendar feeds. Calendar feeds from Outlook and Exchange that name Windows time zones (for example W. Europe Standard Time) now show their events at the right time instead of leaving them out, and long event titles keep the space where the feed folds them. (Calendars)
 
 ## 1.4.1 (2026-12-14)
 
