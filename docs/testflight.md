@@ -7,6 +7,31 @@ search:
 
 Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 27.12.2026.
 
+## Better Baby Book
+
+Guide: [Better Baby Book](better-baby-book/index.md)
+
+### iOS 1.6.1 (47)
+
+Uploaded 27.12.2026; on the App Store: 1.6.0, App Store: prepare for submission.
+
+#### 1.6.1 (2026-12-27)
+
+##### Added
+
+- **Tracking entries without a child.** Older versions could leave tracking entries behind when two children with the same name were merged, and those entries appeared nowhere. If there are any, Einstellungen › Ihre Daten (Settings › Your data) shows the row «Tracking-Einträge ohne Kind» (tracking entries without a child), where you assign them to a child or delete them. The list shows each entry's value, and deleting can be undone by shaking. *(Einstellungen › Ihre Daten)*
+
+##### Improved
+
+- **More readable notices.** Orange notices and warnings, for example about the family password or the sync, are darker in the light appearance and therefore easy to read. *(Ganze App)*
+
+##### Fixed
+
+- **Unshared children stay unshared.** A child you stop sharing under Einstellungen › Konto und Synchronisierung (Settings › Account and sync) was shared again at the next sync once another family member had changed it. Now it stays unshared: the family's changes still arrive, but this device no longer uploads your changes to that child until you share it again. *(Einstellungen › Konto und Synchronisierung)*
+- **Lost photos come back by themselves.** If a photo or recording of a shared child is missing on this device, the next sync downloads the file from the family account. Before, this only happened after the child was changed again on another device. If a file cannot be loaded at the moment, the sync still uploads your other changes. *(Synchronisierung)*
+- **«Alle Daten löschen» also removes kept copies.** «Alle Daten löschen» (Delete all data) now also removes the kept copies of data files that could not be read at launch. They hold the same child data. *(Einstellungen › Ihre Daten)*
+- **Keyboard in the health booklet.** In the health booklet, «Fertig» (Done) above the keyboard closes the number and phone pads, and swiping the list hides them. *(Einstellungen › Gesundheit › Gesundheitsheft)*
+
 ## Clever Calendar
 
 Guide: [Clever Calendar](clevercalendar/index.md)
@@ -543,7 +568,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.1, App Store: prepare for submission.
 
 ### Mac 1.1 (63)
 
-Uploaded 27.12.2026; on the App Store: not yet, App Store: developer rejected.
+Uploaded 27.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
 No changelog entry for this version yet.
 
