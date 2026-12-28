@@ -52,7 +52,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.2, App Store: waiting for review.
 
 - **New.** Alerts that could not be shown while Clever Calendar was closed (for example events added on another device in the meantime) appear at the next start in one notification, "Missed: …", at most a day back.
 
-### Mac 1.0.3 (130)
+### Mac 1.0.3 (131)
 
 Uploaded 27.12.2026; on the App Store: 1.0.1.
 
