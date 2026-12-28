@@ -2,6 +2,12 @@
 
 Generated from the iPhone app's release notes, also shown under Tools › What's New. Entries describe implemented changes and do not confirm App Store availability. Mac-specific features are documented separately in the Mac workflow.
 
+## 1.4.4 (2026-12-28)
+
+### Improved
+
+- One way to sign out. Sign Out… now asks once and offers a single Sign Out instead of a choice between Time Tracking Tool and the Blum account. It signs you out of your Blum account on this device, and Clever Calendar and Rapid Reminders on this device are signed out too, as the dialog says. Your data stays on this device. (Settings › Account & Sync › Sign Out…)
+
 ## 1.4.3 (2026-12-27)
 
 ### New

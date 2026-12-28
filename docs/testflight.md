@@ -13,7 +13,7 @@ Guide: [Better Baby Book](better-baby-book/index.md)
 
 ### iOS 1.6.2 (48)
 
-Uploaded 27.12.2026; on the App Store: 1.6.1, App Store: waiting for review.
+Uploaded 27.12.2026; on the App Store: 1.6.1, App Store: in review.
 
 #### 1.6.2 (2026-12-27)
 
@@ -26,31 +26,6 @@ Uploaded 27.12.2026; on the App Store: 1.6.1, App Store: waiting for review.
 ## Clever Calendar
 
 Guide: [Clever Calendar](clevercalendar/index.md)
-
-### iOS 1.0.3 (131)
-
-Uploaded 28.12.2026; on the App Store: 1.0.2, App Store: waiting for review.
-
-#### 1.0.3 (in development)
-
-- **New.** Event details list the organiser and the invitees with their answer (accepted, declined, maybe, no answer yet) for events from calendar files, subscriptions and Apple Calendar. Clever Calendar shows them only; it sends no invitations, and a calendar published as a link leaves them out.
-- **Fixed.** When the Blum account asks for the authentication code while you confirm with your password (for example to add a passkey or sign out other devices), the prompt opens again with the code field and keeps your password, instead of showing no field.
-- **Fixed.** When another account signs in on the same device without signing out first, the calendars of the account used before stay as copies on this device and are never uploaded to the new account.
-- **Changed.** Clever Calendar asks for permission to show notifications when there is a first alert to plan, for example right after you save an event with an alert, instead of at the first launch.
-- **Changed.** Sign-in, Create Blum Account and Change Password are left with "Cancel", which asks before it drops what you typed. Confirmation titles are questions ("Sign Out All Other Devices?"), and removing a passkey asks with the same kind of dialog as the other confirmations.
-- **Changed.** The security rows of the Blum account have symbols, empty lists of passkeys and connected assistants say what to do next, and notes about deleted items name the current place of Recently Deleted (Settings › Accounts › Blum Account; Mac: Settings › Account & Sync). On the Mac, Calendars and Reminders and AI Assistants come before Sign Out in the Account & Sync tab.
-
-- **Changed.** Search ignores accents, so "Muller" finds "Müller" and "cafe" finds "Café", as on Android and Windows.
-
-- **Fixed.** An older copy of the calendar data put back on a device (from a backup, for example) no longer brings back events deleted since, and events received just before a sync broke off no longer count as changes made on this device. When changes from two devices meet without knowledge of each other, the newest one stays and Clever Calendar says which version it replaced, also when a deletion meets a change.
-
-- **Fixed.** All-day events keep their dates when you travel to another time zone or when they come from a device in another time zone; before, they could move to the neighbouring day or span two days.
-
-- **Changed.** Search forgives small typos, so "Dentsit" finds "Dentist" and "Zahnarz" finds "Zahnarzttermin", as on Android and Windows.
-
-- **New.** When a calendar file contains events that repeat in a way Clever Calendar does not support (for example several times a day), the import says so before and after importing. Such events are imported as single events on their first date.
-
-- **New.** Alerts that could not be shown while Clever Calendar was closed (for example events added on another device in the meantime) appear at the next start in one notification, "Missed: …", at most a day back.
 
 ### Mac 1.0.3 (131)
 
@@ -161,9 +136,15 @@ Uploaded 28.12.2026; on the App Store: 1.0.1.
 
 Guide: [Cycloputer](cycloputer/index.md)
 
-### iOS 1.6.2 (140)
+### iOS 1.6.3 (141)
 
-Uploaded 27.12.2026; on the App Store: 1.6.1, App Store: waiting for review.
+Uploaded 28.12.2026; on the App Store: 1.6.1.
+
+#### 1.6.3 (2026-12-28)
+
+##### Fixed
+
+- A new route when you are far from it. When you leave the route and stop somewhere away from it, or the position is coarse, as on a train or a funicular, the navigation now notices after a few seconds and calculates a new route. Until then the next turn shows its real distance instead of the last distance along the route.
 
 #### 1.6.2 (2026-12-27)
 
@@ -233,23 +214,6 @@ Uploaded 27.12.2026; on the App Store: not yet.
 ## Pixel Porter
 
 Guide: [Pixel Porter](pixel-porter/index.md)
-
-### iOS 1.2.5 (155)
-
-Uploaded 27.12.2026; on the App Store: 1.2.4, App Store: waiting for review.
-
-#### 1.2.5 (2026-12-27)
-
-##### Improved
-
-- **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index. *(Sync)*
-- **Self-signed certificates are checked.** With Allow Self-Signed Certificates on, Pixel Porter now accepts only a certificate whose fingerprint you checked and trusted with Test Connection, instead of any certificate. Settings from earlier versions keep the certificate the app meets first and refuse any other. *(Server tab)*
-- **Faster start with large libraries.** Pixel Porter now reads its sync records in the background when it starts, so the app opens without waiting for them. Until they are read, the Sync and Deletions tabs show a short loading state instead of zero counts. *(Sync)*
-
-##### Fixed
-
-- **Edits are named as edits.** When a sync sends edited versions of photos that are already on the server, the progress line, the pending count and the messages now call them edits instead of new uploads, for example "3 new photos, 2 edits". *(Sync)*
-- **Sizes stay visible when sorting by size.** If Photos changes a photo while the gallery is sorted by file size, its size stays visible until the new size is known, instead of changing to "…". *(Gallery)*
 
 ### Mac 1.0.6 (37)
 
@@ -377,28 +341,15 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.3 (74)
+### iOS 1.4.4 (75)
 
-Uploaded 28.12.2026; on the App Store: 1.4.2, App Store: waiting for review.
+Uploaded 28.12.2026; on the App Store: 1.4.3.
 
-#### 1.4.3 (2026-12-27)
-
-##### New
-
-- Repeating events in calendar feeds. Repeating events of a calendar feed (daily, weekly, monthly, yearly, also "every last Friday") show every occurrence in the suggestions, not only the first. Skipped and moved occurrences are left out or shown at their new time. (Calendars)
+#### 1.4.4 (2026-12-28)
 
 ##### Improved
 
-- Outlook feeds in every time zone. Calendar feeds from Outlook and Exchange are read in every Windows time zone, not only the common ones. Events whose time zone is still unknown are counted below the calendar instead of being left out without a word. Quick Start and Siri no longer write the English note "Quick Start" into the new entry, and calendar accounts on this iPhone and subscribed calendars are listed under names in your language. (Calendars)
-- German web pages in German. With the app in German, the links to the product page, the privacy policy and Clever Calendar open the German pages. (Settings › About)
-- Restored backups are recognised. When this device's data and its sync history come back together from an older backup, the app now notices it at the next sync. Your edits from the backup no longer overwrite newer changes from your other devices, even with a wrong clock: edits the account already changed since are listed, and you choose which copy to keep. (Settings › Account & Sync)
-- Deleting the account turns the AI connector off. Delete Blum Account… turns the AI connector off first, so the connector server deletes its copy of your account key at once instead of at its next restart. (Settings › Account & Sync › Delete Blum Account…)
-
-##### Fixed
-
-- Passkey errors name the reason. When a passkey request fails, the message says why and names the error code instead of only "Something went wrong". Right after an update, Add Passkey… waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004, and when the password confirmation needs your authentication code, it opens again with the code field. (Settings › Account & Sync › Security › Passkeys)
-- Calendar, Entries and Monthly Overview layout. With large text sizes or in German on a small iPhone, the Calendar buttons and the "Mark as OK" button of overlapping entries move to their own row instead of cutting the words off. In the Monthly Overview, the small bar of a day with entries in several projects stays inside its day. In Settings, the sync status next to Account & Sync is no longer cut off. (Calendar, Entries, Monthly Overview)
-- No empty keyboard after a menu. The invisible helper that makes Shake to Undo work can no longer bring up an empty keyboard when a menu or picker closes. (Whole app)
+- One way to sign out. Sign Out… now asks once and offers a single Sign Out instead of a choice between Time Tracking Tool and the Blum account. It signs you out of your Blum account on this device, and Clever Calendar and Rapid Reminders on this device are signed out too, as the dialog says. Your data stays on this device. (Settings › Account & Sync › Sign Out…)
 
 ### Mac 1.1.1 (66)
 
@@ -412,7 +363,7 @@ Guide: [Vocab Vault](vocab-vault/index.md)
 
 ### iOS 1.1.4 (25)
 
-Uploaded 28.12.2026; on the App Store: 1.1.3, App Store: waiting for review.
+Uploaded 28.12.2026; on the App Store: 1.1.3, App Store: in review.
 
 #### 1.1.4 (2026-12-27)
 
@@ -424,22 +375,3 @@ Uploaded 28.12.2026; on the App Store: 1.1.3, App Store: waiting for review.
 
 - Smoother practice. Your answers are saved together a moment later instead of one by one, so the next card appears without delay, also in a large library. When you leave or close the app, they are saved at once and nothing is lost. (Practice)
 - No empty keyboard after a menu. The invisible helper that makes Shake to Undo work can no longer bring up an empty keyboard when a menu or picker closes. (Whole app)
-
-## We Weight
-
-Guide: [We Weight](weweight/index.md)
-
-### iOS 1.4.1 (21)
-
-Uploaded 27.12.2026; on the App Store: 1.4, App Store: waiting for review.
-
-#### 1.4.1 (2026-12-27)
-
-##### New
-
-- **Copies of unreadable data.** If We Weight ever finds stored data it cannot read, it keeps an unchanged copy. Settings › Your Data › Export Copies of Unreadable Data now hands these copies to the share sheet, so that you can keep them or have them recovered.
-
-##### Improved
-
-- **A question for unusual weights.** When a typed weight or goal target is below 20 kg or above 500 kg, We Weight asks before saving it, so that a missing digit or a weight in pounds does not end up in your history. Save Anyway keeps it.
-- **Warning for public repositories.** Test Repository now says so when the GitHub repository is public, because anyone could then read the uploaded weight history. Make it private on GitHub before uploading.

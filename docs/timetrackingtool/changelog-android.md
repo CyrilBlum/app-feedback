@@ -4,6 +4,7 @@ Changes to the Android and Windows apps of Time Tracking Tool, newest first. The
 
 ## In development (after Android 1.0 (2) and Windows 1.0.0 (6)), 27.12.2026
 
+- Sign Out… asks once and offers a single Sign Out instead of a choice between Time Tracking Tool and the Blum account. It signs you out of your Blum account on this device; on Windows, Clever Calendar and Rapid Reminders on this PC are signed out too, as the dialog says. Your data stays on this device.
 - Restored backups are recognised: when the app's data comes back from an older copy (for example a restored backup of the phone or PC), the app notices it, takes nothing from that copy for newer and loads everything from your account again.
 - Delete Blum Account… turns the AI connector off first (after the password check, before the Time Tracking Tool data go), so the connector server deletes its copy of the account key at once. Only with the server key this device confirmed earlier.
 - Calendar subscriptions from Outlook and Exchange show their events at the right time in every time zone these services use; events with a time zone the app does not know are counted under the calendar instead of vanishing.
