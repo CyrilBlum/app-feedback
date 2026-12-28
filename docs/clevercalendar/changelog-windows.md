@@ -2,7 +2,11 @@
 
 Changes to the Windows app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.0 (8, in development)
+## 1.0 (9, in development)
+
+- Changed: Connections to the server now use the post-quantum hybrid key exchange X25519MLKEM768, because the app runs on Java 25. It is designed to keep recorded traffic private even against future quantum computers.
+
+## 1.0 (8)
 
 - Changed: Sign Out… asks with one "Sign Out" instead of always removing the account calendars. It signs you out of the Blum account on this computer, so the other Blum apps on it are signed out too, and keeps the calendars as copies; "Remove Account Calendars From This Device" removes them. If the Blum account asks for it, you confirm with your password.
 - Fixed: a calendar published as a link no longer shows the organiser and invitees of its events (names and e-mail addresses of other people from calendar files), because anyone with the link can read it. Exporting a calendar as a file keeps them.

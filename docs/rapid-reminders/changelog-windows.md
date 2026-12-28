@@ -2,7 +2,7 @@
 
 Changes to the Windows app of Rapid Reminders, newest first, the same list as What's New in the app. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.1 (27.12.2026)
+## 1.1 (28.12.2026)
 
 ### New
 
@@ -14,6 +14,7 @@ Changes to the Windows app of Rapid Reminders, newest first, the same list as Wh
 
 ### Improved
 
+- **Post-quantum protected connections.** The app now runs on Java 25, whose connections to the server use the hybrid key exchange X25519MLKEM768. It is designed to keep recorded traffic private even against future quantum computers.
 - **One way to sign out.** Sign Out… asks only once and signs out of the Blum account on this PC. The choice between Rapid Reminders and the Blum account is gone; the other Blum apps on this PC are signed out too, and your lists stay here.
 - **Encryption keeps going.** Turning encryption on for lists continues when you leave its page.
 - **Smoother with many reminders.** Changes are saved in the background, so editing stays smooth with thousands of reminders. Exiting the app saves everything still waiting.
