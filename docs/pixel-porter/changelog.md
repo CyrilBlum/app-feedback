@@ -2,6 +2,12 @@
 
 All changes to Pixel Porter, newest first. The same list is in the app under Settings › Feedback and Development › What's New (Mac: Help › What's New in Pixel Porter).
 
+## 1.2.6 (2026-12-28)
+
+### Improved
+
+- **Activity log in your language.** Settings › Activity Audit Log now shows each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written. *(Settings)*
+
 ## 1.2.5 (2026-12-27)
 
 ### Improved
