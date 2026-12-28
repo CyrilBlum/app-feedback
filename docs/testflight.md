@@ -11,7 +11,7 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.4 (134)
+### iOS 1.0.4 (135)
 
 Uploaded 28.12.2026; on the App Store: 1.0.3.
 
@@ -344,8 +344,8 @@ Uploaded 28.12.2026; on the App Store: 1.4.3.
 
 - One way to sign out. Sign Out… now asks once and offers a single Sign Out instead of a choice between Time Tracking Tool and the Blum account. It signs you out of your Blum account on this device, and Clever Calendar and Rapid Reminders on this device are signed out too, as the dialog says. Your data stays on this device. (Settings › Account & Sync › Sign Out…)
 
-### Mac 1.1.1 (66)
+### Mac 1.1.1 (67)
 
-Uploaded 27.12.2026; on the App Store: not yet.
+Uploaded 28.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.

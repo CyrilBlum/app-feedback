@@ -2,7 +2,12 @@
 
 Changes to the Android app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.1 (10, in development)
+## 1.1 (12, in development)
+
+- Changed: Sign Out… asks with one "Sign Out", which keeps the account calendars on the phone as copies, or "Remove Account Calendars From This Device", as on iPhone and Mac. There is no choice between Clever Calendar and the Blum account.
+- Fixed: a calendar published as a link no longer shows the organiser and invitees of its events (names and e-mail addresses of other people from calendar files), because anyone with the link can read it. Exporting a calendar as a file keeps them.
+
+## 1.1 (10)
 
 - New: search forgives a typo: "Zahnartz" finds "Zahnarzt", "Meting" finds "Meeting". Words of up to three letters must still be spelt exactly.
 - New: all-day events keep their dates when you travel to another time zone or an event comes from a device in another zone, as on iPhone and Mac.
