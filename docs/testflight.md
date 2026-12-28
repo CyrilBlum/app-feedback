@@ -178,7 +178,7 @@ Guide: [Muscle Monitor](moremuscle/index.md)
 
 ### iOS 1.0.5 (33)
 
-Uploaded 27.12.2026; on the App Store: 1.0.4.
+Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: waiting for review.
 
 #### 1.0.5
 
@@ -317,7 +317,7 @@ Guide: [Rapid Reminders](rapid-reminders/index.md)
 
 ### iOS 1.5.1 (64)
 
-Uploaded 28.12.2026; on the App Store: 1.5.
+Uploaded 28.12.2026; on the App Store: 1.5, App Store: waiting for review.
 
 #### 1.5.1 (2026-12-27)
 
