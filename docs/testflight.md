@@ -350,6 +350,10 @@ Uploaded 28.12.2026; on the App Store: 1.4.3.
 
 - One way to sign out. Sign Out… now asks once and offers a single Sign Out instead of a choice between Time Tracking Tool and the Blum account. It signs you out of your Blum account on this device, and Clever Calendar and Rapid Reminders on this device are signed out too, as the dialog says. Your data stays on this device. (Settings › Account & Sync › Sign Out…)
 
+##### Fixed
+
+- Passkeys from other password managers. Add Passkey… asks your password manager once more right after the passkey is created (except iCloud Keychain), so a passkey saved in Proton Pass or another password manager unlocks your data when it signs you in, also in Clever Calendar and Rapid Reminders. (Settings › Account & Sync › Security › Passkeys)
+
 ### Mac 1.1.1 (67)
 
 Uploaded 28.12.2026; on the App Store: not yet.

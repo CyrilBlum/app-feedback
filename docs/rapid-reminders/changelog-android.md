@@ -12,6 +12,10 @@ Changes to the Android app of Rapid Reminders, newest first, the same list as Wh
 
 - **One way to sign out.** Sign Out… asks only once and signs out of the Blum account on this phone. The choice between Rapid Reminders and the Blum account is gone; your lists stay here.
 
+### Fixed
+
+- **Passkeys from other password managers.** Add Passkey now asks the password manager once more right away, so a passkey from another password manager signs you in without your password. When a passkey sign-in still needs your password once, the app says afterwards whether the passkey was set up again.
+
 ## 1.3.2 (28.12.2026)
 
 ### New
