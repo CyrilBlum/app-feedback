@@ -2,6 +2,13 @@
 
 The same changes are listed in Settings › Feedback and Development › What's New (up to version 1.0.2: More › What's New). These entries describe the current implementation and do not confirm App Store availability.
 
+## 1.0.6
+
+### Improved
+
+- **Partner exercises in 3D.** The partner exercises and partner stretches show the partner in the 3D demonstrations, holding the ankles, pressing a knee or the upper back, or holding the towel.
+- **Cables and bands around the body.** Cables and bands in the 3D demonstrations run around the body instead of through it.
+
 ## 1.0.5
 
 ### New

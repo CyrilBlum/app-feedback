@@ -13,7 +13,7 @@ Guide: [Clever Calendar](clevercalendar/index.md)
 
 ### iOS 1.0.4 (135)
 
-Uploaded 28.12.2026; on the App Store: 1.0.3.
+Uploaded 28.12.2026; on the App Store: 1.0.3, App Store: prepare for submission.
 
 #### 1.0.4 (in development)
 
@@ -138,7 +138,7 @@ Guide: [Cycloputer](cycloputer/index.md)
 
 ### iOS 1.6.3 (141)
 
-Uploaded 28.12.2026; on the App Store: 1.6.2.
+Uploaded 28.12.2026; on the App Store: 1.6.2, App Store: prepare for submission.
 
 #### 1.6.3 (2026-12-28)
 
@@ -150,9 +150,16 @@ Uploaded 28.12.2026; on the App Store: 1.6.2.
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.5 (33)
+### iOS 1.0.6 (34)
 
-Uploaded 27.12.2026; on the App Store: 1.0.4, App Store: waiting for review.
+Uploaded 28.12.2026; on the App Store: 1.0.4.
+
+#### 1.0.6
+
+##### Improved
+
+- **Partner exercises in 3D.** The partner exercises and partner stretches show the partner in the 3D demonstrations, holding the ankles, pressing a knee or the upper back, or holding the towel.
+- **Cables and bands around the body.** Cables and bands in the 3D demonstrations run around the body instead of through it.
 
 #### 1.0.5
 
@@ -297,7 +304,7 @@ Uploaded 28.12.2026; on the App Store: 1.5, App Store: waiting for review.
 - **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
 - **Passkeys from other password managers.** Add Passkey now asks the password manager once more right away (not for iCloud Keychain), so a passkey from another password manager, for example Proton Pass, signs you in without your password. When a passkey sign-in still needs your password once, the app says afterwards whether the passkey was set up again.
 
-### Mac 1.5.1 (46)
+### Mac 1.5.1 (48)
 
 Uploaded 28.12.2026; on the App Store: not yet.
 
@@ -340,9 +347,9 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.4 (75)
+### iOS 1.4.4 (76)
 
-Uploaded 28.12.2026; on the App Store: 1.4.3.
+Uploaded 28.12.2026; on the App Store: 1.4.3, App Store: prepare for submission.
 
 #### 1.4.4 (2026-12-28)
 
@@ -354,7 +361,7 @@ Uploaded 28.12.2026; on the App Store: 1.4.3.
 
 - Passkeys from other password managers. Add Passkey… asks your password manager once more right after the passkey is created (except iCloud Keychain), so a passkey saved in Proton Pass or another password manager unlocks your data when it signs you in, also in Clever Calendar and Rapid Reminders. (Settings › Account & Sync › Security › Passkeys)
 
-### Mac 1.1.1 (67)
+### Mac 1.1.1 (68)
 
 Uploaded 28.12.2026; on the App Store: not yet.
 

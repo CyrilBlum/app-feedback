@@ -4,6 +4,8 @@ Changes to the Android app of Muscle Monitor, newest first. The entries describe
 
 ## 1.1 (in development)
 
+- Changed: The 18 partner exercises and partner stretches show the partner in the 3D demonstrations, for example holding the ankles, pressing a knee or the upper back, or holding the towel, instead of leaving the partner out or hinting at it with grey shapes (as iPhone 1.0.6 (34)).
+- Changed: Cables and bands in the 3D demonstrations run around the body instead of through it, for example in band good mornings, front cable raises and rope crunches (as iPhone 1.0.6 (34)).
 - Changed: The previous values in a running workout appear faster with a long training history.
 - New: Progress and goals in the Overview. A Progress card shows how many exercises went up, stayed level or went down in the last 8 weeks; the Progress screen explains each exercise and muscle group with its trend, reps in reserve, strength relative to body weight and best values, for 4, 8 or 12 weeks. Goals (body weight, estimated 1RM, a weight for reps, workouts per week) show where you stand against a straight line to the target date. The figures describe what you logged and are no advice.
 - Changed: Kettlebells in the 3D demonstrations rest on the back of the forearm in the rack and overhead, as in cleans, presses, jerks, snatches, front squats, floor presses and windmills, instead of hanging straight down from the fist. In the figure 8, the pass between the legs and the lunge pass through, the bell now goes from one hand to the other and the movement continues on the other side. The halos show the bell upside down and the plyo push-ups a bell standing on the floor.
