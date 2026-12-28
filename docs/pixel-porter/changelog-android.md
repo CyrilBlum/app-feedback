@@ -4,6 +4,7 @@ Changes to the Android and Windows apps of Pixel Porter, newest first. The entri
 
 ## 1.0 (in development)
 
+- Changed (28.12.2026, Android 1.0 (6), Windows 1.0.8): Recent Activity (Windows) and the activity log show their entries, categories and levels in the app's language, for example "Synchronisation abgeschlossen. Hochgeladen: 42, …" instead of "Synchronization pass finished. Uploaded: 42, …"; file names and error texts stay as logged, exported logs stay English.
 - Changed (28.12.2026, Android 1.0 (5), Windows 1.0.7): the sync records are read in the background at launch, so the app opens without waiting for them; until they are read, Sync, Deletions and Server History show "Loading Sync Records" instead of zero counts, and syncs and server actions wait for the records, as on iPhone 1.2.5 (155) and Mac 1.0.6 (37).
 - Fixed (27.12.2026, Windows 1.0.6): a main window remembered from a larger screen or a smaller display scaling now opens inside the screen instead of hanging over its edge.
 - Changed (27.12.2026, Android 1.0 (4), Windows 1.0.6): with "Allow Self-Signed Certificates" on, a certificate the system does not trust is accepted only after you check its SHA-256 fingerprint and trust it in Test Connection, not any certificate; settings from earlier versions keep the certificate the app meets first and refuse any other, as on iPhone 1.2.5 (153) and Mac 1.0.6 (35).
