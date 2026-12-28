@@ -2,6 +2,12 @@
 
 The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.5: About › App Guide › What's New). Entries describe the app version shown; availability depends on the build installed.
 
+## 1.6.3 (2026-12-28)
+
+### Fixed
+
+- A new route when you are far from it. When you leave the route and stop somewhere away from it, or the position is coarse, as on a train or a funicular, the navigation now notices after a few seconds and calculates a new route. Until then the next turn shows its real distance instead of the last distance along the route.
+
 ## 1.6.2 (2026-12-27)
 
 ### Fixed

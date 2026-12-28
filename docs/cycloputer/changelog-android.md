@@ -4,6 +4,7 @@ Changes to the Android app of Cycloputer, newest first. The entries describe imp
 
 ## 1.0 (in development)
 
+- Fixed: While you are away from the route, the next turn shows at least its straight-line distance instead of the last distance along the route (like iPhone 1.6.3 (141)).
 - Fixed: The mountain panorama no longer runs out of memory on phones that give apps little memory (48 MB, for example Android 10 devices): the terrain is kept in half the memory, the previous terrain is released before a new one loads, and if memory still runs short the panorama says so and suggests a shorter range instead of closing the app.
 - Fixed: When the map follows your position and you move it away with your finger, following stops, also during navigation; tap the location button to follow again. Zooming at your position in navigation keeps following (like iPhone 1.6.2 (140)).
 - Fixed: More realistic travel times. Car routes use the travel time of the route calculation, which knows speed limits, road types and traffic lights, instead of a fixed speed. The pace learnt from your rides no longer counts a break with a jumping GPS position, or the minutes before the start and after the end, as stops at traffic lights, and adds at most twice the usual stop time (like iPhone 1.6.2 (140)).
