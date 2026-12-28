@@ -2,6 +2,16 @@
 
 Changes to the Android app of Rapid Reminders, newest first, the same list as What's New in the app. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
+## 1.3.3 (28.12.2026)
+
+### New
+
+- **Alerts in every reminder's details.** Alerts are in every reminder's details, also without a due date: adding an alert then sets the due date to the next full hour. Add Alert › Custom… sets any time before, for example 3 hours 20 minutes, or for all-day reminders days or weeks before at a time of your choice.
+
+### Improved
+
+- **One way to sign out.** Sign Out… asks only once and signs out of the Blum account on this phone. The choice between Rapid Reminders and the Blum account is gone; your lists stay here.
+
 ## 1.3.2 (28.12.2026)
 
 ### New

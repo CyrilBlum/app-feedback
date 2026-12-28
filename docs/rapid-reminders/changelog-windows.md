@@ -10,9 +10,11 @@ Changes to the Windows app of Rapid Reminders, newest first, the same list as Wh
 - **Undo and redo with Ctrl+Z and Ctrl+Y.** Ctrl+Z undoes the last change (adding, editing, completing, deleting, moving or flagging a reminder, editing a list), Ctrl+Y or Ctrl+Shift+Z redoes it; the Edit menu names the step. A reminder changed on another device in the meantime stays as it is.
 - **Alerts for This List.** Each list's menu has Alerts for This List. Lists someone else shares with you no longer notify for every reminder a member adds; turn it on for the lists you want notifications from. Your own lists notify as before.
 - **More ways back into the Blum account.** Forgot Password? now also offers Reset with a Code on This Device when this device is still signed in, also under Change Password, and explains what I Have Neither means. Lost your authenticator app? The sign-in's code field links to the steps that turn two-factor authentication off after 7 days with your recovery key.
+- **Alerts in every reminder's details.** The inspector of every reminder has the section Alerts, also without a due date: adding an alert then sets the due date to the next full hour. Add Alert › Custom… sets any time before, for example 3 hours 20 minutes, or for all-day reminders days or weeks before at a time of your choice.
 
 ### Improved
 
+- **One way to sign out.** Sign Out… asks only once and signs out of the Blum account on this PC. The choice between Rapid Reminders and the Blum account is gone; the other Blum apps on this PC are signed out too, and your lists stay here.
 - **Encryption keeps going.** Turning encryption on for lists continues when you leave its page.
 - **Smoother with many reminders.** Changes are saved in the background, so editing stays smooth with thousands of reminders. Exiting the app saves everything still waiting.
 - **Confirm Rapid Reminders on a new device.** After a reset of the Blum account key, a device that is not signed in to Rapid Reminders can confirm it too: with the recovery key or a code sent by e-mail to the Rapid Reminders address. The device is signed in afterwards.

@@ -21,7 +21,7 @@ Uploaded 28.12.2026; on the App Store: 1.0.3.
 - **Fixed.** A passkey from a password manager other than iCloud Keychain (for example Proton Pass) could ask for the password at its first sign-in ("This passkey answered differently than when it was set up"), because the password manager gave another key when the passkey was added than at sign-in. Add Passkey now asks the password manager once more right away. After such a password sign-in, Clever Calendar now says whether the passkey was set up again.
 - **Fixed.** When a passkey request comes in the first minutes after an install or update, while the Mac or iPhone is still checking the app's connection with cblum.ch, Clever Calendar says so and asks you to try again in a minute, instead of "(Error -3)".
 
-### Mac 1.0.4 (134)
+### Mac 1.0.4 (135)
 
 Uploaded 28.12.2026; on the App Store: 1.0.1.
 
@@ -272,7 +272,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.1 (64)
+### iOS 1.5.1 (66)
 
 Uploaded 28.12.2026; on the App Store: 1.5, App Store: waiting for review.
 
@@ -282,19 +282,22 @@ Uploaded 28.12.2026; on the App Store: 1.5, App Store: waiting for review.
 
 - **Alerts for This List.** Each list's menu has Alerts for This List. Lists someone else shares with you no longer alert for every reminder a member adds; turn it on for the lists you want alerts from. Your own lists alert as before.
 - **More ways back into the Blum account.** Forgot Password? now also offers Reset with a Code on This Device when this device is still signed in, also from Change Password, and explains what I Have Neither means. Lost your authenticator app? The sign-in's code field links to the steps that turn two-factor authentication off after 7 days with your recovery key.
+- **Alerts in every reminder.** The details of every reminder show Alerts, also without a due date: adding an alert then sets the due date to the next full hour. Add Alert › Custom… sets any time before, such as 3 hours 20 minutes, or for all-day reminders a number of days or weeks before at a time you choose. A reminder can have no alert, one or up to ten.
 
 ##### Improved
 
 - **Empty smart lists.** Today, Scheduled, All and Flagged offer New Reminder when they are empty.
 - **Very large text.** At the largest text sizes, New List and New Reminder no longer show cut titles and placeholders.
+- **One way to sign out.** Sign Out… asks only once and signs out of the Blum account on this device. The choice between Rapid Reminders and the Blum account is gone; the other Blum apps on this device are signed out too, and your lists stay here.
 
 ##### Fixed
 
 - **Undone deletions.** A reminder, section or list whose deletion you undo leaves Recently Deleted, and an undone reminder no longer reopens a completed one of the same name.
 - **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code. Right after an update, Add Passkey waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004.
 - **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
+- **Passkeys from other password managers.** Add Passkey now asks the password manager once more right away (not for iCloud Keychain), so a passkey from another password manager, for example Proton Pass, signs you in without your password. When a passkey sign-in still needs your password once, the app says afterwards whether the passkey was set up again.
 
-### Mac 1.5.1 (45)
+### Mac 1.5.1 (46)
 
 Uploaded 28.12.2026; on the App Store: not yet.
 
@@ -304,17 +307,20 @@ Uploaded 28.12.2026; on the App Store: not yet.
 
 - **Alerts for This List.** Each list's menu has Alerts for This List. Lists someone else shares with you no longer alert for every reminder a member adds; turn it on for the lists you want alerts from. Your own lists alert as before.
 - **More ways back into the Blum account.** Forgot Password? now also offers Reset with a Code on This Device when this device is still signed in, also from Change Password, and explains what I Have Neither means. Lost your authenticator app? The sign-in's code field links to the steps that turn two-factor authentication off after 7 days with your recovery key.
+- **Alerts in every reminder.** The details of every reminder show Alerts, also without a due date: adding an alert then sets the due date to the next full hour. Add Alert › Custom… sets any time before, such as 3 hours 20 minutes, or for all-day reminders a number of days or weeks before at a time you choose. A reminder can have no alert, one or up to ten.
 
 ##### Improved
 
 - **Empty smart lists.** Today, Scheduled, All and Flagged offer New Reminder when they are empty.
 - **Very large text.** At the largest text sizes, New List and New Reminder no longer show cut titles and placeholders.
+- **One way to sign out.** Sign Out… asks only once and signs out of the Blum account on this device. The choice between Rapid Reminders and the Blum account is gone; the other Blum apps on this device are signed out too, and your lists stay here.
 
 ##### Fixed
 
 - **Undone deletions.** A reminder, section or list whose deletion you undo leaves Recently Deleted, and an undone reminder no longer reopens a completed one of the same name.
 - **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code. Right after an update, Add Passkey waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004.
 - **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
+- **Passkeys from other password managers.** Add Passkey now asks the password manager once more right away (not for iCloud Keychain), so a passkey from another password manager, for example Proton Pass, signs you in without your password. When a passkey sign-in still needs your password once, the app says afterwards whether the passkey was set up again.
 
 ## Screen Snip Studio
 
