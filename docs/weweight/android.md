@@ -1,7 +1,7 @@
 # We Weight for Android
 
-!!! note "Not in a store yet"
-    We Weight for Android is in development. It is not available in Google Play or any other store, and there is no download. This page describes the current test version 1.1, which has the functions of the iPhone app 1.3.2.
+!!! note "Download instead of a store"
+    We Weight for Android is not available in Google Play or any other store. Version 1.3.1 is offered free as a direct download (APK) on the [product page](https://cblum.ch/en/projects/weweight/#android), with its SHA-256 checksum. When you open the file, Android asks whether your browser or files app may install apps; allow it for this installation and turn it off again afterwards under **Settings › Apps › Special app access › Install unknown apps**. The app does not check for updates: install a new version over the old one, your data is kept.
 
 The Android app has the same screens, functions and CSV files as the iPhone app, so the rest of this guide applies to it as well. Nothing syncs between the two apps. Goal CSV files and repository exports work with both. This page lists where the Android app differs.
 
