@@ -1,13 +1,13 @@
 # Windows app
 
-Pixel Porter for Windows copies photos and videos from folders on your PC to your own WebDAV server. The gallery, review, comparison, Server Bin, Free Up Space and restores work as in the Mac app. It is in development and not yet offered for download. This page describes the current build; when the download is available, the [product page](https://cblum.ch/en/projects/pixelporter/) links it.
+Pixel Porter for Windows copies photos and videos from folders on your PC to your own WebDAV server. The gallery, review, comparison, Server Bin, Free Up Space and restores work as in the Mac app. It is offered free as a direct download on the [product page](https://cblum.ch/en/projects/pixelporter/#windows), not in the Microsoft Store. This page describes version 1.0.7.
 
 !!! warning "Not an independent backup"
     The Windows app mirrors folders to your server and can move files on the PC to the Recycle Bin. Keep a second, restorable copy that Pixel Porter does not manage, for example on an external drive. Use at your own risk.
 
 ## Installing
 
-There will be two installers: one for PCs with an x64 processor (most PCs) and one for PCs with an ARM64 processor, such as Snapdragon. Windows shows which one you have under **Settings › System › About**, at "System type".
+There are two installers: one for PCs with an x64 processor (most PCs) and one for PCs with an ARM64 processor, such as Snapdragon. Windows shows which one you have under **Settings › System › About**, at "System type".
 
 The installer is not signed with a code signing certificate, so your browser may warn when you download it, and Windows SmartScreen shows "Windows protected your PC" when you open it. Check the checksum first: open PowerShell in your Downloads folder and enter
 
