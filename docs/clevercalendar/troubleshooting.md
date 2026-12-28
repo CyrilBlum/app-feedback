@@ -3,7 +3,7 @@
 ## Alerts do not arrive
 
 - Allow notifications for Clever Calendar in the system settings. The app schedules alerts only while notifications are allowed and sets them once you allow them.
-- Open the app now and then. Alerts are planned for the next 45 days each time it is opened; an app left closed for weeks has no alerts beyond that.
+- Open the app now and then. Alerts are planned for the next 45 days each time it is opened; an app left closed for weeks has no alerts beyond that. From version 1.0.3, alerts missed while the app was closed come at the next start in one notification, "Missed: …", at most a day back.
 - Check that the event has an alert and that **Settings › New Events** has the default alerts you expect. Imported Apple Calendar events do not take over Apple's default alerts.
 
 ## An event or change is missing on another device

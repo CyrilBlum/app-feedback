@@ -5,7 +5,7 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.3 (in development)
 
-- **New.** Event details list the organiser and the invitees with their answer (accepted, declined, maybe, no answer yet) for events from calendar files, subscriptions and Apple Calendar. Clever Calendar shows them only; it sends no invitations.
+- **New.** Event details list the organiser and the invitees with their answer (accepted, declined, maybe, no answer yet) for events from calendar files, subscriptions and Apple Calendar. Clever Calendar shows them only; it sends no invitations, and a calendar published as a link leaves them out.
 - **Fixed.** When the Blum account asks for the authentication code while you confirm with your password (for example to add a passkey or sign out other devices), the prompt opens again with the code field and keeps your password, instead of showing no field.
 - **Fixed.** When another account signs in on the same device without signing out first, the calendars of the account used before stay as copies on this device and are never uploaded to the new account.
 - **Changed.** Clever Calendar asks for permission to show notifications when there is a first alert to plan, for example right after you save an event with an alert, instead of at the first launch.
@@ -24,7 +24,7 @@ These entries describe the current implementation and do not confirm App Store a
 
 - **New.** Alerts that could not be shown while Clever Calendar was closed (for example events added on another device in the meantime) appear at the next start in one notification, "Missed: …", at most a day back.
 
-## 1.0.2 (in review)
+## 1.0.2
 
 - **Fixed (Mac).** "Add Passkey…" waits until the password confirmation has closed before it opens the passkey request, which could otherwise fail at once. When a passkey request fails, the message says why and names the error code.
 - **Fixed.** Results and errors of actions inside Settings, the calendar list and a calendar's settings (for example "Link copied.", restoring from Recently Deleted or an AI connector error) now appear right there, not only after the sheet is closed.

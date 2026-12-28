@@ -74,7 +74,7 @@ In the share list, each person's entry shows their **safety code** once their ke
 
 ## Publish a read-only link
 
-**Publish Read-Only Link…** in a calendar's settings creates a webcal address that any calendar app can subscribe to. **Copy Link** and **Share Link** pass it on, **Stop Publishing** ends it. A published calendar is not end-to-end encrypted: the server keeps a readable copy, and anyone with the link can read it.
+**Publish Read-Only Link…** in a calendar's settings creates a webcal address that any calendar app can subscribe to. **Copy Link** and **Share Link** pass it on, **Stop Publishing** ends it. A published calendar is not end-to-end encrypted: the server keeps a readable copy, and anyone with the link can read it. From version 1.0.3 the published copy leaves out organisers and invitees; an exported .ics file keeps them.
 
 ## Subscriptions
 
