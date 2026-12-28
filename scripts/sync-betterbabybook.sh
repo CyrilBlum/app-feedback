@@ -35,3 +35,6 @@ for release in releases:
 destination.write_text("\n".join(out), encoding="utf-8")
 print("Updated docs/better-baby-book/changelog.md")
 PY
+# Android port: the English entries of its docs/CHANGELOG.md (the German copies below each entry are left out).
+android=${BETTERBABYBOOK_ANDROID_ROOT:-"$here/../../Android Apps/BestBabyBook"}
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG.md" "$here/docs/better-baby-book/changelog-android.md" --title "Android changelog" --intro "Changes to the Android app of Better Baby Book, newest first. The app's texts are German; the entries are given here in English. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."

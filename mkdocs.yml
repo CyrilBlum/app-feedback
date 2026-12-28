@@ -44,6 +44,7 @@ nav:
       - Family sync: better-baby-book/family-sync.md
       - Backup and deletion: better-baby-book/backup-and-deletion.md
       - Changelog: better-baby-book/changelog.md
+      - Android changelog: better-baby-book/changelog-android.md
       - Feedback and development: better-baby-book/feedback.md
   - Clever Calendar:
       - Overview: clevercalendar/index.md
@@ -92,6 +93,8 @@ nav:
       - Windows app: rapid-reminders/windows.md
       - Sync, sharing and data: rapid-reminders/sync-and-data.md
       - Changelog: rapid-reminders/changelog.md
+      - Android changelog: rapid-reminders/changelog-android.md
+      - Windows changelog: rapid-reminders/changelog-windows.md
       - Feedback and development: rapid-reminders/feedback.md
 
   - Screen Snip Studio:

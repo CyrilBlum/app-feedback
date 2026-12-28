@@ -32,8 +32,8 @@ The environment variables override each app's default sibling checkout path.
 Apps with an Android or Windows port (`~/Android Apps/<App>`) also get `changelog-android.md` (Clever Calendar also
 `changelog-windows.md`) from the port's `docs/CHANGELOG*.md`, through `scripts/render-port-changelog.py`: it drops
 German copies, test notes and parentheses with internal references, and refuses to write when something internal is left
-(override the checkout with `<APP>_ANDROID_ROOT`). Better Baby Book (German source) and Rapid Reminders (no
-`docs/CHANGELOG.md` in its Android repo) have no such page yet.
+(override the checkout with `<APP>_ANDROID_ROOT`). Better Baby Book's source has English entries with the German text
+below each. Rapid Reminders renders `changelog-android.md` and `changelog-windows.md` from the in-app `VersionLog.json` files.
 The docs site is
 TestFlight builds: `scripts/sync-testflight.sh` writes `docs/testflight.md` from the app status
 collector's `status.json` (`APP_STATUS_JSON`) and the synced changelogs: per app the newest TestFlight
