@@ -178,7 +178,7 @@ Guide: [Muscle Monitor](moremuscle/index.md)
 
 ### iOS 1.0.5 (33)
 
-Uploaded 27.12.2026; on the App Store: 1.0.3.
+Uploaded 27.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5
 
@@ -195,52 +195,6 @@ Uploaded 27.12.2026; on the App Store: 1.0.3.
 ##### Fixed
 
 - **Delete All Data.** Delete All Data also removes your goals.
-
-#### 1.0.4
-
-##### New
-
-- **How clean was it?.** Below the sets of each exercise, a slider from 1 to 10 records how clean you did it.
-- **How you feel that day.** After a workout, sliders record how you feel that day: feeling, motivation, tiredness and muscle soreness. You can rate how clean each exercise was there too, and change everything later under Edit Workout. All ratings are optional, appear in the workout history and are part of the CSV export.
-- **A small celebration.** Finishing a workout ends with a small celebration: your new achievements, such as personal records, milestones, weeks in a row and most volume, and the key figures of the workout.
-- **Kilograms or pounds per exercise.** Tap the unit above the weights in a workout and choose where it applies: only this exercise (kept for all future workouts), all exercises with the same equipment, for example all cable exercises, or all exercises of the workout. Settings › Weight Units by Exercise shows and changes the units of equipment and exercises. Logged weights stay the same; totals and body weight use the general unit.
-- **Shake to undo.** Shake your iPhone to undo the last change: a deleted, added or edited workout, a program, gym, measurement or own exercise. The iPhone asks before it undoes, and shaking again offers Redo. Only what that step changed goes back. In a running workout, shaking does nothing, so carrying the iPhone never asks; there a removed set or exercise shows an Undo button for a few seconds.
-- **Delete several at once.** Workout History in + and the program library have Select: choose several workouts or programs and delete them with one question.
-- **Achievements in the history.** A finished workout opened later from the history shows the achievements it earned, as right after the workout.
-- **Open program files from Files and Mail.** A CSV or Excel program file opens in Muscle Monitor from Files, Mail or the share sheet and goes straight to the program import.
-- **Hide in the app switcher.** Settings › Privacy › Hide in App Switcher covers your workouts and body data in the app switcher and while the app is in the background. It applies to this iPhone only and is off unless you turn it on.
-- **Unsaved changes are kept.** If the iPhone ends the app while you edit a program, an own exercise or a finished workout, your changes are there again the next time you open that editor, with a button to discard them.
-- **Lateral raises and Y raises.** Twelve new exercises with 3D demonstrations: cable lateral raises with one or both arms, in front of or behind the body, leaning away or with the pulley at hip height, bent-over raises, rear delt flies, front raises, and Y raises with cables or dumbbells.
-
-##### Improved
-
-- **Cleaner curls in 3D.** In the reverse barbell curl and 30 other curls only the forearms move. Wrist curls and wrist extensions over a bench show the knees on the floor and the forearms flat on the bench.
-- **The grip in 3D.** The 3D demonstrations show the grip. Hands with palm and thumb turn over, under or neutral as the exercise asks, wrists bend in wrist curls and wrist circles, and twisting crunches turn along the spine.
-
-##### Fixed
-
-- **Unit change while typing.** Changing the unit while typing a weight converts the number instead of reading it in the new unit.
-- **Plus and minus in the keypad.** Plus and minus no longer clear a weight with decimals where the region uses a decimal comma.
-- **Note of an exercise.** The note of an exercise no longer shows a white block on its sheet, and the keyboard is ready at once.
-- **Repeat from the workout history.** + › Workout History › Repeat this workout now opens the new workout. Before, it started hidden behind the sheet, without the bar at the bottom.
-- **Workout bar.** A tap anywhere on the bar of a minimised workout opens it again, also in the empty middle.
-- **Apple Watch widget.** On the Apple Watch, the widget is no longer cut off at the top and bottom. It shows as many lines as fit: exercise, set, time and rest on the watch face, plus the progress bar in the Smart Stack. The running workout in the Smart Stack fits small watches too.
-- **Lost or damaged data file.** If the data file on the iPhone is missing, damaged or older than the last sync, the app loads your records from your account again. Before, the next sync could delete up to 20 of them there. If the iPhone is still locked after a restart, the app now waits and opens your data once it can be read.
-- **Gyms on several iPhones.** A gym you change or delete on one iPhone is no longer replaced by the older version of another iPhone.
-- **New Program and New Workout.** + › New Program and + › New Workout now open the program builder and the workout editor. Before, they only switched to the Training tab.
-- **Damaged import files.** A damaged or manipulated spreadsheet no longer closes the app during an import.
-- **Very large numbers.** A very large number typed as weight or reps no longer closes the app. It is not taken.
-- **Rest timer.** The rest keeps its length when the clock of the iPhone is changed.
-- **A new day.** Overview and Training move to the new day at midnight, also when the app stays open. On the Apple Watch, the number of workouts this week starts again with a new week.
-- **Body weight in a workout.** Opening and saving the body weight share of an exercise no longer adds a rounded weigh-in.
-- **Recovery key.** After creating an account, the recovery key stays on screen until you have saved it. A copied key stays on this iPhone and leaves the clipboard after two minutes.
-- **Easier to read and hear.** Orange and teal text is easier to read on a light background. VoiceOver says which set a field and a check mark belong to, and counts of one are worded correctly.
-- **Start of the week.** Week Starts On in Settings also applies to the week counts, streaks, calendars and weekly charts of the Overview, to the summary after a workout and to the Apple Watch.
-- **Rest time on one line.** The rest time stays on one line in the program editor and, on smaller iPhones, in a running workout.
-- **Bars on the Overview.** The small bar charts on the Overview show their bars, and the sets per muscle cover the same seven days as the bars.
-- **Very large text.** With very large text, the cards of the Overview stand below each other instead of cutting off titles and values, and workout days, filter buttons, titles and the keypad of a running workout are no longer cut off.
-- **Reset in Account.** In Settings › Account, the third choice is now called Reset and is no longer cut off on smaller iPhones.
-- **Workout time and a changed clock.** The duration of a running workout stays right when the clock of the iPhone is changed.
 
 ## Nifty Notes
 
@@ -363,13 +317,14 @@ Guide: [Rapid Reminders](rapid-reminders/index.md)
 
 ### iOS 1.5.1 (63)
 
-Uploaded 28.12.2026; on the App Store: 1.4.
+Uploaded 28.12.2026; on the App Store: 1.5.
 
 #### 1.5.1 (2026-12-27)
 
 ##### New
 
 - **Alerts for This List.** Each list's menu has Alerts for This List. Lists someone else shares with you no longer alert for every reminder a member adds; turn it on for the lists you want alerts from. Your own lists alert as before.
+- **More ways back into the Blum account.** Forgot Password? now also offers Reset with a Code on This Device when this device is still signed in, also from Change Password, and explains what I Have Neither means. Lost your authenticator app? The sign-in's code field links to the steps that turn two-factor authentication off after 7 days with your recovery key.
 
 ##### Improved
 
@@ -382,68 +337,7 @@ Uploaded 28.12.2026; on the App Store: 1.4.
 - **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code. Right after an update, Add Passkey waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004.
 - **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
 
-#### 1.5 (2026-12-21)
-
-##### New
-
-- **Alerts for due reminders.** Reminders with a time alert you at that time on iPhone and Mac, all-day reminders at 9:00 on their day. Apple Watch shows the iPhone's alerts, and reminders in encrypted lists alert without their title. Settings › Alerts (Mac: Settings › General) turns them off. If you used an earlier version on the iPhone, allow alerts once under Settings › Notifications › Rapid Reminders. A reminder that another device, a list member or an AI assistant adds shortly before its time, and that reaches this device only after that time, alerts right after the sync (once, up to a day late). While this device has not been asked for alerts yet, Settings › Alerts says so and has an Allow Alerts button.
-- **Several alerts per reminder, also urgent.** In a reminder's details, Alerts lists when it alerts: at the due time, 5 minutes to a week before, or for all-day reminders at 09:00 on the day or days before. Add Alert adds more, the minus button removes one, and a repeating reminder keeps its alerts for each next date. Urgent delivers them as time-sensitive notifications, which also appear during a Focus. The alerts sync between iPhone and Mac.
-- **Tappable phone numbers and addresses in notes.** Phone numbers, e-mail addresses, web links and postal addresses in a reminder's notes are links: tap to call, write a mail, open the page, or open the address in Maps. Tapping elsewhere in the notes edits them.
-- **Flags and priorities on the iPhone.** The details of a reminder have Flagged and Priority, rows show a flag and ! to !!!, swiping right flags a reminder, and a Flagged tile on the dashboard lists them, as on the Mac.
-- **Import from Export.** Settings › Your Data on the iPhone and File › Export or Delete All Data on the Mac can read the JSON file of a Rapid Reminders export, also one made on Android or Windows. Its lists and reminders are added to the ones on this device; nothing is replaced, and lists and reminders that are already here are skipped. Signed in, the import first checks your account on the server and leaves out what is there already. Lists that were end-to-end encrypted come in only after you confirm that they are imported unencrypted. The app says how many came in and how many were skipped.
-- **German.** Rapid Reminders now speaks German on the iPhone, the Mac, in the widgets and on the Apple Watch when the device is set to German. All screens, messages, alerts, repeat descriptions, VoiceOver labels and What's New are translated, using the same terms as the Android app.
-- **Acknowledgements.** Settings › About › Acknowledgements (Mac: Settings › About) shows the licences of the word lists used by the password check.
-- **Backup codes to copy.** When you turn on two-factor authentication for your Blum account, Copy Backup Codes copies all codes at once, one per line, for your password manager. The setup key has its own copy button too.
-- **Encryption keys through the Blum account.** Signed in with your Blum account, Rapid Reminders makes your encryption keys by itself and keeps them sealed with your Blum account, so your other devices open encrypted lists without the Encrypted Lists Key. The server cannot read them. Needs iOS 26 or macOS 26.
-- **New lists are encrypted.** A new list is end-to-end encrypted as soon as it is on the server, unless you turn on "Claude connector can see this list" when you make it. Lists you keep for the Claude connector stay readable for it. Settings › Encrypted Lists Key can encrypt all your other lists at once.
-- **AI Connector, all in one place.** Settings › AI Assistants › AI Connector shows whether the connector is on, lets you turn it on or off, shows the address and a connection code, lists connected assistants with Disconnect, and What Claude Can See lets you choose the lists.
-- **Check Your Password.** After you create a Blum account and check its recovery key, Rapid Reminders asks for the new password once more. If your password manager offers it, it has saved it. The check stays on this device, and Skip goes on without it.
-- **Passkeys for the Blum account.** Sign in with Face ID or Touch ID instead of your password, and confirm protected steps with a passkey instead of the password and the code. Settings › Account & Sync › Security › Passkeys lists, adds, renames and removes them. The passkey is saved in your password manager, for example iCloud Keychain or Proton Pass. Shown once the Blum account offers passkeys.
-- **Shake to undo.** Shake the iPhone to undo adding, editing, completing, moving, flagging or deleting a reminder and changes to a list's name, colour or symbol; on the Mac use Edit › Undo (⌘Z) and Redo. A reminder changed on another device meanwhile is left as it is.
-
-##### Improved
-
-- **Repeats and Swiss time.** The repeat editors say that repeats with a time follow Swiss time (Europe/Zurich), also when the device is set to another time zone, while all-day repeats follow the device's days.
-- **What the AI Connector shares.** The AI Connector screen says that the assistant's provider receives the content of every list you can open, including lists others share with you, and processes it under its own terms, possibly outside Switzerland and the EU.
-- **Secrets on the clipboard.** On the Mac, a copied CalDAV password, Local API token or calendar link is marked concealed and transient, so clipboard managers do not keep it. On the iPhone, a copied calendar link stays on this device.
-- **Suggestions from completed items.** While you type a new reminder, completed items of the list that contain the text appear above the field on the iPhone and in a list below it on the Mac. Tap or click one to bring it back; on the Mac the arrow keys and Return pick one too, and in a section it comes back into that section.
-- **Device details in feedback only if you choose.** In the feedback form on the iPhone and the Mac, the app version and device details are off by default and are sent only if you turn the switch on. A saved draft keeps your choice.
-- **How long access logs are kept.** Use at Your Own Risk under Settings › About (iPhone: › Privacy and Sharing) now says, on the iPhone and the Mac, that the web server keeps access logs (IP address, time, requested address, browser) for about two months (62 days) and then deletes them.
-- **Clearer account forms.** Sign-in and registration use the same words on the iPhone and the Mac (User Name or E-mail, Create Account, Repeat Password) and show the password rule before you send. Resend Activation E-mail is also on the Sign In tab and right below the "not activated" message. The link in the activation e-mail opens Sign In with your user name filled in. On the Mac, Delete Account explains what is deleted and what stays, and Return no longer deletes.
-- **Section picker in the reminder details.** On the iPhone, the picker in a reminder's details is called Section, as on the Mac and Android.
-- **Encrypted Lists Key.** The key of encrypted lists is now called Encrypted Lists Key everywhere, and a key of the wrong kind is named as such.
-- **Sections everywhere.** The iPhone calls them sections everywhere: Manage Sections & Tags…, Add Section…, New Section, and Section in the reminder details.
-- **Sign Out is not red.** Sign Out… in Settings is no longer shown in red: signing out keeps your lists on this device, and the confirmation says so.
-- **Encrypted lists in Clever Calendar.** The encryption notes no longer list Clever Calendar among the apps that cannot open encrypted lists: Clever Calendar from version 1.0.2 on iOS 26 or macOS 26 opens them through the same Blum account.
-- **Sign in with the Blum account only.** Rapid Reminders now signs in only with the Blum account, the same sign-in as Time Tracking Tool and Clever Calendar. The old Rapid Reminders sign-in, registration and password reset are gone; your lists, shares and calendar links stay as they are.
-- **Account & Sync, tidied up.** Settings › Account & Sync shows your Blum account, the services, sync, security, sharing and Recently Deleted in one clear order, the same on iPhone and Mac.
-- **Apple Reminders access removed.** Access to your lists from Apple Reminders (CalDAV) is gone. Clever Calendar shows your reminders through the Blum account instead. Importing from Apple Reminders stays.
-- **Two-factor state at a glance.** Account & Sync shows On or Off next to Two-Factor Authentication, as in the Android and Windows apps.
-- **Your Blum account e-mail instead of the old user name.** Account & Sync, its Services row and the notice about lists from another account name the e-mail of your Blum account. The old Rapid Reminders user name no longer appears there.
-- **Safer reminder links.** The link of a reminder opens only when it is a web, mail or phone link, as on Android and Windows. Shared lists and assistants can write links; other kinds are shown but not opened.
-
-##### Fixed
-
-- **Rows without extra space.** Reminders with a one-line title no longer have empty space below the title.
-- **Today follows the clock.** When a new day began while the app stayed open or in the background, Today could still show the previous day, with no reminders, while the app icon already counted overdue ones. Today, its count and the red overdue dates now update at midnight, after sleep, when you return to the app and when a reminder becomes overdue.
-- **Safe with an older copy of your lists.** After restoring a backup or a new device, the app could send changes again that had been sent long ago, overwrite newer ones from your other devices or bring back deleted reminders. It now recognises an older copy, loads the current state from your account and sends only what was never sent.
-- **Lists that cannot be read yet.** When the app was started in the background before the first unlock after a restart, it could set your saved lists aside as damaged. It now leaves them alone and reads them after you unlock the device.
-- **Signed out after moving to a new device.** On a device restored from a backup, the app could look signed in without ever syncing. It now asks you to sign in again and keeps your lists.
-- **Live updates after your own changes.** After a change of your own, the live check no longer downloads all lists again; it notes that the server has your change. If the first change check after a sync failed, live updates start again by themselves within a minute.
-- **All-day reminders across time zones.** All-day reminders keep their day after travelling to a time zone 12 or more hours away, also when the time zone changes during a sync.
-- **Bringing back a completed reminder.** A completed reminder brought back from the New Reminder editor on the iPhone takes the values entered there: an empty date no longer brings back its old, past date, and an old flag or priority does not come back unseen.
-- **Smaller Sync History.** Saved versions in Sync History hold at most 5000 reminders together, so the storage file stays small with long shared lists. Only versions saved when the server updated a list are removed for this; copies of removed or discarded lists stay.
-- **Background sync on the iPhone.** A sync that runs out of background time stops cleanly and keeps unsent changes for later.
-- **Repeating reminders through the Local API.** On the Mac, a script or assistant that repeats the same complete call no longer skips a date of a repeating reminder when it sends the due date it saw (occurrence). The answer names the date the reminder left (previousDue). The same applies to bulk calls.
-- **Counts in Sync History.** On the Mac, Sync History says 1 reminder instead of 1 reminders.
-- **Sign-in errors that say what is wrong.** A wrong password, an account that is not activated or too many attempts are named as such instead of "Server error (401)". The message appears right below the button and is read out by VoiceOver.
-- **Account details and sign-out.** On the iPhone the profile no longer shows the calendar token in plain text and no longer repeats Account Status. Sign Out says that waiting changes are sent when you sign in again with the same account. Saving the sign-in in the keychain no longer removes the old entry first, so a failed save no longer signs you out.
-- **Syncing waits for your latest changes.** When a sync was already running, for example while a new list was being encrypted, pull to refresh and "Retry Sync" could finish before your latest changes, such as a moved reminder or a deleted list, had been sent. Now they finish only after these changes went out.
-- **Allow alerts right in the app.** If the app was only allowed to show the number on its icon, Settings sent you to the system settings, where there was nothing to turn on. Now Allow Alerts in Settings › Alerts turns them on. With banners off, alerts still go to the Lock Screen and Notification Center.
-- **CSV export in Excel.** The exported CSV file starts with a byte order mark, so Excel shows umlauts and other special characters correctly.
-- **Services and passkeys after a sign-in.** Account & Sync shows a service turned on on another device without signing in again, and creating a passkey right after a sign-in with an authentication code no longer fails.
-
-### Mac 1.5.1 (44)
+### Mac 1.5.1 (45)
 
 Uploaded 28.12.2026; on the App Store: not yet.
 
@@ -452,6 +346,7 @@ Uploaded 28.12.2026; on the App Store: not yet.
 ##### New
 
 - **Alerts for This List.** Each list's menu has Alerts for This List. Lists someone else shares with you no longer alert for every reminder a member adds; turn it on for the lists you want alerts from. Your own lists alert as before.
+- **More ways back into the Blum account.** Forgot Password? now also offers Reset with a Code on This Device when this device is still signed in, also from Change Password, and explains what I Have Neither means. Lost your authenticator app? The sign-in's code field links to the steps that turn two-factor authentication off after 7 days with your recovery key.
 
 ##### Improved
 
