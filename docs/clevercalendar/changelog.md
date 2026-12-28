@@ -3,7 +3,13 @@
 These entries describe the current implementation and do not confirm App Store availability. Versions marked as in development are not on the App Store yet.
 
 
-## 1.0.3 (in development)
+## 1.0.4 (in development)
+
+- **Changed.** Sign Out… asks with one "Sign Out" instead of a choice between Clever Calendar and the Blum account. It signs you out of the Blum account on this device, and the other Blum apps on it (Time Tracking Tool, Rapid Reminders) are signed out too. "Remove Account Calendars From This Device" stays for a shared or handed-on device.
+- **Fixed.** A passkey from a password manager other than iCloud Keychain (for example Proton Pass) could ask for the password at its first sign-in ("This passkey answered differently than when it was set up"), because the password manager gave another key when the passkey was added than at sign-in. Add Passkey now asks the password manager once more right away. After such a password sign-in, Clever Calendar now says whether the passkey was set up again.
+- **Fixed.** When a passkey request comes in the first minutes after an install or update, while the Mac or iPhone is still checking the app's connection with cblum.ch, Clever Calendar says so and asks you to try again in a minute, instead of "(Error -3)".
+
+## 1.0.3
 
 - **New.** Event details list the organiser and the invitees with their answer (accepted, declined, maybe, no answer yet) for events from calendar files, subscriptions and Apple Calendar. Clever Calendar shows them only; it sends no invitations, and a calendar published as a link leaves them out.
 - **Fixed.** When the Blum account asks for the authentication code while you confirm with your password (for example to add a passkey or sign out other devices), the prompt opens again with the code field and keeps your password, instead of showing no field.

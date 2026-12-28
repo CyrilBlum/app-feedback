@@ -7,31 +7,31 @@ search:
 
 Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 28.12.2026.
 
-## Better Baby Book
-
-Guide: [Better Baby Book](better-baby-book/index.md)
-
-### iOS 1.6.2 (48)
-
-Uploaded 27.12.2026; on the App Store: 1.6.1, App Store: in review.
-
-#### 1.6.2 (2026-12-27)
-
-##### Improved
-
-- **Search without exact spelling.** Search in milestones and the gallery now ignores upper and lower case, accents and umlauts: Mueller and Muller find Müller, and Zoe finds Zoé. *(Meilensteine, Galerie)*
-- **Question before unusual birth values.** If the birth weight, length or head circumference in the health booklet is far outside the usual values, for example 3 g instead of 3400 g, the app asks before saving, as the quick log does. *(Einstellungen › Gesundheit › Gesundheitsheft)*
-- **Undo adding a child and assigning entries.** Shaking now also undoes adding a child, as long as it is not shared; the child stays under Einstellungen › Kinder und Profile › Zuletzt gelöscht for 30 days. Assigning the tracking entries without a child can be undone the same way; if the child was shared, the entries also disappear again on the family's other devices. *(Ganze App)*
-
 ## Clever Calendar
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### Mac 1.0.3 (131)
+### iOS 1.0.4 (134)
+
+Uploaded 28.12.2026; on the App Store: 1.0.3.
+
+#### 1.0.4 (in development)
+
+- **Changed.** Sign Out… asks with one "Sign Out" instead of a choice between Clever Calendar and the Blum account. It signs you out of the Blum account on this device, and the other Blum apps on it (Time Tracking Tool, Rapid Reminders) are signed out too. "Remove Account Calendars From This Device" stays for a shared or handed-on device.
+- **Fixed.** A passkey from a password manager other than iCloud Keychain (for example Proton Pass) could ask for the password at its first sign-in ("This passkey answered differently than when it was set up"), because the password manager gave another key when the passkey was added than at sign-in. Add Passkey now asks the password manager once more right away. After such a password sign-in, Clever Calendar now says whether the passkey was set up again.
+- **Fixed.** When a passkey request comes in the first minutes after an install or update, while the Mac or iPhone is still checking the app's connection with cblum.ch, Clever Calendar says so and asks you to try again in a minute, instead of "(Error -3)".
+
+### Mac 1.0.4 (134)
 
 Uploaded 28.12.2026; on the App Store: 1.0.1.
 
-#### 1.0.3 (in development)
+#### 1.0.4 (in development)
+
+- **Changed.** Sign Out… asks with one "Sign Out" instead of a choice between Clever Calendar and the Blum account. It signs you out of the Blum account on this device, and the other Blum apps on it (Time Tracking Tool, Rapid Reminders) are signed out too. "Remove Account Calendars From This Device" stays for a shared or handed-on device.
+- **Fixed.** A passkey from a password manager other than iCloud Keychain (for example Proton Pass) could ask for the password at its first sign-in ("This passkey answered differently than when it was set up"), because the password manager gave another key when the passkey was added than at sign-in. Add Passkey now asks the password manager once more right away. After such a password sign-in, Clever Calendar now says whether the passkey was set up again.
+- **Fixed.** When a passkey request comes in the first minutes after an install or update, while the Mac or iPhone is still checking the app's connection with cblum.ch, Clever Calendar says so and asks you to try again in a minute, instead of "(Error -3)".
+
+#### 1.0.3
 
 - **New.** Event details list the organiser and the invitees with their answer (accepted, declined, maybe, no answer yet) for events from calendar files, subscriptions and Apple Calendar. Clever Calendar shows them only; it sends no invitations, and a calendar published as a link leaves them out.
 - **Fixed.** When the Blum account asks for the authentication code while you confirm with your password (for example to add a passkey or sign out other devices), the prompt opens again with the code field and keeps your password, instead of showing no field.
@@ -138,20 +138,13 @@ Guide: [Cycloputer](cycloputer/index.md)
 
 ### iOS 1.6.3 (141)
 
-Uploaded 28.12.2026; on the App Store: 1.6.1.
+Uploaded 28.12.2026; on the App Store: 1.6.2.
 
 #### 1.6.3 (2026-12-28)
 
 ##### Fixed
 
 - A new route when you are far from it. When you leave the route and stop somewhere away from it, or the position is coarse, as on a train or a funicular, the navigation now notices after a few seconds and calculates a new route. Until then the next turn shows its real distance instead of the last distance along the route.
-
-#### 1.6.2 (2026-12-27)
-
-##### Fixed
-
-- The map stays where you move it. When the map follows your position and you move it away with your finger, following now stops, also during navigation. Tap the location button to follow your position again. Zooming in or out at your position keeps following.
-- More realistic travel times. Car routes now use the travel time of the route calculation, which knows speed limits, road types and traffic lights, instead of a fixed speed. The pace learnt from your rides no longer counts a break with a jumping GPS position, or the minutes before the start and after the end, as stops at traffic lights, and it adds at most twice the usual stop time.
 
 ## Muscle Monitor
 
@@ -356,22 +349,3 @@ Uploaded 28.12.2026; on the App Store: 1.4.3.
 Uploaded 27.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.
-
-## Vocab Vault
-
-Guide: [Vocab Vault](vocab-vault/index.md)
-
-### iOS 1.1.4 (25)
-
-Uploaded 28.12.2026; on the App Store: 1.1.3, App Store: in review.
-
-#### 1.1.4 (2026-12-27)
-
-##### Improved
-
-- Arabic and Cyrillic word lists. Scanned pages in Russian, Ukrainian and Arabic are read in their own script. Before, Russian and Ukrainian words could come out as Latin letters that look alike. A further page of a list is read in the languages you chose for it. (Scan tab)
-
-##### Fixed
-
-- Smoother practice. Your answers are saved together a moment later instead of one by one, so the next card appears without delay, also in a large library. When you leave or close the app, they are saved at once and nothing is lost. (Practice)
-- No empty keyboard after a menu. The invisible helper that makes Shake to Undo work can no longer bring up an empty keyboard when a menu or picker closes. (Whole app)
