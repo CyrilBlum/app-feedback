@@ -51,24 +51,29 @@ nav:
       - Account, sync and sharing: clevercalendar/sync-and-sharing.md
       - Troubleshooting: clevercalendar/troubleshooting.md
       - Changelog: clevercalendar/changelog.md
+      - Android changelog: clevercalendar/changelog-android.md
+      - Windows changelog: clevercalendar/changelog-windows.md
       - Feedback and development: clevercalendar/feedback.md
   - Cycloputer:
       - Overview: cycloputer/index.md
       - Features: cycloputer/features.md
       - Routing, offline data and recordings: cycloputer/routing-and-data.md
       - Changelog: cycloputer/changelog.md
+      - Android changelog: cycloputer/changelog-android.md
       - Feedback and development: cycloputer/feedback.md
   - Muscle Monitor:
       - Overview: moremuscle/index.md
       - Features: moremuscle/features.md
       - Account, sync and data: moremuscle/account-and-data.md
       - Changelog: moremuscle/changelog.md
+      - Android changelog: moremuscle/changelog-android.md
       - Feedback and development: moremuscle/feedback.md
   - Nifty Notes:
       - Overview: nifty-notes/index.md
       - Features: nifty-notes/features.md
       - Files and sync: nifty-notes/files-and-sync.md
       - Changelog: nifty-notes/changelog.md
+      - Android changelog: nifty-notes/changelog-android.md
       - Feedback and development: nifty-notes/feedback.md
   - Pixel Porter:
       - Overview: pixel-porter/index.md
@@ -78,6 +83,7 @@ nav:
       - Windows app: pixel-porter/windows.md
       - Changelog: pixel-porter/changelog.md
       - Mac changelog: pixel-porter/changelog-mac.md
+      - Android and Windows changelog: pixel-porter/changelog-android.md
       - Feedback and development: pixel-porter/feedback.md
   - Rapid Reminders:
       - Overview: rapid-reminders/index.md
@@ -101,6 +107,7 @@ nav:
       - Calendars, sync and data: timetrackingtool/data-and-sync.md
       - Mac workflow: timetrackingtool/mac.md
       - Changelog: timetrackingtool/changelog.md
+      - Android and Windows changelog: timetrackingtool/changelog-android.md
       - Feedback and development: timetrackingtool/feedback.md
 
   - Vocab Vault:
@@ -108,6 +115,7 @@ nav:
       - Features: vocab-vault/features.md
       - Scanning, CSV and data: vocab-vault/import-and-data.md
       - Changelog: vocab-vault/changelog.md
+      - Android changelog: vocab-vault/changelog-android.md
       - Feedback and development: vocab-vault/feedback.md
 
   - We Weight:
@@ -116,6 +124,7 @@ nav:
       - Data and exports: weweight/data-and-exports.md
       - Android: weweight/android.md
       - Changelog: weweight/changelog.md
+      - Android changelog: weweight/changelog-android.md
       - Feedback and development: weweight/feedback.md
 
 extra_css:

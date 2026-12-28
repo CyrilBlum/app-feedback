@@ -25,3 +25,6 @@ for release in releases:
 destination.write_text("\n".join(lines), encoding="utf-8")
 print("Updated docs/weweight/changelog.md")
 PY
+# Android port: public text of its docs/CHANGELOG*.md (scripts/render-port-changelog.py).
+android=${WEWEIGHT_ANDROID_ROOT:-"$here/../../Android Apps/WeWeight"}
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG.md" "$here/docs/weweight/changelog-android.md" --title "Android changelog" --intro "Changes to the Android app of We Weight, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."

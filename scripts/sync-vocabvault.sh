@@ -23,3 +23,6 @@ for version in versions:
 destination.write_text("\n".join(lines))
 print("Updated docs/vocab-vault/changelog.md")
 PY
+# Android port: public text of its docs/CHANGELOG*.md (scripts/render-port-changelog.py).
+android=${VOCABVAULT_ANDROID_ROOT:-"$here/../../Android Apps/VocabVault"}
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG.md" "$here/docs/vocab-vault/changelog-android.md" --title "Android changelog" --intro "Changes to the Android app of Vocab Vault, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."

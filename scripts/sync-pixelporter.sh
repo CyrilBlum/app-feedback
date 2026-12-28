@@ -20,3 +20,6 @@ lines[2] = "All changes to Pixel Porter for Mac, newest first. The same list is 
 p.write_text("\n".join(lines), encoding="utf-8")
 PY
 echo "Updated docs/pixel-porter/changelog.md and changelog-mac.md"
+# Android and Windows port: public text of its docs/CHANGELOG*.md (scripts/render-port-changelog.py).
+android=${PIXELPORTER_ANDROID_ROOT:-"$here/../../Android Apps/PixelPorter"}
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG.md" "$here/docs/pixel-porter/changelog-android.md" --title "Android and Windows changelog" --intro "Changes to the Android and Windows apps of Pixel Porter, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."

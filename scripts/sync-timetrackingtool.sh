@@ -23,3 +23,6 @@ for release in releases:
 destination.write_text("\n".join(lines))
 print("Updated docs/timetrackingtool/changelog.md")
 PY
+# Android and Windows port: public text of its docs/CHANGELOG*.md (scripts/render-port-changelog.py).
+android=${TIMETRACKINGTOOL_ANDROID_ROOT:-"$here/../../Android Apps/TimeTrackingTool"}
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG.md" "$here/docs/timetrackingtool/changelog-android.md" --title "Android and Windows changelog" --intro "Changes to the Android and Windows apps of Time Tracking Tool, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."

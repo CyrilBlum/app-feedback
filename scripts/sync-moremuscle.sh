@@ -25,3 +25,6 @@ for release in releases:
 destination.write_text("\n".join(lines), encoding="utf-8")
 print("Updated docs/moremuscle/changelog.md")
 PY
+# Android port: public text of its docs/CHANGELOG*.md (scripts/render-port-changelog.py).
+android=${MOREMUSCLE_ANDROID_ROOT:-"$here/../../Android Apps/MoreMuscle"}
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG.md" "$here/docs/moremuscle/changelog-android.md" --title "Android changelog" --intro "Changes to the Android app of Muscle Monitor, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."

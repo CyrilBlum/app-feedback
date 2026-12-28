@@ -25,3 +25,7 @@ destination.parent.mkdir(parents=True, exist_ok=True)
 destination.write_text("\n".join(out).rstrip() + "\n", encoding="utf-8")
 print("Updated docs/clevercalendar/changelog.md")
 PY
+# Android and Windows port: public text of its docs/CHANGELOG*.md (scripts/render-port-changelog.py).
+android=${CLEVERCALENDAR_ANDROID_ROOT:-"$here/../../Android Apps/CleverCalendar"}
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG.md" "$here/docs/clevercalendar/changelog-android.md" --title "Android changelog" --intro "Changes to the Android app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG-windows.md" "$here/docs/clevercalendar/changelog-windows.md" --title "Windows changelog" --intro "Changes to the Windows app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."

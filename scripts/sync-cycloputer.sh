@@ -29,3 +29,6 @@ for release in releases:
 destination.write_text("\n".join(out), encoding="utf-8")
 print(f"Updated {destination.relative_to(destination.parents[2])}")
 PY
+# Android port: public text of its docs/CHANGELOG*.md (scripts/render-port-changelog.py).
+android=${CYCLOPUTER_ANDROID_ROOT:-"$here/../../Android Apps/Cycloputer"}
+python3 "$here/scripts/render-port-changelog.py" "$android/docs/CHANGELOG.md" "$here/docs/cycloputer/changelog-android.md" --title "Android changelog" --intro "Changes to the Android app of Cycloputer, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md)."
