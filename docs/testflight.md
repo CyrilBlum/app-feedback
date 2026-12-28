@@ -29,7 +29,7 @@ Guide: [Clever Calendar](clevercalendar/index.md)
 
 ### iOS 1.0.3 (131)
 
-Uploaded 27.12.2026; on the App Store: 1.0.2, App Store: waiting for review.
+Uploaded 28.12.2026; on the App Store: 1.0.2, App Store: waiting for review.
 
 #### 1.0.3 (in development)
 
@@ -54,7 +54,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.2, App Store: waiting for review.
 
 ### Mac 1.0.3 (131)
 
-Uploaded 27.12.2026; on the App Store: 1.0.1.
+Uploaded 28.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.3 (in development)
 
@@ -363,7 +363,7 @@ Guide: [Rapid Reminders](rapid-reminders/index.md)
 
 ### iOS 1.5.1 (63)
 
-Uploaded 27.12.2026; on the App Store: 1.4.
+Uploaded 28.12.2026; on the App Store: 1.4.
 
 #### 1.5.1 (2026-12-27)
 
@@ -445,7 +445,7 @@ Uploaded 27.12.2026; on the App Store: 1.4.
 
 ### Mac 1.5.1 (44)
 
-Uploaded 27.12.2026; on the App Store: not yet.
+Uploaded 28.12.2026; on the App Store: not yet.
 
 #### 1.5.1 (2026-12-27)
 
@@ -484,7 +484,7 @@ Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
 ### iOS 1.4.3 (74)
 
-Uploaded 27.12.2026; on the App Store: 1.4.2, App Store: waiting for review.
+Uploaded 28.12.2026; on the App Store: 1.4.2, App Store: waiting for review.
 
 #### 1.4.3 (2026-12-27)
 
@@ -517,7 +517,7 @@ Guide: [Vocab Vault](vocab-vault/index.md)
 
 ### iOS 1.1.4 (25)
 
-Uploaded 27.12.2026; on the App Store: 1.1.3, App Store: waiting for review.
+Uploaded 28.12.2026; on the App Store: 1.1.3, App Store: waiting for review.
 
 #### 1.1.4 (2026-12-27)
 

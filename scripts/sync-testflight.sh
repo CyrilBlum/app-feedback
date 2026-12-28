@@ -13,6 +13,7 @@ STATUS="${APP_STATUS_JSON:-../docs/app-status/status.json}"
 python3 - "$STATUS" <<'PY'
 import json, re, sys
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 status = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
@@ -29,7 +30,7 @@ def key(v):
     return [int(x) for x in re.findall(r"\d+", v or "0")]
 
 def day(iso):
-    return datetime.fromisoformat(iso).strftime("%d.%m.%Y") if iso else ""
+    return datetime.fromisoformat(iso).astimezone(ZoneInfo("Europe/Zurich")).strftime("%d.%m.%Y") if iso else ""
 
 def sections(path):
     """Changelog sections as (version, markdown), headings two levels lower."""
