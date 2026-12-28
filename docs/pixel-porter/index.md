@@ -16,6 +16,7 @@ Mirrors the iPhone photo library to a self-hosted WebDAV server, with a companio
 - [Features](features.md): every screen with numbered annotations.
 - [Sync model](sync-model.md): server layout, upload, deletion rules, safety limits.
 - [Mac app](mac.md): what the Mac app does and how it works together with the iPhone.
+- [Windows app](windows.md): the Windows app for folders on a PC (in development), installing and uninstalling.
 - [Changelog](changelog.md): all iPhone versions, same list as in the app. The Mac app has its own [Mac changelog](changelog-mac.md).
 
 ## Quick start

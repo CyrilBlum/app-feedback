@@ -4,7 +4,7 @@ Reusable checklists with sections, tags, repeats and optional dates, on iPhone a
 
 | | |
 | --- | --- |
-| Platforms | iPhone with iOS 18.5 or later; Mac with macOS 15 or later (from version 1.3); Apple Watch complications with watchOS 11 or later (from version 1.3) |
+| Platforms | iPhone with iOS 18.5 or later; Mac with macOS 15 or later (from version 1.3); Apple Watch complications with watchOS 11 or later (from version 1.3); Windows, as a download (see [Windows app](windows.md)) |
 | Interface | English |
 | Local use | Lists and reminders stay on the device unless you sign in |
 | Online use | Optional service in Germany. Content is readable on the server unless you encrypt a list end to end (iOS 26 or macOS 26) |
@@ -26,6 +26,7 @@ You can keep using the app locally. Read [Sync, sharing and data](sync-and-data.
 
 - [Features](features.md): lists, reminders, repeats, search, widgets and shortcuts on the iPhone.
 - [Mac app](mac.md): the Mac window, keyboard shortcuts and the local interface for scripts (from version 1.3).
+- [Windows app](windows.md): installing, the first start, the Blum account, screen readers and what an uninstall leaves behind.
 - [Sync, sharing and data](sync-and-data.md): the Blum account, offline changes, sharing, encryption, Clever Calendar, calendar links, export and deletion.
 - [Changelog](changelog.md): the changes also listed under **About & Usage › What's New**.
 - [Feedback and development](feedback.md): report a problem or suggest a feature.

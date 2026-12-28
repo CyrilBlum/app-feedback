@@ -75,6 +75,7 @@ nav:
       - Features: pixel-porter/features.md
       - Sync model: pixel-porter/sync-model.md
       - Mac app: pixel-porter/mac.md
+      - Windows app: pixel-porter/windows.md
       - Changelog: pixel-porter/changelog.md
       - Mac changelog: pixel-porter/changelog-mac.md
       - Feedback and development: pixel-porter/feedback.md
@@ -82,6 +83,7 @@ nav:
       - Overview: rapid-reminders/index.md
       - Features: rapid-reminders/features.md
       - Mac app: rapid-reminders/mac.md
+      - Windows app: rapid-reminders/windows.md
       - Sync, sharing and data: rapid-reminders/sync-and-data.md
       - Changelog: rapid-reminders/changelog.md
       - Feedback and development: rapid-reminders/feedback.md
