@@ -180,9 +180,9 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (156)
+### iOS 1.2.6 (158)
 
-Uploaded 28.12.2026; on the App Store: 1.2.5.
+Uploaded 29.12.2026; on the App Store: 1.2.5.
 
 #### 1.2.6 (2026-12-28)
 
@@ -193,11 +193,12 @@ Uploaded 28.12.2026; on the App Store: 1.2.5.
 
 ##### Fixed
 
+- **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (38)
+### Mac 1.0.6 (39)
 
-Uploaded 28.12.2026; on the App Store: 1.0.4.
+Uploaded 29.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.6 (2026-12-28)
 
@@ -210,6 +211,7 @@ Uploaded 28.12.2026; on the App Store: 1.0.4.
 
 ##### Fixed
 
+- **Server files can be moved to the Server Bin.** In the gallery, deleting a file that another device or app put into the backup folder now moves it to the Server Bin, alone or together with other selected items. Before, nothing happened. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls in large libraries. Sharing selected photos now prepares the files in the background.
 - **Edits are named as edits.** When a sync sends edited versions of photos that are already on the server, the progress line, the pending count and the messages now call them edits instead of new uploads, for example "3 new photos, 2 edits".
 - **Sizes stay visible when sorting by size.** If Photos changes a photo while the gallery is sorted by file size, its size stays visible until the new size is known, instead of changing to "…".

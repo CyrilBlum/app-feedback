@@ -13,6 +13,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### Fixed
 
+- **Server files can be moved to the Server Bin.** In the gallery, deleting a file that another device or app put into the backup folder now moves it to the Server Bin, alone or together with other selected items. Before, nothing happened. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls in large libraries. Sharing selected photos now prepares the files in the background.
 - **Edits are named as edits.** When a sync sends edited versions of photos that are already on the server, the progress line, the pending count and the messages now call them edits instead of new uploads, for example "3 new photos, 2 edits".
 - **Sizes stay visible when sorting by size.** If Photos changes a photo while the gallery is sorted by file size, its size stays visible until the new size is known, instead of changing to "…".
