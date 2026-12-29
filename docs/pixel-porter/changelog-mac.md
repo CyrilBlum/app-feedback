@@ -11,6 +11,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### Improved
 
+- **Decide for all photos deleted on the server at once.** Sync › Deleted on Server lists photos whose server copy was removed, for example after cleaning up on the iPhone. Each row now shows the photo and its date, and buttons above the list keep and re-upload all of them or delete all of them from Apple Photos after one question naming the count. *(Sync)*
 - **Activity log in your language.** Recent Activity on the Sync page and the activity log in Server History now show each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written.
 - **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index.
 - **Self-signed certificates are checked.** With Allow Self-Signed Certificates on, Pixel Porter now accepts only a certificate whose fingerprint you checked and trusted with Test Connection, instead of any certificate. Settings from earlier versions keep the certificate the app meets first and refuse any other.
