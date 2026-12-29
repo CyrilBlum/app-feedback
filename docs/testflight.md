@@ -180,7 +180,7 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (161)
+### iOS 1.2.6 (163)
 
 Uploaded 29.12.2026; on the App Store: 1.2.5.
 
@@ -188,6 +188,7 @@ Uploaded 29.12.2026; on the App Store: 1.2.5.
 
 ##### Improved
 
+- **Server file imports and clean-ups show their progress.** Importing server files into Apple Photos or moving them to the Server Bin now shows a bar with file n of m and the current file name, instead of only a spinner. The help for Import also says that imported photos use iCloud Photos space only if you use iCloud Photos. *(Server Additions)*
 - **Activity log in your language.** Settings › Activity Audit Log now shows each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written. *(Settings)*
 - **Server and Sync explains the Blum account.** Settings › Server and Sync now says that Pixel Porter does not use a Blum account, the shared sign-in of Time Tracking Tool, Clever Calendar and Rapid Reminders, and links to a page that explains it. Pixel Porter still signs in only to your own server. *(Settings)*
 
@@ -211,6 +212,7 @@ Uploaded 29.12.2026; on the App Store: 1.0.4.
 
 ##### Improved
 
+- **Server file imports and clean-ups show their progress.** Importing server files into Apple Photos or moving them to the Server Bin now shows a bar with file n of m and the current file name, instead of only a spinner. The help for Import also says that imported photos use iCloud Photos space only if you use iCloud Photos. *(Server Additions)*
 - **Decide for all photos deleted on the server at once.** Sync › Deleted on Server lists photos whose server copy was removed, for example after cleaning up on the iPhone. Each row now shows the photo and its date, and buttons above the list keep and re-upload all of them or delete all of them from Apple Photos after one question naming the count. *(Sync)*
 - **Activity log in your language.** Recent Activity on the Sync page and the activity log in Server History now show each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written.
 - **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index.
