@@ -2,6 +2,12 @@
 
 The same changes are listed in Settings › Feedback and Development › What's New (up to version 1.0.2: More › What's New). These entries describe the current implementation and do not confirm App Store availability.
 
+## 1.0.7
+
+### Fixed
+
+- **Watch widget preview in German.** The preview of the Apple Watch widget in the widget gallery shows its example exercise in German when the watch is set to German.
+
 ## 1.0.6
 
 ### Improved

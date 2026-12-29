@@ -5,25 +5,15 @@ search:
 
 # TestFlight builds
 
-Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 28.12.2026.
+Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 29.12.2026.
 
 ## Clever Calendar
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.4 (135)
+### Mac 1.0.5 (138)
 
-Uploaded 28.12.2026; on the App Store: 1.0.3, App Store: waiting for review.
-
-#### 1.0.4 (in development)
-
-- **Changed.** Sign Out… asks with one "Sign Out" instead of a choice between Clever Calendar and the Blum account. It signs you out of the Blum account on this device, and the other Blum apps on it (Time Tracking Tool, Rapid Reminders) are signed out too. "Remove Account Calendars From This Device" stays for a shared or handed-on device.
-- **Fixed.** A passkey from a password manager other than iCloud Keychain (for example Proton Pass) could ask for the password at its first sign-in ("This passkey answered differently than when it was set up"), because the password manager gave another key when the passkey was added than at sign-in. Add Passkey now asks the password manager once more right away. After such a password sign-in, Clever Calendar now says whether the passkey was set up again.
-- **Fixed.** When a passkey request comes in the first minutes after an install or update, while the Mac or iPhone is still checking the app's connection with cblum.ch, Clever Calendar says so and asks you to try again in a minute, instead of "(Error -3)".
-
-### Mac 1.0.4 (135)
-
-Uploaded 28.12.2026; on the App Store: 1.0.1.
+Uploaded 29.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.4 (in development)
 
@@ -132,50 +122,19 @@ Uploaded 28.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-## Cycloputer
-
-Guide: [Cycloputer](cycloputer/index.md)
-
-### iOS 1.6.3 (141)
-
-Uploaded 28.12.2026; on the App Store: 1.6.2, App Store: waiting for review.
-
-#### 1.6.3 (2026-12-28)
-
-##### Fixed
-
-- A new route when you are far from it. When you leave the route and stop somewhere away from it, or the position is coarse, as on a train or a funicular, the navigation now notices after a few seconds and calculates a new route. Until then the next turn shows its real distance instead of the last distance along the route.
-
 ## Muscle Monitor
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.6 (34)
+### iOS 1.0.7 (35)
 
-Uploaded 28.12.2026; on the App Store: 1.0.4.
+Uploaded 29.12.2026; on the App Store: 1.0.6.
 
-#### 1.0.6
-
-##### Improved
-
-- **Partner exercises in 3D.** The partner exercises and partner stretches show the partner in the 3D demonstrations, holding the ankles, pressing a knee or the upper back, or holding the towel.
-- **Cables and bands around the body.** Cables and bands in the 3D demonstrations run around the body instead of through it.
-
-#### 1.0.5
-
-##### New
-
-- **Progress and goals in the Overview.** For each exercise and muscle group the app shows whether you are making progress, are on a plateau or in decline, from the trend of your estimated 1RM or best sets over the last weeks. Set goals for body weight, an exercise's 1RM, a weight for reps or workouts per week, with a target date. Goals stay on this iPhone.
-
-##### Improved
-
-- **Previous values.** The previous values in a running workout appear faster with a long training history.
-- **Kettlebells in 3D.** Kettlebells in the 3D demonstrations rest on the back of the forearm in the rack and overhead, as in cleans, presses, jerks, snatches, front squats, floor presses and windmills, instead of hanging straight down from the fist. In the figure 8, the pass between the legs and the lunge pass through, the bell now goes from one hand to the other and the movement continues on the other side. The halos show the bell upside down and the plyo push-ups a bell standing on the floor.
-- **Chains and landmines in 3D.** The exercises with chains show chains that hang from the bar to the floor and pile up as the bar comes down, and the landmine and T-bar exercises show the bar turning in its floor socket with the plates following it.
+#### 1.0.7
 
 ##### Fixed
 
-- **Delete All Data.** Delete All Data also removes your goals.
+- **Watch widget preview in German.** The preview of the Apple Watch widget in the widget gallery shows its example exercise in German when the watch is set to German.
 
 ## Nifty Notes
 
@@ -215,9 +174,20 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### Mac 1.0.6 (37)
+### iOS 1.2.6 (156)
 
-Uploaded 27.12.2026; on the App Store: 1.0.4.
+Uploaded 28.12.2026; on the App Store: 1.2.5.
+
+#### 1.2.6 (2026-12-28)
+
+##### Improved
+
+- **Activity log in your language.** Settings › Activity Audit Log now shows each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written. *(Settings)*
+- **Server and Sync explains the Blum account.** Settings › Server and Sync now says that Pixel Porter does not use a Blum account, the shared sign-in of Time Tracking Tool, Clever Calendar and Rapid Reminders, and links to a page that explains it. Pixel Porter still signs in only to your own server. *(Settings)*
+
+### Mac 1.0.6 (38)
+
+Uploaded 28.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.6 (2026-12-28)
 
@@ -226,6 +196,7 @@ Uploaded 27.12.2026; on the App Store: 1.0.4.
 - **Activity log in your language.** Recent Activity on the Sync page and the activity log in Server History now show each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written.
 - **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index.
 - **Self-signed certificates are checked.** With Allow Self-Signed Certificates on, Pixel Porter now accepts only a certificate whose fingerprint you checked and trusted with Test Connection, instead of any certificate. Settings from earlier versions keep the certificate the app meets first and refuse any other.
+- **Server and Sync explains the Blum account.** Settings › Server and Sync now says that Pixel Porter does not use a Blum account, the shared sign-in of Time Tracking Tool, Clever Calendar and Rapid Reminders, and links to a page that explains it. Pixel Porter still signs in only to your own server.
 
 ##### Fixed
 
@@ -280,31 +251,6 @@ Uploaded 27.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.1 (67)
-
-Uploaded 28.12.2026; on the App Store: 1.5, App Store: waiting for review.
-
-#### 1.5.1 (2026-12-27)
-
-##### New
-
-- **Alerts for This List.** Each list's menu has Alerts for This List. Lists someone else shares with you no longer alert for every reminder a member adds; turn it on for the lists you want alerts from. Your own lists alert as before.
-- **More ways back into the Blum account.** Forgot Password? now also offers Reset with a Code on This Device when this device is still signed in, also from Change Password, and explains what I Have Neither means. Lost your authenticator app? The sign-in's code field links to the steps that turn two-factor authentication off after 7 days with your recovery key.
-- **Alerts in every reminder.** The details of every reminder show Alerts, also without a due date: adding an alert then sets the due date to the next full hour. Add Alert › Custom… sets any time before, such as 3 hours 20 minutes, or for all-day reminders a number of days or weeks before at a time you choose. A reminder can have no alert, one or up to ten.
-
-##### Improved
-
-- **Empty smart lists.** Today, Scheduled, All and Flagged offer New Reminder when they are empty.
-- **Very large text.** At the largest text sizes, New List and New Reminder no longer show cut titles and placeholders.
-- **One way to sign out.** Sign Out… asks only once and signs out of the Blum account on this device. The choice between Rapid Reminders and the Blum account is gone; the other Blum apps on this device are signed out too, and your lists stay here.
-
-##### Fixed
-
-- **Undone deletions.** A reminder, section or list whose deletion you undo leaves Recently Deleted, and an undone reminder no longer reopens a completed one of the same name.
-- **Passkey errors.** When the system cannot create or use a passkey, the message says why and names the error code. Right after an update, Add Passkey waits until the system has checked the app's connection with cblum.ch instead of failing with error 1004.
-- **CSV export and formulas.** Cells of the CSV export that a spreadsheet would run as a formula start with an apostrophe.
-- **Passkeys from other password managers.** Add Passkey now asks the password manager once more right away (not for iCloud Keychain), so a passkey from another password manager, for example Proton Pass, signs you in without your password. When a passkey sign-in still needs your password once, the app says afterwards whether the passkey was set up again.
-
 ### Mac 1.5.1 (48)
 
 Uploaded 28.12.2026; on the App Store: not yet.
@@ -347,20 +293,6 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 ## Time Tracking Tool
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
-
-### iOS 1.4.4 (76)
-
-Uploaded 28.12.2026; on the App Store: 1.4.3, App Store: waiting for review.
-
-#### 1.4.4 (2026-12-28)
-
-##### Improved
-
-- One way to sign out. Sign Out… now asks once and offers a single Sign Out instead of a choice between Time Tracking Tool and the Blum account. It signs you out of your Blum account on this device, and Clever Calendar and Rapid Reminders on this device are signed out too, as the dialog says. Your data stays on this device. (Settings › Account & Sync › Sign Out…)
-
-##### Fixed
-
-- Passkeys from other password managers. Add Passkey… asks your password manager once more right after the passkey is created (except iCloud Keychain), so a passkey saved in Proton Pass or another password manager unlocks your data when it signs you in, also in Clever Calendar and Rapid Reminders. (Settings › Account & Sync › Security › Passkeys)
 
 ### Mac 1.1.1 (68)
 
