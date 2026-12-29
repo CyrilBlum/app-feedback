@@ -4,6 +4,10 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ## 1.0.6 (2026-12-28)
 
+### New
+
+- **Add photos to an album by right-click.** In the gallery, right-click a photo and choose Add to Album to add it, or the whole selection if the photo is selected. *(Gallery)*
+
 ### Improved
 
 - **Activity log in your language.** Recent Activity on the Sync page and the activity log in Server History now show each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written.
