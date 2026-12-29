@@ -11,6 +11,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Fixed
 
+- **Swipe to select works in every direction again.** In selection mode, touch a photo that is not selected yet and swipe down or across: every photo in between is selected, as before build 123, including offloaded photos and files only on the server. A vertical swipe that starts on a selected photo still scrolls, and a sideways swipe from a selected photo deselects. *(Gallery)*
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 

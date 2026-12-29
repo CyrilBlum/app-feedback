@@ -128,20 +128,6 @@ Uploaded 29.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-## Muscle Monitor
-
-Guide: [Muscle Monitor](moremuscle/index.md)
-
-### iOS 1.0.7 (35)
-
-Uploaded 29.12.2026; on the App Store: 1.0.6.
-
-#### 1.0.7
-
-##### Fixed
-
-- **Watch widget preview in German.** The preview of the Apple Watch widget in the widget gallery shows its example exercise in German when the watch is set to German.
-
 ## Nifty Notes
 
 Guide: [Nifty Notes](nifty-notes/index.md)
@@ -180,7 +166,7 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (158)
+### iOS 1.2.6 (159)
 
 Uploaded 29.12.2026; on the App Store: 1.2.5.
 
@@ -193,10 +179,11 @@ Uploaded 29.12.2026; on the App Store: 1.2.5.
 
 ##### Fixed
 
+- **Swipe to select works in every direction again.** In selection mode, touch a photo that is not selected yet and swipe down or across: every photo in between is selected, as before build 123, including offloaded photos and files only on the server. A vertical swipe that starts on a selected photo still scrolls, and a sideways swipe from a selected photo deselects. *(Gallery)*
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (40)
+### Mac 1.0.6 (41)
 
 Uploaded 29.12.2026; on the App Store: 1.0.4.
 
