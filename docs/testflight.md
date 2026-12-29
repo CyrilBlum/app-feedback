@@ -11,6 +11,12 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
+### iOS 1.0.5 (138)
+
+Uploaded 29.12.2026; on the App Store: 1.0.4.
+
+No changelog entry for this version yet.
+
 ### Mac 1.0.5 (138)
 
 Uploaded 29.12.2026; on the App Store: 1.0.1.
@@ -185,6 +191,10 @@ Uploaded 28.12.2026; on the App Store: 1.2.5.
 - **Activity log in your language.** Settings › Activity Audit Log now shows each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written. *(Settings)*
 - **Server and Sync explains the Blum account.** Settings › Server and Sync now says that Pixel Porter does not use a Blum account, the shared sign-in of Time Tracking Tool, Clever Calendar and Rapid Reminders, and links to a page that explains it. Pixel Porter still signs in only to your own server. *(Settings)*
 
+##### Fixed
+
+- **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
+
 ### Mac 1.0.6 (38)
 
 Uploaded 28.12.2026; on the App Store: 1.0.4.
@@ -200,6 +210,7 @@ Uploaded 28.12.2026; on the App Store: 1.0.4.
 
 ##### Fixed
 
+- **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls in large libraries. Sharing selected photos now prepares the files in the background.
 - **Edits are named as edits.** When a sync sends edited versions of photos that are already on the server, the progress line, the pending count and the messages now call them edits instead of new uploads, for example "3 new photos, 2 edits".
 - **Sizes stay visible when sorting by size.** If Photos changes a photo while the gallery is sorted by file size, its size stays visible until the new size is known, instead of changing to "…".
 
@@ -250,6 +261,12 @@ Uploaded 28.12.2026; on the App Store: 1.0.4.
 ## Rapid Reminders
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
+
+### iOS 1.5.2 (68)
+
+Uploaded 29.12.2026; on the App Store: 1.5.1.
+
+No changelog entry for this version yet.
 
 ### Mac 1.5.1 (48)
 
