@@ -11,7 +11,7 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.5 (139)
+### iOS 1.0.5 (140)
 
 Uploaded 30.12.2026; on the App Store: 1.0.4.
 
@@ -296,6 +296,7 @@ Uploaded 30.12.2026; on the App Store: 1.5.1.
 ##### Improved
 
 - **Signed out? The app says so.** When your Blum account is signed out on this device from elsewhere, Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this device.
+- **Overdue count also while closed.** The number of overdue reminders on the app icon now also rises while Rapid Reminders is closed on the Mac and stays in the Dock after you quit. On iPhone it reaches further ahead, because each alert now also sets the number.
 
 ### Mac 1.5.1 (49)
 

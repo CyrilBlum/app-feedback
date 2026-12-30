@@ -7,6 +7,7 @@ The same changes are listed in the app under Settings › Feedback and Developme
 ### Improved
 
 - **Signed out? The app says so.** When your Blum account is signed out on this device from elsewhere, Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this device.
+- **Overdue count also while closed.** The number of overdue reminders on the app icon now also rises while Rapid Reminders is closed on the Mac and stays in the Dock after you quit. On iPhone it reaches further ahead, because each alert now also sets the number.
 
 ## 1.5.1 (2026-12-27)
 
