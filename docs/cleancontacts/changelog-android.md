@@ -4,6 +4,10 @@ Changes to the Android app of Clean Contacts, newest first. The entries describe
 
 ## 1.0 (in development)
 
+- New: Blum account: sign in or create one, then your contacts sync end-to-end encrypted with your iPhone, iPad, Mac and other devices; the contacts on this device go into My Contacts.
+- New: Shared groups: invite people by e-mail as viewer, editor or admin, accept or decline invitations, change roles, remove people (the group gets a new key) and compare safety codes. Group keys use post-quantum X-Wing keys.
+- New: AI connector: let an AI assistant such as Claude read or change the address books you choose.
+- New: Birthdays and anniversaries go to Clever Calendar, encrypted, while Clever Calendar is on for your Blum account.
 - New: Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
 - New: Groups, smart groups (saved searches with conditions), favourites and My Card.
 - New: Search ignores case and accents and finds phone numbers by their digits.

@@ -10,7 +10,7 @@ Clean Contacts is a contacts app for iPhone, iPad and Mac. It has every field of
 | Storage | One data file on each device. With an account, encrypted copies on the sync server in Germany. |
 | Offline | Everything except sync, shared groups, invitations, the AI connector and feedback. Changes made offline are sent at the next sync. |
 
-Clean Contacts is in development and not on the App Store yet. This guide describes version 1.0 (3); the build installed on your device may differ. Screenshots are real captures of version 1.0 (3) from new iOS simulators with the app's fictional demo data and a demo server in memory, taken on 30.12.2026.
+Clean Contacts is in development and not on the App Store yet. This guide describes version 1.0 (4); the build installed on your device may differ. Screenshots are real captures of version 1.0 (3) from new iOS simulators with the app's fictional demo data and a demo server in memory, taken on 30.12.2026.
 
 !!! warning "Use at your own risk"
     Imports, merges and exports can be incomplete or wrong, for example with unusual vCard files. Merging duplicates replaces several cards with one; check the result before you empty Recently Deleted. Sync and shared groups can be delayed or fail, for example while a device is offline.
@@ -29,7 +29,17 @@ This guide names the English labels. On a device set to German the app shows Ger
 
 ## Clean Contacts and the Phone app
 
-iOS has no setting for a different contacts app. The Phone app, caller ID, Messages, Mail and Siri keep reading the system contacts. Calls from Clean Contacts are placed by the Phone app after the system asks you to confirm. Version 1.0 (3) copies Apple Contacts only when you import them and changes nothing there.
+iOS has no setting for a different contacts app. The Phone app, caller ID, Messages, Mail and Siri keep reading Apple Contacts. Calls from Clean Contacts are placed by the Phone app after the system asks you to confirm.
+
+From version 1.0 (4), **Settings › Apple Contacts › Keep Apple Contacts Up to Date** writes your cards to Apple Contacts and takes back changes made there, so the Phone app shows the names from Clean Contacts. It is off until you turn it on.
+
+- Choose under **Address Books in Apple Contacts** which address books are written there. The cards go into the default account of Apple Contacts on the device; if that is iCloud, Apple syncs them to your other devices.
+- Existing cards in Apple Contacts are matched on the first run, not duplicated. When a field was changed on both sides, Clean Contacts' value is kept.
+- A card added in Apple Contacts, for example with Add to Contacts after a call, goes into My Contacts and **Added Outside the App**. Check it there and mark it as reviewed. It never goes into a shared group.
+- **Changes from Apple Contacts** lists every change taken from Apple Contacts, with **Undo** for 30 days. A card deleted in Apple Contacts is not deleted in Clean Contacts; **Delete in Clean Contacts Too…** does that.
+- Cards that leave a synced address book wait under **Waiting for Your Confirmation**: **Delete in Apple Contacts…** or **Keep in Apple Contacts**. Nothing is deleted there without your confirmation.
+- Groups, pronouns, custom fields and linked cards stay in Clean Contacts only.
+- On iPhone and iPad changes are picked up when the app opens and in the background when iOS allows it, so a card added after a call can take a while to appear. **Sync Now** starts a sync at once.
 
 Read [Features](features.md), [Account, sync and sharing](sync-and-sharing.md), [Feedback](feedback.md) and the [Changelog](changelog.md).
 
