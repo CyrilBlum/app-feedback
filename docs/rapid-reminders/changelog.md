@@ -4,10 +4,16 @@ The same changes are listed in the app under Settings › Feedback and Developme
 
 ## 1.5.2 (2026-12-30)
 
+### New
+
+- **Sort each list.** Each list's menu has Sort By: Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority. The order applies within each section and is kept per list on this device; open reminders stay above completed ones. On the Mac also under List › Sort By.
+
 ### Improved
 
 - **Signed out? The app says so.** When your Blum account is signed out on this device from elsewhere, Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this device.
 - **Overdue count also while closed.** The number of overdue reminders on the app icon now also rises while Rapid Reminders is closed on the Mac and stays in the Dock after you quit. On iPhone it reaches further ahead, because each alert now also sets the number.
+- **Search right on the start screen.** The search field is always visible on the start screen of iPhone and iPad, so searching takes one tap. With a keyboard, ⌘F jumps into the search, also on the Mac (Edit › Find).
+- **Completed reminders in search.** Search has two separate options: Show Completed adds completed reminders that are not hidden, Show Hidden adds every hidden reminder.
 
 ## 1.5.1 (2026-12-27)
 
