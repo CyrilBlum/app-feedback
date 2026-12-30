@@ -5,7 +5,7 @@ search:
 
 # TestFlight builds
 
-Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 30.12.2026.
+Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 31.12.2026.
 
 ## Clean Contacts
 
@@ -306,6 +306,7 @@ Uploaded 30.12.2026; on the App Store: 1.2.5.
 
 ##### New
 
+- **Link a server folder to your library.** On the Server Additions page you can link a folder on your server. At every sync, new files in that folder come into Pixel Porter and Apple Photos without asking, as if they came from another device. *(Sync)*
 - **The Server Bin empties itself.** Items in the Server Bin older than the days set in Settings › Server Bin Retention are now deleted automatically after a sync. To keep everything until you empty the Bin yourself, turn off Empty Server Bin Automatically. *(Settings)*
 
 ##### Improved
@@ -318,6 +319,7 @@ Uploaded 30.12.2026; on the App Store: 1.2.5.
 
 ##### Fixed
 
+- **Photos imported from the server are no longer uploaded twice.** If Pixel Porter ended during a Keep import, photos already imported could be uploaded again as new, and their server files came back under Server Additions. The next sync links these photos to their original file again and moves the second copies to the Server Bin, where you can restore them until it is emptied. *(Sync)*
 - **Imported server files show as backed up right away.** While Keep imports server files, the photos already in Apple Photos now show their "on server" badge during the import instead of "pending" until it ends, and their records are saved along the way, so ending the app during an import no longer makes the next sync upload them again. *(Gallery)*
 - **The screen stays on also while the server is checked.** The switch "Keep Screen On During Transfers" now also covers the server check when the Server Additions window opens, and it is set again when Pixel Porter returns to the foreground or a file of an import finishes, because iOS could drop it. *(Settings)*
 - **Kept server files stay in the gallery.** Server Additions: files you keep on the server now stay in the gallery as server photos, like offloaded ones, instead of disappearing. Sync › Server Additions stays reachable while kept files exist, so they can be listed again. A help button next to Import, Keep and Clean Up explains what each one does. *(Server Additions)*
@@ -325,7 +327,7 @@ Uploaded 30.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (48)
+### Mac 1.0.6 (49)
 
 Uploaded 30.12.2026; on the App Store: 1.0.4.
 
