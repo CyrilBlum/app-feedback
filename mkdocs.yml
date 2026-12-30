@@ -46,6 +46,14 @@ nav:
       - Changelog: better-baby-book/changelog.md
       - Android changelog: better-baby-book/changelog-android.md
       - Feedback and development: better-baby-book/feedback.md
+  - Clean Contacts:
+      - Overview: cleancontacts/index.md
+      - Features: cleancontacts/features.md
+      - Account, sync and sharing: cleancontacts/sync-and-sharing.md
+      - Changelog: cleancontacts/changelog.md
+      - Android changelog: cleancontacts/changelog-android.md
+      - Windows changelog: cleancontacts/changelog-windows.md
+      - Feedback and development: cleancontacts/feedback.md
   - Clever Calendar:
       - Overview: clevercalendar/index.md
       - Features: clevercalendar/features.md

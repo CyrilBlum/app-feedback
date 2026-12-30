@@ -60,7 +60,7 @@ def clean(text: str) -> str:
     text = re.sub(r",?\s*decided by agent for the owner[^.;]*", "", text, flags=re.IGNORECASE)
     text = re.sub(r"\b(Swift |iOS |Mac )?commit [0-9a-f]{7,40}\b", "", text)
     text = re.sub(r"`([^`]*)`", r"\1", text)
-    text = re.sub(r"\s+([,.;:])", r"\1", text)
+    text = re.sub(r"\s+([,.;:])(?=\s|$)", r"\1", text)
     text = re.sub(r"\s{2,}", " ", text).strip()
     text = re.sub(r"[,;:]\s*$", ".", text)
     return text

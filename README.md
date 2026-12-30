@@ -16,6 +16,7 @@ with MkDocs; `scripts/sync-*.sh` copy each app's changelog here).
 To update changelogs from local app checkouts, run the relevant script:
 
 - `scripts/sync-betterbabybook.sh` (`BETTERBABYBOOK_ROOT`)
+- `scripts/sync-cleancontacts.sh` (`CLEANCONTACTS_ROOT`)
 - `scripts/sync-clevercalendar.sh` (`CLEVERCALENDAR_ROOT`)
 - `scripts/sync-cycloputer.sh` (`CYCLOPUTER_ROOT`)
 - `scripts/sync-moremuscle.sh` (`MOREMUSCLE_ROOT`)
@@ -29,7 +30,7 @@ To update changelogs from local app checkouts, run the relevant script:
 
 The environment variables override each app's default sibling checkout path.
 
-Apps with an Android or Windows port (`~/Android Apps/<App>`) also get `changelog-android.md` (Clever Calendar also
+Apps with an Android or Windows port (`~/Android Apps/<App>`) also get `changelog-android.md` (Clean Contacts and Clever Calendar also
 `changelog-windows.md`) from the port's `docs/CHANGELOG*.md`, through `scripts/render-port-changelog.py`: it drops
 German copies, test notes and parentheses with internal references, and refuses to write when something internal is left
 (override the checkout with `<APP>_ANDROID_ROOT`). Better Baby Book's source has English entries with the German text
@@ -66,6 +67,7 @@ Do not use floated images for these pairs.
 | App | Platform | Issues |
 | --- | --- | --- |
 | Better Baby Book | iOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Better+Baby+Book%22) |
+| Clean Contacts | iOS, iPadOS, macOS, Android and Windows (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Clean+Contacts%22) |
 | Clever Calendar | iOS, iPadOS, macOS, Android and Windows (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Clever+Calendar%22) |
 | Cycloputer | iOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Cycloputer%22) |
 | Muscle Monitor (formerly More Muscle) | iOS, watchOS, Android (in development) | [open](https://github.com/CyrilBlum/app-feedback/issues?q=is%3Aopen+label%3A%22app%3A+Muscle+Monitor%22) |
