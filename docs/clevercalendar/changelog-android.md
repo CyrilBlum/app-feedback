@@ -2,7 +2,12 @@
 
 Changes to the Android app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.1 (14, in development)
+## 1.1 (15, in development)
+
+- New: Settings › Account › Blum Account has a "Name" field. The name belongs to your Blum account, is the same in all Blum apps and is what people you share calendars with see instead of your e-mail address. You can change it at any time.
+- Changed: In the activity centre a tap on an entry no longer opens the event. Touch and hold it and choose "Show in Calendar", "Answer Proposal…" for a proposal waiting for you, or "Mark as Read".
+
+## 1.1 (14)
 
 - Changed: When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - Changed: Sign Out… asks with one "Sign Out", which keeps the account calendars on the phone as copies, or "Remove Account Calendars From This Device", as on iPhone and Mac. There is no choice between Clever Calendar and the Blum account.

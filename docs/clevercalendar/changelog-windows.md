@@ -2,7 +2,12 @@
 
 Changes to the Windows app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.0 (10, in development)
+## 1.0 (11, in development)
+
+- New: Settings › Account & Sync › Blum Account has a "Name" field instead of "Display Name". The name belongs to your Blum account, is the same in all Blum apps and is what people you share calendars with see instead of your e-mail address. You can change it at any time.
+- New: Right-click an entry in the Activity window and choose "Show in Calendar", "Answer Proposal…" for a proposal waiting for you, or "Mark as Read".
+
+## 1.0 (10)
 
 - Changed: When your Blum account is signed out on this computer from elsewhere (the computer was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this computer.
 - Changed: Connections to the server now use the post-quantum hybrid key exchange X25519MLKEM768, because the app runs on Java 25. It is designed to keep recorded traffic private even against future quantum computers.

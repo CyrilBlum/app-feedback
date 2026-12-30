@@ -4,6 +4,10 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 
 ## 1.4.5 (2026-12-30)
 
+### New
+
+- One name in every Blum app. Set your name once under the e-mail address of your Blum account. Time Tracking Tool, Clever Calendar and Rapid Reminders show the same name, and changing it in one app changes it in all of them. People you share with in Clever Calendar and Rapid Reminders see it. (Settings › Account & Sync › Name)
+
 ### Improved
 
 - Sign in with your passkey. Sign In with Passkey signs you in on the iPhone and iPad directly, without your password first (iOS 18 or later). (Settings › Account & Sync)

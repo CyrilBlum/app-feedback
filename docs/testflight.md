@@ -11,13 +11,13 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.5 (141)
+### iOS 1.0.5 (142)
 
 Uploaded 30.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (in development)
 
-- **New.** Settings › Account & Sync › Blum Account has a Name field. Any name you enter there belongs to your Blum account and is what people you share calendars with see, instead of your e-mail address. You can change it at any time.
+- **New.** Settings › Account & Sync › Blum Account has a Name field. Any name you enter there belongs to your Blum account, is the same in Time Tracking Tool and Rapid Reminders, and is what people you share calendars with see, instead of your e-mail address. You can change it at any time.
 - **Changed.** In the activity centre a tap on an entry no longer jumps to the event. Long press it (right-click on the Mac) and choose "Show in Calendar", or "Answer Proposal…" for a proposal waiting for you.
 - **Fixed.** People you share calendars with saw the e-mail address of your Clever Calendar account from before the Blum account. They now see the primary address of your Blum account (or your name, once you set one).
 - **New.** Long press an event (right-click on the Mac) and choose "Convert to Reminder" to turn it into a reminder, or long press a reminder and choose "Convert to Event". Title, date and time, repeat, notes and link are kept; an event's location goes into the reminder's notes. With more than one reminder list or calendar you choose where it goes. A repeating event becomes a reminder from that occurrence on. Undo brings the original back.
@@ -26,13 +26,13 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
-### Mac 1.0.5 (141)
+### Mac 1.0.5 (143)
 
 Uploaded 30.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.5 (in development)
 
-- **New.** Settings › Account & Sync › Blum Account has a Name field. Any name you enter there belongs to your Blum account and is what people you share calendars with see, instead of your e-mail address. You can change it at any time.
+- **New.** Settings › Account & Sync › Blum Account has a Name field. Any name you enter there belongs to your Blum account, is the same in Time Tracking Tool and Rapid Reminders, and is what people you share calendars with see, instead of your e-mail address. You can change it at any time.
 - **Changed.** In the activity centre a tap on an entry no longer jumps to the event. Long press it (right-click on the Mac) and choose "Show in Calendar", or "Answer Proposal…" for a proposal waiting for you.
 - **Fixed.** People you share calendars with saw the e-mail address of your Clever Calendar account from before the Blum account. They now see the primary address of your Blum account (or your name, once you set one).
 - **New.** Long press an event (right-click on the Mac) and choose "Convert to Reminder" to turn it into a reminder, or long press a reminder and choose "Convert to Event". Title, date and time, repeat, notes and link are kept; an event's location goes into the reminder's notes. With more than one reminder list or calendar you choose where it goes. A repeating event becomes a reminder from that occurrence on. Undo brings the original back.
@@ -208,9 +208,9 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (163)
+### iOS 1.2.6 (164)
 
-Uploaded 29.12.2026; on the App Store: 1.2.5.
+Uploaded 30.12.2026; on the App Store: 1.2.5.
 
 #### 1.2.6 (2026-12-29)
 
@@ -228,9 +228,9 @@ Uploaded 29.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (45)
+### Mac 1.0.6 (46)
 
-Uploaded 29.12.2026; on the App Store: 1.0.4.
+Uploaded 30.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.6 (2026-12-29)
 
@@ -304,7 +304,7 @@ Uploaded 29.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.2 (72)
+### iOS 1.5.2 (73)
 
 Uploaded 30.12.2026; on the App Store: 1.5.1.
 
@@ -366,11 +366,15 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.5 (77)
+### iOS 1.4.5 (78)
 
 Uploaded 30.12.2026; on the App Store: 1.4.4.
 
 #### 1.4.5 (2026-12-30)
+
+##### New
+
+- One name in every Blum app. Set your name once under the e-mail address of your Blum account. Time Tracking Tool, Clever Calendar and Rapid Reminders show the same name, and changing it in one app changes it in all of them. People you share with in Clever Calendar and Rapid Reminders see it. (Settings › Account & Sync › Name)
 
 ##### Improved
 
@@ -382,7 +386,7 @@ Uploaded 30.12.2026; on the App Store: 1.4.4.
 
 - The sign-in window closes. The sign-in window closes as soon as you are signed in. The first sync runs in the background. (Settings › Account & Sync)
 
-### Mac 1.1.1 (69)
+### Mac 1.1.1 (70)
 
 Uploaded 30.12.2026; on the App Store: not yet.
 
