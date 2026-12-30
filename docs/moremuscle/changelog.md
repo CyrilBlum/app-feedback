@@ -2,6 +2,13 @@
 
 The same changes are listed in Settings › Feedback and Development › What's New (up to version 1.0.2: More › What's New). These entries describe the current implementation and do not confirm App Store availability.
 
+## 1.0.8
+
+### New
+
+- **Weight goals.** Plan phases to build up, cut or hold your weight with a start, an end and a target weight. The Overview shows today's target with a range of ± 0.5 kg, the weekly change and whether the mean of your last 7 weigh-ins is in range, with a chart. Weight goals sync with your account.
+- **DXA scans and nutrition log.** Your account can hold DXA body composition scans and a nutrition log, for example imported from other apps. They sync, can be deleted under Settings › Your Data and appear in the web view.
+
 ## 1.0.7
 
 ### Fixed

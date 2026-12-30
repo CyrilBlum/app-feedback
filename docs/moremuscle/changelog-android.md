@@ -4,6 +4,8 @@ Changes to the Android app of Muscle Monitor, newest first. The entries describe
 
 ## 1.1 (in development)
 
+- New: Weight goals in the Overview. Plan phases to build up, cut or hold your weight, each with a start and end date and the weight to reach. The app shows today's target with a range of ± 0.5 kg, the weekly change and whether the mean of your last 7 weigh-ins is within the range, plus a chart of your weight against the targets. Weight goals sync with your account and the iPhone app (as iPhone 1.0.8 (37)).
+- New: Your account can hold DXA body composition scans and a nutrition log, for example imported from other apps. They sync and can be deleted under Settings › Your Data, and are shown in the web view of your progress (as iPhone 1.0.8 (37)).
 - Fixed: Dumbbells, kettlebells and machines logged per side no longer get a 20 kg bar added in the Overview, Progress, goals, muscle volume and 1RM charts: 2 x 26 kg dumbbells count as 52 kg, not 72 kg. Only barbell, landmine, trap bar and EZ bar exercises add their bar (as the iPhone app).
 - Changed: The 18 partner exercises and partner stretches show the partner in the 3D demonstrations, for example holding the ankles, pressing a knee or the upper back, or holding the towel, instead of leaving the partner out or hinting at it with grey shapes (as iPhone 1.0.6 (34)).
 - Changed: Cables and bands in the 3D demonstrations run around the body instead of through it, for example in band good mornings, front cable raises and rope crunches (as iPhone 1.0.6 (34)).
