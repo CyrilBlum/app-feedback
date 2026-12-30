@@ -5,6 +5,7 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.5 (in development)
 
+- **Changed.** Calendars you share with the AI connector now also get post-quantum keys. Their key is sealed with X-Wing (ML-KEM-768 and X25519) for every member, the AI connector included, and signed by your account, once all your devices have this version. The server can still read the calendars you give the connector, as before.
 - **Changed.** A ticked-off entry or a later date of a repeating reminder opens the reminder's own form, where you change its title, date, repeat, notes and list, instead of only its details with "Open in Rapid Reminders". A note at the top says that the changes apply to the repeating reminder.
 - **Fixed (Mac).** With calendar groups, clicking a calendar in the sidebar selected nothing; only Rapid Reminders lists could be selected, so new items stayed reminders. Clicking a calendar selects it again, and new events go there (fixed in build 146).
 - **Fixed.** Ticking off a repeating Rapid Reminders reminder no longer makes it vanish from the day. The reminder moves on to its next date as before, and a ticked-off entry stays on the day you ticked it off (read only, from the last two months).

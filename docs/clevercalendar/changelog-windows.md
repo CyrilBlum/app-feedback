@@ -2,7 +2,11 @@
 
 Changes to the Windows app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.0 (13, in development)
+## 1.0 (14, in development)
+
+- Changed: Calendars you share with the AI connector now also get post-quantum keys (X-Wing), once the server has given the connector such a key and every device of your account has this version. The server still holds the connector's keys and can read these calendars while the connector has access; the calendar's Encryption section says so.
+
+## 1.0 (13)
 
 - Changed: A ticked-off entry or a later date of a repeating Rapid Reminders reminder opens the reminder's own window, where you change its title, date, notes and list, instead of only its details. A note at the top says that the changes apply to the repeating reminder. Lists you may only view keep the details.
 
