@@ -11,7 +11,7 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.5 (140)
+### iOS 1.0.5 (141)
 
 Uploaded 30.12.2026; on the App Store: 1.0.4.
 
@@ -23,7 +23,7 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
-### Mac 1.0.5 (140)
+### Mac 1.0.5 (141)
 
 Uploaded 30.12.2026; on the App Store: 1.0.1.
 
@@ -210,6 +210,7 @@ Uploaded 29.12.2026; on the App Store: 1.2.5.
 
 ##### Improved
 
+- **Keep the screen on during long transfers.** When the iPhone locks, iOS pauses Pixel Porter within seconds, so long imports of server files stopped. A new switch in Settings, on by default, keeps the screen on while a sync, an import, a restore or a clean-up runs; imports, restores and clean-ups now do this too, not only syncs. *(Settings)*
 - **Server file imports and clean-ups show their progress.** Importing server files into Apple Photos or moving them to the Server Bin now shows a bar with file n of m and the current file name, instead of only a spinner. The help for Import also says that imported photos use iCloud Photos space only if you use iCloud Photos. *(Server Additions)*
 - **Activity log in your language.** Settings › Activity Audit Log now shows each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written. *(Settings)*
 - **Server and Sync explains the Blum account.** Settings › Server and Sync now says that Pixel Porter does not use a Blum account, the shared sign-in of Time Tracking Tool, Clever Calendar and Rapid Reminders, and links to a page that explains it. Pixel Porter still signs in only to your own server. *(Settings)*
