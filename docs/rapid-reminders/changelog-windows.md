@@ -6,6 +6,7 @@ Changes to the Windows app of Rapid Reminders, newest first, the same list as Wh
 
 ### New
 
+- **One name for all Blum apps.** Account & Sync has a Name field under your Blum account's e-mail address. The name is the same in all Blum apps; people you share lists with see it instead of your e-mail address.
 - **Fold sections, drag them into place.** Every section folds and unfolds from its header; this device remembers which ones are folded. Drag a section header onto another section to change the order of the sections.
 - **Arrange reminders by dragging.** With Sort By › Manual, drag a reminder to where it belongs, also into another section. A line shows where it will land, and the order syncs to your other devices (end-to-end encrypted in encrypted lists). In a list sorted by title, date or priority, a short note explains how to switch to Manual.
 - **Sort each list.** List › Sort By and the list actions menu sort a list by Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority, within each section; the choice is kept per list on this computer.
@@ -17,6 +18,7 @@ Changes to the Windows app of Rapid Reminders, newest first, the same list as Wh
 
 ### Improved
 
+- **Share by e-mail address.** Sharing a list asks for the person's e-mail address instead of a user name, as in Clever Calendar. People, owners, invitations and the completion history show the person's Blum name, otherwise their e-mail address. Turning on Rapid Reminders no longer asks for a user name.
 - **Completed reminders in search.** While searching, the toolbar has two separate buttons: one adds completed reminders that are not hidden, the other every hidden reminder.
 - **Asks you to sign in again.** When your Blum account is signed out on this computer from elsewhere (the computer was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this computer.
 - **Post-quantum protected connections.** The app now runs on Java 25, whose connections to the server use the hybrid key exchange X25519MLKEM768. It is designed to keep recorded traffic private even against future quantum computers.

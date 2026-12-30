@@ -315,6 +315,7 @@ Uploaded 30.12.2026; on the App Store: 1.5.1.
 - **Sort each list.** Each list's menu has Sort By: Manual, Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority. The order applies within each section and is kept per list on this device; open reminders stay above completed ones. On the Mac also under List › Sort By.
 - **Fold sections, drag them into place.** Every section folds and unfolds from its header; this device remembers which ones are folded. Drag a section header onto another section to change the order of the sections.
 - **Arrange reminders by dragging.** With Sort By › Manual, drag a reminder to where it belongs, also into another section. The list opens a gap where it will land, and the order syncs to your other devices (end-to-end encrypted in encrypted lists). In a list sorted by title, date or priority, a short note explains how to switch to Manual.
+- **One name in all Blum apps.** Settings › Account & Sync has a Name field under your Blum account. The name is the same in Clever Calendar, Rapid Reminders and Time Tracking Tool, and people you share lists with see it instead of your e-mail address.
 
 ##### Improved
 
@@ -322,8 +323,9 @@ Uploaded 30.12.2026; on the App Store: 1.5.1.
 - **Overdue count also while closed.** The number of overdue reminders on the app icon now also rises while Rapid Reminders is closed on the Mac and stays in the Dock after you quit. On iPhone it reaches further ahead, because each alert now also sets the number.
 - **Search right on the start screen.** The search field is always visible on the start screen of iPhone and iPad, so searching takes one tap. With a keyboard, ⌘F jumps into the search, also on the Mac (Edit › Find).
 - **Completed reminders in search.** Search has two separate options: Show Completed adds completed reminders that are not hidden, Show Hidden adds every hidden reminder.
+- **Share by e-mail address.** You invite people to a list with their e-mail address, as in Clever Calendar; user names are gone. Shared lists, invitations and the completion history show each person's name, else their address.
 
-### Mac 1.5.1 (52)
+### Mac 1.5.1 (53)
 
 Uploaded 30.12.2026; on the App Store: not yet.
 
