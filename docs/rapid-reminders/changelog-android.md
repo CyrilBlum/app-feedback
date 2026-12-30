@@ -6,7 +6,9 @@ Changes to the Android app of Rapid Reminders, newest first, the same list as Wh
 
 ### New
 
-- **Sort each list.** Each list's menu has Sort By: Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority. The order applies within each section and is kept per list on this device; open reminders stay above completed ones.
+- **Fold sections, drag them into place.** Every section folds and unfolds from its header; this device remembers which ones are folded. Drag a section header onto another section to change the order of the sections.
+- **Arrange reminders by dragging.** With Sort By › Manual, drag a reminder to where it belongs, also into another section. A line shows where it will land, and the order syncs to your other devices (end-to-end encrypted in encrypted lists). In a list sorted by title, date or priority, a short note explains how to switch to Manual.
+- **Sort each list.** Each list's menu has Sort By: Manual, Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority. The order applies within each section and is kept per list on this device; open reminders stay above completed ones.
 
 ### Improved
 

@@ -6,7 +6,9 @@ The same changes are listed in the app under Settings › Feedback and Developme
 
 ### New
 
-- **Sort each list.** Each list's menu has Sort By: Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority. The order applies within each section and is kept per list on this device; open reminders stay above completed ones. On the Mac also under List › Sort By.
+- **Sort each list.** Each list's menu has Sort By: Manual, Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority. The order applies within each section and is kept per list on this device; open reminders stay above completed ones. On the Mac also under List › Sort By.
+- **Fold sections, drag them into place.** Every section folds and unfolds from its header; this device remembers which ones are folded. Drag a section header onto another section to change the order of the sections.
+- **Arrange reminders by dragging.** With Sort By › Manual, drag a reminder to where it belongs, also into another section. The list opens a gap where it will land, and the order syncs to your other devices (end-to-end encrypted in encrypted lists). In a list sorted by title, date or priority, a short note explains how to switch to Manual.
 
 ### Improved
 
