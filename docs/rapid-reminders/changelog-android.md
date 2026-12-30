@@ -4,8 +4,13 @@ Changes to the Android app of Rapid Reminders, newest first, the same list as Wh
 
 ## 1.3.4 (30.12.2026)
 
+### New
+
+- **Sort each list.** Each list's menu has Sort By: Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority. The order applies within each section and is kept per list on this device; open reminders stay above completed ones.
+
 ### Improved
 
+- **Search right on the start screen.** A search bar at the top of the start screen opens the search with the keyboard up. Search has two separate options: completed reminders that are not hidden, and hidden reminders.
 - **Asks you to sign in again.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this device.
 
 ## 1.3.3 (28.12.2026)

@@ -4,6 +4,9 @@ Changes to the Android and Windows apps of Time Tracking Tool, newest first. The
 
 ## In development (after Android 1.0 (2) and Windows 1.0.0 (6)), 27.12.2026
 
+- When your Blum account is signed out on this device from elsewhere, the app shows a notification and asks "Sign In Again" at every opening until it syncs again; your entries stay.
+- The sign-in screen closes as soon as you are signed in, not after the first sync.
+- Android: a swipe to the left or right in Calendar › Day opens the next or previous day, also when it starts on an entry.
 - The logo next to "Time Tracking Tool" at the top of the home screen is the current light "Daylight" icon, as on the iPhone and the launcher, instead of the old dark tile (Android 1.0 (3), 29.12.2026).
 - Sign Out… asks once and offers a single Sign Out instead of a choice between Time Tracking Tool and the Blum account. It signs you out of your Blum account on this device; on Windows, Clever Calendar and Rapid Reminders on this PC are signed out too, as the dialog says. Your data stays on this device.
 - Restored backups are recognised: when the app's data comes back from an older copy (for example a restored backup of the phone or PC), the app notices it, takes nothing from that copy for newer and loads everything from your account again.

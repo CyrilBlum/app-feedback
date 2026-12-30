@@ -6,6 +6,7 @@ Changes to the Windows app of Rapid Reminders, newest first, the same list as Wh
 
 ### New
 
+- **Sort each list.** List › Sort By and the list actions menu sort a list by Title (A–Z or Z–A), Newest First, Oldest First, Due Date, Recently Changed or Priority, within each section; the choice is kept per list on this computer.
 - **Several alerts per reminder.** The inspector has a section Alerts: at the time, minutes, hours or days before, or for all-day reminders at 09:00 on the day or before; up to ten or none. Each alert shows a notification. Urgent is kept for iPhone, Mac and Android. Alerts set elsewhere are kept.
 - **Undo and redo with Ctrl+Z and Ctrl+Y.** Ctrl+Z undoes the last change (adding, editing, completing, deleting, moving or flagging a reminder, editing a list), Ctrl+Y or Ctrl+Shift+Z redoes it; the Edit menu names the step. A reminder changed on another device in the meantime stays as it is.
 - **Alerts for This List.** Each list's menu has Alerts for This List. Lists someone else shares with you no longer notify for every reminder a member adds; turn it on for the lists you want notifications from. Your own lists notify as before.
@@ -14,6 +15,7 @@ Changes to the Windows app of Rapid Reminders, newest first, the same list as Wh
 
 ### Improved
 
+- **Completed reminders in search.** While searching, the toolbar has two separate buttons: one adds completed reminders that are not hidden, the other every hidden reminder.
 - **Asks you to sign in again.** When your Blum account is signed out on this computer from elsewhere (the computer was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this computer.
 - **Post-quantum protected connections.** The app now runs on Java 25, whose connections to the server use the hybrid key exchange X25519MLKEM768. It is designed to keep recorded traffic private even against future quantum computers.
 - **One way to sign out.** Sign Out… asks only once and signs out of the Blum account on this PC. The choice between Rapid Reminders and the Blum account is gone; the other Blum apps on this PC are signed out too, and your lists stay here.
