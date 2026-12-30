@@ -17,6 +17,7 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (in development)
 
+- **New.** Long press an event (right-click on the Mac) and choose "Convert to Reminder" to turn it into a reminder, or long press a reminder and choose "Convert to Event". Title, date and time, repeat, notes and link are kept; an event's location goes into the reminder's notes. With more than one reminder list or calendar you choose where it goes. A repeating event becomes a reminder from that occurrence on. Undo brings the original back.
 - **New.** Search also finds reminders of Apple Reminders and Rapid Reminders that have no date or whose date lies far ahead or back. Reminders without a date are listed under "Reminders Without a Date"; tapping one opens it in its app.
 - **Changed.** Past search results always start folded under "Past Results", for every new search, instead of remembering whether they were shown last time.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
@@ -28,6 +29,7 @@ Uploaded 30.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.5 (in development)
 
+- **New.** Long press an event (right-click on the Mac) and choose "Convert to Reminder" to turn it into a reminder, or long press a reminder and choose "Convert to Event". Title, date and time, repeat, notes and link are kept; an event's location goes into the reminder's notes. With more than one reminder list or calendar you choose where it goes. A repeating event becomes a reminder from that occurrence on. Undo brings the original back.
 - **New.** Search also finds reminders of Apple Reminders and Rapid Reminders that have no date or whose date lies far ahead or back. Reminders without a date are listed under "Reminders Without a Date"; tapping one opens it in its app.
 - **Changed.** Past search results always start folded under "Past Results", for every new search, instead of remembering whether they were shown last time.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
