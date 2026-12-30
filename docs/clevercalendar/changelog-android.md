@@ -2,8 +2,9 @@
 
 Changes to the Android app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.1 (12, in development)
+## 1.1 (14, in development)
 
+- Changed: When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - Changed: Sign Out… asks with one "Sign Out", which keeps the account calendars on the phone as copies, or "Remove Account Calendars From This Device", as on iPhone and Mac. There is no choice between Clever Calendar and the Blum account.
 - Fixed: a calendar published as a link no longer shows the organiser and invitees of its events (names and e-mail addresses of other people from calendar files), because anyone with the link can read it. Exporting a calendar as a file keeps them.
 

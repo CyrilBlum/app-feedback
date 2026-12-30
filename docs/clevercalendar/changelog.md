@@ -5,6 +5,8 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.5 (in development)
 
+- **New.** Search also finds reminders of Apple Reminders and Rapid Reminders that have no date or whose date lies far ahead or back. Reminders without a date are listed under "Reminders Without a Date"; tapping one opens it in its app.
+- **Changed.** Past search results always start folded under "Past Results", for every new search, instead of remembering whether they were shown last time.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
