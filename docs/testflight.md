@@ -5,21 +5,29 @@ search:
 
 # TestFlight builds
 
-Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 29.12.2026.
+Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 30.12.2026.
 
 ## Clever Calendar
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.5 (138)
+### iOS 1.0.5 (139)
 
-Uploaded 29.12.2026; on the App Store: 1.0.4.
+Uploaded 30.12.2026; on the App Store: 1.0.4.
 
-No changelog entry for this version yet.
+#### 1.0.5 (in development)
 
-### Mac 1.0.5 (138)
+- **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
+- **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
-Uploaded 29.12.2026; on the App Store: 1.0.1.
+### Mac 1.0.5 (139)
+
+Uploaded 30.12.2026; on the App Store: 1.0.1.
+
+#### 1.0.5 (in development)
+
+- **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
+- **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
 #### 1.0.4 (in development)
 
@@ -199,7 +207,7 @@ Uploaded 29.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (43)
+### Mac 1.0.6 (45)
 
 Uploaded 29.12.2026; on the App Store: 1.0.4.
 
@@ -275,15 +283,19 @@ Uploaded 29.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.2 (68)
+### iOS 1.5.2 (69)
 
-Uploaded 29.12.2026; on the App Store: 1.5.1.
+Uploaded 30.12.2026; on the App Store: 1.5.1.
 
-No changelog entry for this version yet.
+#### 1.5.2 (2026-12-30)
 
-### Mac 1.5.1 (48)
+##### Improved
 
-Uploaded 28.12.2026; on the App Store: not yet.
+- **Signed out? The app says so.** When your Blum account is signed out on this device from elsewhere, Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this device.
+
+### Mac 1.5.1 (49)
+
+Uploaded 30.12.2026; on the App Store: not yet.
 
 #### 1.5.1 (2026-12-27)
 
@@ -324,8 +336,24 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### Mac 1.1.1 (68)
+### iOS 1.4.5 (77)
 
-Uploaded 28.12.2026; on the App Store: not yet.
+Uploaded 30.12.2026; on the App Store: 1.4.4.
+
+#### 1.4.5 (2026-12-30)
+
+##### Improved
+
+- Sign in with your passkey. Sign In with Passkey signs you in on the iPhone and iPad directly, without your password first (iOS 18 or later). (Settings › Account & Sync)
+- Swipe between days. In the calendar's day view, swipe left for the next day and right for the previous one. (Calendars › Browse Calendar › Day)
+- Signed out? The app says so. When your Blum account is signed out on this device from elsewhere, Time Tracking Tool shows a notification and asks you to sign in again each time you open it, until it syncs again. Your entries stay on this device. (Settings › Account & Sync)
+
+##### Fixed
+
+- The sign-in window closes. The sign-in window closes as soon as you are signed in. The first sync runs in the background. (Settings › Account & Sync)
+
+### Mac 1.1.1 (69)
+
+Uploaded 30.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.

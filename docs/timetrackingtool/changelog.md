@@ -2,6 +2,18 @@
 
 Generated from the iPhone app's release notes, also shown under Tools › What's New. Entries describe implemented changes and do not confirm App Store availability. Mac-specific features are documented separately in the Mac workflow.
 
+## 1.4.5 (2026-12-30)
+
+### Improved
+
+- Sign in with your passkey. Sign In with Passkey signs you in on the iPhone and iPad directly, without your password first (iOS 18 or later). (Settings › Account & Sync)
+- Swipe between days. In the calendar's day view, swipe left for the next day and right for the previous one. (Calendars › Browse Calendar › Day)
+- Signed out? The app says so. When your Blum account is signed out on this device from elsewhere, Time Tracking Tool shows a notification and asks you to sign in again each time you open it, until it syncs again. Your entries stay on this device. (Settings › Account & Sync)
+
+### Fixed
+
+- The sign-in window closes. The sign-in window closes as soon as you are signed in. The first sync runs in the background. (Settings › Account & Sync)
+
 ## 1.4.4 (2026-12-28)
 
 ### Improved

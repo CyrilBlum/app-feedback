@@ -2,6 +2,12 @@
 
 The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.3: About & Usage › What's New). These entries describe implemented changes and do not confirm App Store availability.
 
+## 1.5.2 (2026-12-30)
+
+### Improved
+
+- **Signed out? The app says so.** When your Blum account is signed out on this device from elsewhere, Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this device.
+
 ## 1.5.1 (2026-12-27)
 
 ### New

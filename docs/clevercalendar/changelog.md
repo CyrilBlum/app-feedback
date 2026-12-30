@@ -3,6 +3,11 @@
 These entries describe the current implementation and do not confirm App Store availability. Versions marked as in development are not on the App Store yet.
 
 
+## 1.0.5 (in development)
+
+- **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
+- **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
+
 ## 1.0.4 (in development)
 
 - **Changed.** Sign Out… asks with one "Sign Out" instead of a choice between Clever Calendar and the Blum account. It signs you out of the Blum account on this device, and the other Blum apps on it (Time Tracking Tool, Rapid Reminders) are signed out too. "Remove Account Calendars From This Device" stays for a shared or handed-on device.
