@@ -19,7 +19,7 @@ from pathlib import Path
 status = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 # App key in status.json -> guide folder and changelog file per platform.
 APPS = {
-    "bbb": ("better-baby-book", {}), "cc": ("clevercalendar", {}), "cy": ("cycloputer", {}),
+    "bbb": ("better-baby-book", {}), "cc": ("clevercalendar", {}), "ct": ("cleancontacts", {}), "cy": ("cycloputer", {}),
     "mm": ("moremuscle", {}), "nn": ("nifty-notes", {}), "pp": ("pixel-porter", {"MAC_OS": "changelog-mac.md"}),
     "rr": ("rapid-reminders", {}), "sss": ("screensnipstudio", {}), "ttt": ("timetrackingtool", {}),
     "vv": ("vocab-vault", {}), "ww": ("weweight", {}),

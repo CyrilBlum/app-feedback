@@ -7,6 +7,70 @@ search:
 
 Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 30.12.2026.
 
+## Clean Contacts
+
+Guide: [Clean Contacts](cleancontacts/index.md)
+
+### iOS 1.0 (5)
+
+Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submission.
+
+#### 1.0 (in development)
+
+- **New.** Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
+- **New.** Groups, smart groups (saved searches with conditions), favourites and My Card.
+- **New.** Search ignores case and accents and finds phone numbers by their digits.
+- **New.** Import from Apple Contacts with groups, and from vCard files (2.1, 3.0, 4.0); export as vCard 3.0 or 4.0, with or without notes and photos.
+- **New.** Look for Duplicates, merge and link cards.
+- **New.** Recently Deleted keeps deleted contacts for 30 days.
+- **New.** Sign in with your Blum account, the same sign-in as Time Tracking Tool, Clever Calendar and Rapid Reminders. On a device where another Blum app is signed in, one tap is enough.
+- **New.** Your contacts sync end-to-end encrypted between your devices. A card changed on two devices keeps both changes.
+- **New.** Shared groups: share a group of contacts with other people, who can view or edit it. Removing someone gives the group a new key.
+- **New.** AI Connector: AI assistants such as Claude can read and, if you allow it, change the address books you choose.
+- **New.** Post-quantum key exchange for every address book: the keys of My Contacts, your settings and shared groups are sealed with X-Wing (ML-KEM-768 and X25519) and signed, also for the AI connector. A group switches by itself once everyone can open the new key; its share sheet shows "Post-Quantum Key Exchange" and what it still waits for. A device refuses an older, unsigned or weaker key and keeps its copy.
+- **New.** Birthdays and anniversaries appear in Clever Calendar when you use it with the same Blum account.
+- **New.** Apple Contacts stays up to date, so Phone, Messages, Mail and caller ID show your cards (Settings › Apple Contacts). Clean Contacts writes your cards there and takes changes made there back; existing cards are matched, not duplicated. A card added in Apple Contacts, for example after a call, arrives in "Added Outside the App". "Changes from Apple Contacts" lists every change made there, with Undo for 30 days. Nothing is deleted in Apple Contacts without your confirmation.
+- **New (Mac).** Three columns, Apple Contacts' keyboard shortcuts, drag cards onto groups, print lists, open cards in their own window, import an Apple Contacts backup with its group list.
+- **New.** Undo and Redo for card edits, new and deleted cards, merges, imports, group changes, favourites and My Card (Mac: Edit › Undo ⌘Z and Redo ⇧⌘Z; iPhone and iPad: shake, three-finger swipe or the list's ⋯ menu).
+- **New.** Import CSV and tab-delimited files with a column for each field (Google Contacts', Outlook's and Apple's column names are recognised by themselves) and LDIF files; export as CSV and LDIF.
+- **New.** Review Duplicates while importing: for each imported card that looks like one already here, keep the old one, take the new one, keep both or update the card here, also for all at once.
+- **New.** Card template (Settings › Template): choose the fields and labels a new card starts with.
+- **New.** Share Contact asks which fields to send; notes stay out unless you choose them, and pronouns are only shared from My Card.
+- **New.** Each address can have its own address format (country or region).
+- **New.** Sub-groups: a group inside a group, which shows the cards of its sub-groups too.
+- **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
+- **New (iPhone and iPad).** Print a card or the shown list.
+
+### Mac 1.0 (5)
+
+Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submission.
+
+#### 1.0 (in development)
+
+- **New.** Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
+- **New.** Groups, smart groups (saved searches with conditions), favourites and My Card.
+- **New.** Search ignores case and accents and finds phone numbers by their digits.
+- **New.** Import from Apple Contacts with groups, and from vCard files (2.1, 3.0, 4.0); export as vCard 3.0 or 4.0, with or without notes and photos.
+- **New.** Look for Duplicates, merge and link cards.
+- **New.** Recently Deleted keeps deleted contacts for 30 days.
+- **New.** Sign in with your Blum account, the same sign-in as Time Tracking Tool, Clever Calendar and Rapid Reminders. On a device where another Blum app is signed in, one tap is enough.
+- **New.** Your contacts sync end-to-end encrypted between your devices. A card changed on two devices keeps both changes.
+- **New.** Shared groups: share a group of contacts with other people, who can view or edit it. Removing someone gives the group a new key.
+- **New.** AI Connector: AI assistants such as Claude can read and, if you allow it, change the address books you choose.
+- **New.** Post-quantum key exchange for every address book: the keys of My Contacts, your settings and shared groups are sealed with X-Wing (ML-KEM-768 and X25519) and signed, also for the AI connector. A group switches by itself once everyone can open the new key; its share sheet shows "Post-Quantum Key Exchange" and what it still waits for. A device refuses an older, unsigned or weaker key and keeps its copy.
+- **New.** Birthdays and anniversaries appear in Clever Calendar when you use it with the same Blum account.
+- **New.** Apple Contacts stays up to date, so Phone, Messages, Mail and caller ID show your cards (Settings › Apple Contacts). Clean Contacts writes your cards there and takes changes made there back; existing cards are matched, not duplicated. A card added in Apple Contacts, for example after a call, arrives in "Added Outside the App". "Changes from Apple Contacts" lists every change made there, with Undo for 30 days. Nothing is deleted in Apple Contacts without your confirmation.
+- **New (Mac).** Three columns, Apple Contacts' keyboard shortcuts, drag cards onto groups, print lists, open cards in their own window, import an Apple Contacts backup with its group list.
+- **New.** Undo and Redo for card edits, new and deleted cards, merges, imports, group changes, favourites and My Card (Mac: Edit › Undo ⌘Z and Redo ⇧⌘Z; iPhone and iPad: shake, three-finger swipe or the list's ⋯ menu).
+- **New.** Import CSV and tab-delimited files with a column for each field (Google Contacts', Outlook's and Apple's column names are recognised by themselves) and LDIF files; export as CSV and LDIF.
+- **New.** Review Duplicates while importing: for each imported card that looks like one already here, keep the old one, take the new one, keep both or update the card here, also for all at once.
+- **New.** Card template (Settings › Template): choose the fields and labels a new card starts with.
+- **New.** Share Contact asks which fields to send; notes stay out unless you choose them, and pronouns are only shared from My Card.
+- **New.** Each address can have its own address format (country or region).
+- **New.** Sub-groups: a group inside a group, which shows the cards of its sub-groups too.
+- **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
+- **New (iPhone and iPad).** Print a card or the shown list.
+
 ## Clever Calendar
 
 Guide: [Clever Calendar](clevercalendar/index.md)
@@ -31,7 +95,7 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
-### Mac 1.0.5 (148)
+### Mac 1.0.5 (149)
 
 Uploaded 30.12.2026; on the App Store: 1.0.1.
 
@@ -157,6 +221,16 @@ Uploaded 30.12.2026; on the App Store: 1.0.1.
 - **Changed.** Subscriptions and opened calendar files are read in the background, so the app stays responsive with large files. A subscription larger than 20 MB is no longer downloaded in full; it stops with an error.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
+
+## Cycloputer
+
+Guide: [Cycloputer](cycloputer/index.md)
+
+### iOS 1.6.4 (142)
+
+Uploaded 30.12.2026; on the App Store: 1.6.3, App Store: prepare for submission.
+
+No changelog entry for this version yet.
 
 ## Muscle Monitor
 
