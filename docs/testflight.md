@@ -17,6 +17,9 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (in development)
 
+- **New.** Settings › Account & Sync › Blum Account has a Name field. Any name you enter there belongs to your Blum account and is what people you share calendars with see, instead of your e-mail address. You can change it at any time.
+- **Changed.** In the activity centre a tap on an entry no longer jumps to the event. Long press it (right-click on the Mac) and choose "Show in Calendar", or "Answer Proposal…" for a proposal waiting for you.
+- **Fixed.** People you share calendars with saw the e-mail address of your Clever Calendar account from before the Blum account. They now see the primary address of your Blum account (or your name, once you set one).
 - **New.** Long press an event (right-click on the Mac) and choose "Convert to Reminder" to turn it into a reminder, or long press a reminder and choose "Convert to Event". Title, date and time, repeat, notes and link are kept; an event's location goes into the reminder's notes. With more than one reminder list or calendar you choose where it goes. A repeating event becomes a reminder from that occurrence on. Undo brings the original back.
 - **New.** Search also finds reminders of Apple Reminders and Rapid Reminders that have no date or whose date lies far ahead or back. Reminders without a date are listed under "Reminders Without a Date"; tapping one opens it in its app.
 - **Changed.** Past search results always start folded under "Past Results", for every new search, instead of remembering whether they were shown last time.
@@ -29,6 +32,9 @@ Uploaded 30.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.5 (in development)
 
+- **New.** Settings › Account & Sync › Blum Account has a Name field. Any name you enter there belongs to your Blum account and is what people you share calendars with see, instead of your e-mail address. You can change it at any time.
+- **Changed.** In the activity centre a tap on an entry no longer jumps to the event. Long press it (right-click on the Mac) and choose "Show in Calendar", or "Answer Proposal…" for a proposal waiting for you.
+- **Fixed.** People you share calendars with saw the e-mail address of your Clever Calendar account from before the Blum account. They now see the primary address of your Blum account (or your name, once you set one).
 - **New.** Long press an event (right-click on the Mac) and choose "Convert to Reminder" to turn it into a reminder, or long press a reminder and choose "Convert to Event". Title, date and time, repeat, notes and link are kept; an event's location goes into the reminder's notes. With more than one reminder list or calendar you choose where it goes. A repeating event becomes a reminder from that occurrence on. Undo brings the original back.
 - **New.** Search also finds reminders of Apple Reminders and Rapid Reminders that have no date or whose date lies far ahead or back. Reminders without a date are listed under "Reminders Without a Date"; tapping one opens it in its app.
 - **Changed.** Past search results always start folded under "Past Results", for every new search, instead of remembering whether they were shown last time.
