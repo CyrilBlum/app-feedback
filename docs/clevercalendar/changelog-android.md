@@ -2,7 +2,11 @@
 
 Changes to the Android app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.1 (15, in development)
+## 1.1 (16, in development)
+
+- Fixed: Ticking off a repeating Rapid Reminders reminder no longer makes it vanish from the day. The reminder moves on to its next date as before, and a ticked-off entry stays on the day you ticked it off (read only, from the last two months).
+
+## 1.1 (15)
 
 - New: Settings › Account › Blum Account has a "Name" field. The name belongs to your Blum account, is the same in all Blum apps and is what people you share calendars with see instead of your e-mail address. You can change it at any time.
 - Changed: In the activity centre a tap on an entry no longer opens the event. Touch and hold it and choose "Show in Calendar", "Answer Proposal…" for a proposal waiting for you, or "Mark as Read".

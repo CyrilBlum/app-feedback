@@ -5,6 +5,9 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.5 (in development)
 
+- **Changed.** A ticked-off entry or a later date of a repeating reminder opens the reminder's own form, where you change its title, date, repeat, notes and list, instead of only its details with "Open in Rapid Reminders". A note at the top says that the changes apply to the repeating reminder.
+- **Fixed (Mac).** With calendar groups, clicking a calendar in the sidebar selected nothing; only Rapid Reminders lists could be selected, so new items stayed reminders. Clicking a calendar selects it again, and new events go there (fixed in build 146).
+- **Fixed.** Ticking off a repeating Rapid Reminders reminder no longer makes it vanish from the day. The reminder moves on to its next date as before, and a ticked-off entry stays on the day you ticked it off (read only, from the last two months).
 - **New.** Settings › Account & Sync › Blum Account has a Name field. Any name you enter there belongs to your Blum account, is the same in Time Tracking Tool and Rapid Reminders, and is what people you share calendars with see, instead of your e-mail address. You can change it at any time.
 - **Changed.** In the activity centre a tap on an entry no longer jumps to the event. Long press it (right-click on the Mac) and choose "Show in Calendar", or "Answer Proposal…" for a proposal waiting for you.
 - **Fixed.** People you share calendars with saw the e-mail address of your Clever Calendar account from before the Blum account. They now see the primary address of your Blum account (or your name, once you set one).

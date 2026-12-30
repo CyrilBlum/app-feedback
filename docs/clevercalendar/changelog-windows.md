@@ -2,7 +2,11 @@
 
 Changes to the Windows app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.0 (11, in development)
+## 1.0 (12, in development)
+
+- Fixed: Ticking off a repeating Rapid Reminders reminder no longer makes it vanish from the day. The reminder moves on to its next date as before, and a ticked-off entry stays on the day you ticked it off (read only, from the last two months).
+
+## 1.0 (11)
 
 - New: Settings › Account & Sync › Blum Account has a "Name" field instead of "Display Name". The name belongs to your Blum account, is the same in all Blum apps and is what people you share calendars with see instead of your e-mail address. You can change it at any time.
 - New: Right-click an entry in the Activity window and choose "Show in Calendar", "Answer Proposal…" for a proposal waiting for you, or "Mark as Read".
