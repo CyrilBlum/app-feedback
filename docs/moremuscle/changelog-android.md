@@ -4,6 +4,7 @@ Changes to the Android app of Muscle Monitor, newest first. The entries describe
 
 ## 1.1 (in development)
 
+- Fixed: Dumbbells, kettlebells and machines logged per side no longer get a 20 kg bar added in the Overview, Progress, goals, muscle volume and 1RM charts: 2 x 26 kg dumbbells count as 52 kg, not 72 kg. Only barbell, landmine, trap bar and EZ bar exercises add their bar (as the iPhone app).
 - Changed: The 18 partner exercises and partner stretches show the partner in the 3D demonstrations, for example holding the ankles, pressing a knee or the upper back, or holding the towel, instead of leaving the partner out or hinting at it with grey shapes (as iPhone 1.0.6 (34)).
 - Changed: Cables and bands in the 3D demonstrations run around the body instead of through it, for example in band good mornings, front cable raises and rope crunches (as iPhone 1.0.6 (34)).
 - Changed: The previous values in a running workout appear faster with a long training history.

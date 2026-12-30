@@ -144,14 +144,15 @@ Uploaded 30.12.2026; on the App Store: 1.0.1.
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.7 (35)
+### iOS 1.0.7 (36)
 
-Uploaded 29.12.2026; on the App Store: 1.0.6.
+Uploaded 30.12.2026; on the App Store: 1.0.6.
 
 #### 1.0.7
 
 ##### Fixed
 
+- **Dumbbells without a bar.** Dumbbells logged per side no longer count a barbell: in progress, goals, charts and muscle volume, 2 × 26 kg dumbbells are 52 kg, not 72 kg.
 - **Watch widget preview in German.** The preview of the Apple Watch widget in the widget gallery shows its example exercise in German when the watch is set to German.
 
 ## Nifty Notes

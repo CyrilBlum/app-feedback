@@ -6,6 +6,7 @@ The same changes are listed in Settings › Feedback and Development › What's 
 
 ### Fixed
 
+- **Dumbbells without a bar.** Dumbbells logged per side no longer count a barbell: in progress, goals, charts and muscle volume, 2 × 26 kg dumbbells are 52 kg, not 72 kg.
 - **Watch widget preview in German.** The preview of the Apple Watch widget in the widget gallery shows its example exercise in German when the watch is set to German.
 
 ## 1.0.6
