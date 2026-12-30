@@ -2,7 +2,11 @@
 
 Changes to the Windows app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.0 (12, in development)
+## 1.0 (13, in development)
+
+- Changed: A ticked-off entry or a later date of a repeating Rapid Reminders reminder opens the reminder's own window, where you change its title, date, notes and list, instead of only its details. A note at the top says that the changes apply to the repeating reminder. Lists you may only view keep the details.
+
+## 1.0 (12)
 
 - Fixed: Ticking off a repeating Rapid Reminders reminder no longer makes it vanish from the day. The reminder moves on to its next date as before, and a ticked-off entry stays on the day you ticked it off (read only, from the last two months).
 
