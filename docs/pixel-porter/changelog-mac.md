@@ -11,6 +11,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### Improved
 
+- **Server Additions: keep or delete, on one page.** New files on the server: for each file you choose Keep, which downloads it into Pixel Porter and Apple Photos, or Delete, which moves it to the Server Bin; Keep on Server is gone. The download shows how much is done, the speed and the time left, and the result appears in the window instead of a message. *(Server Additions)*
 - **Server file imports and clean-ups show their progress.** Importing server files into Apple Photos or moving them to the Server Bin now shows a bar with file n of m and the current file name, instead of only a spinner. The help for Import also says that imported photos use iCloud Photos space only if you use iCloud Photos. *(Server Additions)*
 - **Decide for all photos deleted on the server at once.** Sync › Deleted on Server lists photos whose server copy was removed, for example after cleaning up on the iPhone. Each row now shows the photo and its date, and buttons above the list keep and re-upload all of them or delete all of them from Apple Photos after one question naming the count. *(Sync)*
 - **Activity log in your language.** Recent Activity on the Sync page and the activity log in Server History now show each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written.

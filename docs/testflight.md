@@ -302,8 +302,13 @@ Uploaded 30.12.2026; on the App Store: 1.2.5.
 
 #### 1.2.6 (2026-12-29)
 
+##### New
+
+- **The Server Bin empties itself.** Items in the Server Bin older than the days set in Settings › Server Bin Retention are now deleted automatically after a sync. To keep everything until you empty the Bin yourself, turn off Empty Server Bin Automatically. *(Settings)*
+
 ##### Improved
 
+- **Server Additions: keep or delete, on one page.** New files on the server now open on a page instead of a window that could close during an import. For each file you choose Keep, which downloads it into Pixel Porter and Apple Photos, or Delete, which moves it to the Server Bin; Keep on Server is gone. The download runs on the same page and shows how much is done, the speed and the time left. *(Server Additions)*
 - **Keep the screen on during long transfers.** When the iPhone locks, iOS pauses Pixel Porter within seconds, so long imports of server files stopped. A new switch in Settings, on by default, keeps the screen on while a sync, an import, a restore or a clean-up runs; imports, restores and clean-ups now do this too, not only syncs. *(Settings)*
 - **Server file imports and clean-ups show their progress.** Importing server files into Apple Photos or moving them to the Server Bin now shows a bar with file n of m and the current file name, instead of only a spinner. The help for Import also says that imported photos use iCloud Photos space only if you use iCloud Photos. *(Server Additions)*
 - **Activity log in your language.** Settings › Activity Audit Log now shows each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written. *(Settings)*
@@ -330,6 +335,7 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 
 ##### Improved
 
+- **Server Additions: keep or delete, on one page.** New files on the server: for each file you choose Keep, which downloads it into Pixel Porter and Apple Photos, or Delete, which moves it to the Server Bin; Keep on Server is gone. The download shows how much is done, the speed and the time left, and the result appears in the window instead of a message. *(Server Additions)*
 - **Server file imports and clean-ups show their progress.** Importing server files into Apple Photos or moving them to the Server Bin now shows a bar with file n of m and the current file name, instead of only a spinner. The help for Import also says that imported photos use iCloud Photos space only if you use iCloud Photos. *(Server Additions)*
 - **Decide for all photos deleted on the server at once.** Sync › Deleted on Server lists photos whose server copy was removed, for example after cleaning up on the iPhone. Each row now shows the photo and its date, and buttons above the list keep and re-upload all of them or delete all of them from Apple Photos after one question naming the count. *(Sync)*
 - **Activity log in your language.** Recent Activity on the Sync page and the activity log in Server History now show each entry, its category and its level in the app's language, for example the summary at the end of a sync. Exported logs stay in English, so support can read them, and entries from older versions stay as they were written.
