@@ -2,6 +2,11 @@
 
 Changes to the Android app of Vocab Vault, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
+## 1.1.3 (30.12.2026)
+
+In step with iOS 1.1.5 (26).
+- Improved: New colour. Owner request of 30.12.2026 to swap the accent colours of Vocab Vault and Cycloputer: the accent is the red-brown #AA544B instead of amber, and the launcher icon shows the book in red-brown on a light rose wash.
+
 ## 1.1.2 (27.12.2026)
 
 In step with iOS 1.1.4 (23).

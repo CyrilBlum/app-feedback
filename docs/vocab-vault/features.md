@@ -1,6 +1,6 @@
 # Features
 
-These are real app captures of version 1.1, taken on 04.12.2026 in a new iPhone 17 Pro simulator running iOS 26.5 (first captured with version 1.0 (10) on 14.11.2026, retaken in the new colours). The English/Spanish word pairs, progress and tags are fictional. No camera, photo library or personal vocabulary was used. Orange numbers match the explanations beside each screen.
+These are real app captures of version 1.1.5, taken on 30.12.2026 in a new iPhone 17 Pro simulator running iOS 26.5 (first captured with version 1.0 (10) on 14.11.2026, retaken in the red-brown app colour of 1.1.5). The English/Spanish word pairs, progress and tags are fictional. No camera, photo library or personal vocabulary was used. Orange numbers match the explanations beside each screen.
 
 ## Learn dashboard
 

@@ -2,6 +2,12 @@
 
 Generated from the app's update history, also shown in Settings › About › What's New. Entries describe implemented changes and do not confirm App Store availability.
 
+## 1.1.5 (2026-12-30)
+
+### Improved
+
+- New colour: red-brown. Vocab Vault has a new colour. The app icon shows the book in red-brown on a light rose background, and buttons, selections and progress use the same red-brown instead of amber, in dark mode a light rose with dark labels. (Home Screen and whole app)
+
 ## 1.1.4 (2026-12-27)
 
 ### Improved

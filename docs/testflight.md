@@ -11,7 +11,7 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (5)
+### iOS 1.0 (6)
 
 Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -42,7 +42,7 @@ Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submissio
 - **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
 - **New (iPhone and iPad).** Print a card or the shown list.
 
-### Mac 1.0 (5)
+### Mac 1.0 (6)
 
 Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -298,7 +298,7 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (165)
+### iOS 1.2.6 (166)
 
 Uploaded 30.12.2026; on the App Store: 1.2.5.
 
@@ -490,3 +490,17 @@ Uploaded 30.12.2026; on the App Store: 1.4.4.
 Uploaded 30.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.
+
+## Vocab Vault
+
+Guide: [Vocab Vault](vocab-vault/index.md)
+
+### iOS 1.1.5 (26)
+
+Uploaded 30.12.2026; on the App Store: 1.1.4, App Store: waiting for review.
+
+#### 1.1.5 (2026-12-30)
+
+##### Improved
+
+- New colour: red-brown. Vocab Vault has a new colour. The app icon shows the book in red-brown on a light rose background, and buttons, selections and progress use the same red-brown instead of amber, in dark mode a light rose with dark labels. (Home Screen and whole app)
