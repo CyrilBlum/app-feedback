@@ -2,7 +2,11 @@
 
 Changes to the Windows app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.0 (14, in development)
+## 1.0 (15, in development)
+
+- New: Birthdays can come from Clean Contacts. With Clean Contacts on your Blum account, Settings › Birthdays › Birthdays From offers Clean Contacts next to a contacts file. Birthdays and anniversaries then appear in the read-only Birthdays calendar, read end-to-end encrypted through your Blum account, and the window of one offers "Open in Clean Contacts".
+
+## 1.0 (14)
 
 - Changed: Calendars you share with the AI connector now also get post-quantum keys (X-Wing), once the server has given the connector such a key and every device of your account has this version. The server still holds the connector's keys and can read these calendars while the connector has access; the calendar's Encryption section says so.
 
@@ -48,7 +52,7 @@ Changes to the Windows app of Clever Calendar, newest first. The entries describ
 - Changed: the calendars of a group are indented in the sidebar, as on the Mac, so calendars after a group no longer look like part of it.
 - Changed: Cancel on the Blum sign-in, Create Blum Account and Change Password asks "Discard what you typed?" once you have typed something. The AI connector asks for your authentication code too when the server needs it, and keeps your password. The recovery key text suggests writing it down or saving it in a password manager.
 - New: Time Tracking Tool gets your account calendars through the server while it uses your Blum account: Clever Calendar uploads an end-to-end encrypted copy after each sync, as on iPhone and Mac.
-- New: an empty calendar list offers Import.ics File…, Subscribe… and Sign In to Blum Account…. Sharing with an address that has no Clever Calendar account offers Copy Invitation and E-mail Invitation… with a link to the app.
+- New: an empty calendar list offers Import .ics File…, Subscribe… and Sign In to Blum Account…. Sharing with an address that has no Clever Calendar account offers Copy Invitation and E-mail Invitation… with a link to the app.
 - New: search finds "Müller" when you type "Muller".
 - New: Delete Blum Account… in Settings › Account & Sync deletes your Clever Calendar data on the server and then the Blum account; if another app still has data on it, Clever Calendar says which one to open first. Lost Your Authenticator App? in the sign-in turns two-factor authentication off after 7 days with your recovery key and a code by e-mail.
 - Changed: the German texts use the same words as on iPhone and Mac (Ereignis, Synchronisierung, Zuletzt gelöscht, Eigentümerin oder Eigentümer).
@@ -93,7 +97,7 @@ Changes to the Windows app of Clever Calendar, newest first. The entries describ
 
 ## 1.0 (1)
 
-- New: Clever Calendar for Windows, with the day, week, month, year and list views, repeating events, alerts as Windows notifications, subscriptions,.ics import and export, and the same end-to-end encrypted account as on Mac, iPhone and Android, so your calendars sync between all of them.
+- New: Clever Calendar for Windows, with the day, week, month, year and list views, repeating events, alerts as Windows notifications, subscriptions, .ics import and export, and the same end-to-end encrypted account as on Mac, iPhone and Android, so your calendars sync between all of them.
 - New: Clever Calendar keeps running in the notification area after its window closes, so alerts still arrive; its icon there offers New Event, Today and the next events.
 - New: Share calendars with other people, answer invitations and proposals, and follow their changes in the activity centre (Ctrl+Shift+A), as on the Mac.
 - New: Clever Calendar starts with Windows, with only its icon in the notification area, so alerts also arrive after a restart. Settings › General › Open at Login turns it off.

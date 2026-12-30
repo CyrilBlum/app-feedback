@@ -5,6 +5,7 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.5 (in development)
 
+- **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
 - **Changed.** Calendars you share with the AI connector now also get post-quantum keys. Their key is sealed with X-Wing (ML-KEM-768 and X25519) for every member, the AI connector included, and signed by your account, once all your devices have this version. The server can still read the calendars you give the connector, as before.
 - **Changed.** A ticked-off entry or a later date of a repeating reminder opens the reminder's own form, where you change its title, date, repeat, notes and list, instead of only its details with "Open in Rapid Reminders". A note at the top says that the changes apply to the repeating reminder.
 - **Fixed (Mac).** With calendar groups, clicking a calendar in the sidebar selected nothing; only Rapid Reminders lists could be selected, so new items stayed reminders. Clicking a calendar selects it again, and new events go there (fixed in build 146).

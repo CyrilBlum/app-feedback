@@ -2,7 +2,11 @@
 
 Changes to the Android app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.1 (18, in development)
+## 1.1 (19, in development)
+
+- New: Birthdays can come from Clean Contacts. With "Show Birthdays" on and Clean Contacts on your Blum account, Settings › Accounts › Birthdays From offers Clean Contacts next to the contacts on this device (on Windows, next to a contacts file). Birthdays and anniversaries then appear in the read-only Birthdays calendar, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
+
+## 1.1 (18)
 
 - Changed: Calendars you share with the AI connector now also get post-quantum keys (X-Wing), once the server has given the connector such a key and every device of your account has this version. The server still holds the connector's keys and can read these calendars while the connector has access; the calendar's Encryption section says so.
 
@@ -46,7 +50,7 @@ Changes to the Android app of Clever Calendar, newest first. The entries describ
 - New: the location of an event has a search button: it looks the typed place up in OpenStreetMap and offers up to five places and addresses. Nothing is sent while you type. Turn it off in Settings › New Events › Search Places.
 - Changed: Cancel on the Blum sign-in, Create Blum Account and Change Password asks "Discard what you typed?" once you have typed something. The AI connector asks for your authentication code too when the server needs it, and keeps your password. The recovery key text suggests writing it down or saving it in a password manager.
 - New: Time Tracking Tool gets your account calendars through the server while it uses your Blum account: Clever Calendar uploads an end-to-end encrypted copy after each sync, as on iPhone and Mac.
-- New: an empty calendar list offers Import.ics File…, Subscribe… and Sign In to Blum Account…. Sharing with an address that has no Clever Calendar account offers the system share sheet with a link to the app.
+- New: an empty calendar list offers Import .ics File…, Subscribe… and Sign In to Blum Account…. Sharing with an address that has no Clever Calendar account offers the system share sheet with a link to the app.
 - New: Settings › About › Help opens the user guide. The list view loads further years when you scroll past a year back or two years ahead. Search finds "Müller" when you type "Muller". A changed calendar name is kept when you leave its page with the back arrow.
 - New: Delete Blum Account… on the Account page deletes your Clever Calendar data on the server and then the Blum account; if another app still has data on it, Clever Calendar says which one to open first. Lost Your Authenticator App? in the sign-in turns two-factor authentication off after 7 days with your recovery key and a code by e-mail.
 - Changed: the German texts use the same words as on iPhone and Mac (Ereignis, Synchronisierung, Zuletzt gelöscht, Eigentümerin oder Eigentümer).
@@ -103,7 +107,7 @@ Changes to the Android app of Clever Calendar, newest first. The entries describ
 - Changed: proposals, answers and changes in shared calendars are signed with your account's signing keys, and other people's are checked; entries that are not signed by the person they name show "Unverified" (as in Clever Calendar 97). The activity centre also lists changes of access and of ownership.
 - Changed: every record carries a revision inside its encryption and this device refuses an older copy of a record than it has already seen, so a server cannot replay earlier versions of your events (as in Clever Calendar 97).
 - New: week start, week numbers, time zone support and the default alerts follow your account, as in Clever Calendar 99: change one on a device and the others take it. Nothing is sent until you change a setting.
-- New: Settings › Your Data has Export All (chosen calendars as one.zip with one.ics file each, with progress and Cancel) and Delete All Data (local calendars, your own account calendars and your subscriptions; signed in, your password is checked first), as in Clever Calendar 66.
+- New: Settings › Your Data has Export All (chosen calendars as one .zip with one .ics file each, with progress and Cancel) and Delete All Data (local calendars, your own account calendars and your subscriptions; signed in, your password is checked first), as in Clever Calendar 66.
 - New: Account › Recently Deleted lists events and calendars deleted from your account in the last 30 days, with Restore (as in Clever Calendar 53). More than 20 event deletions in one sync wait for your confirmation (Delete or Keep Them).
 - New: Copy and Cut also put the event on the system clipboard as readable text (title, date and time, location, calendar, repeat rule, URL, notes), as in Clever Calendar 55 for iPhone and Mac.
 - Changed: events of a day or more with times are drawn in the hours of each day instead of the all-day area; switching "All-day" off for several days gives 08:00 on the first to 20:00 on the last day (Clever Calendar 100).
@@ -120,4 +124,4 @@ Changes to the Android app of Clever Calendar, newest first. The entries describ
 
 ## 1.0 (in development)
 
-- New: Clever Calendar for Android. Day, week, month, year and list views, events with repeats, alerts and time zones, several calendars with colours, import and export of.ics files, subscribed calendars with attachments, alerts as notifications, the account with end-to-end encrypted sync to iPhone, iPad and Mac, sharing with invitations, published links, the activity centre with proposals, undo and redo, widgets, English and German.
+- New: Clever Calendar for Android. Day, week, month, year and list views, events with repeats, alerts and time zones, several calendars with colours, import and export of .ics files, subscribed calendars with attachments, alerts as notifications, the account with end-to-end encrypted sync to iPhone, iPad and Mac, sharing with invitations, published links, the activity centre with proposals, undo and redo, widgets, English and German.

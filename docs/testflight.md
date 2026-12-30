@@ -11,12 +11,13 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.5 (147)
+### iOS 1.0.5 (149)
 
 Uploaded 30.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (in development)
 
+- **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
 - **Changed.** Calendars you share with the AI connector now also get post-quantum keys. Their key is sealed with X-Wing (ML-KEM-768 and X25519) for every member, the AI connector included, and signed by your account, once all your devices have this version. The server can still read the calendars you give the connector, as before.
 - **Changed.** A ticked-off entry or a later date of a repeating reminder opens the reminder's own form, where you change its title, date, repeat, notes and list, instead of only its details with "Open in Rapid Reminders". A note at the top says that the changes apply to the repeating reminder.
 - **Fixed (Mac).** With calendar groups, clicking a calendar in the sidebar selected nothing; only Rapid Reminders lists could be selected, so new items stayed reminders. Clicking a calendar selects it again, and new events go there (fixed in build 146).
@@ -30,12 +31,13 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
-### Mac 1.0.5 (147)
+### Mac 1.0.5 (148)
 
 Uploaded 30.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.5 (in development)
 
+- **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
 - **Changed.** Calendars you share with the AI connector now also get post-quantum keys. Their key is sealed with X-Wing (ML-KEM-768 and X25519) for every member, the AI connector included, and signed by your account, once all your devices have this version. The server can still read the calendars you give the connector, as before.
 - **Changed.** A ticked-off entry or a later date of a repeating reminder opens the reminder's own form, where you change its title, date, repeat, notes and list, instead of only its details with "Open in Rapid Reminders". A note at the top says that the changes apply to the repeating reminder.
 - **Fixed (Mac).** With calendar groups, clicking a calendar in the sidebar selected nothing; only Rapid Reminders lists could be selected, so new items stayed reminders. Clicking a calendar selects it again, and new events go there (fixed in build 146).
@@ -160,7 +162,7 @@ Uploaded 30.12.2026; on the App Store: 1.0.1.
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.8 (37)
+### iOS 1.0.8 (38)
 
 Uploaded 30.12.2026; on the App Store: 1.0.6.
 
