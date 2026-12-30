@@ -11,7 +11,7 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.5 (142)
+### iOS 1.0.5 (147)
 
 Uploaded 30.12.2026; on the App Store: 1.0.4.
 
@@ -29,7 +29,7 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
-### Mac 1.0.5 (143)
+### Mac 1.0.5 (147)
 
 Uploaded 30.12.2026; on the App Store: 1.0.1.
 
@@ -168,6 +168,10 @@ Uploaded 30.12.2026; on the App Store: 1.0.6.
 
 - **Weight goals.** Plan phases to build up, cut or hold your weight with a start, an end and a target weight. The Overview shows today's target with a range of ± 0.5 kg, the weekly change and whether the mean of your last 7 weigh-ins is in range, with a chart. Weight goals sync with your account.
 - **DXA scans and nutrition log.** Your account can hold DXA body composition scans and a nutrition log, for example imported from other apps. They sync, can be deleted under Settings › Your Data and appear in the web view.
+
+##### Improved
+
+- **AI connector with post-quantum keys.** Turning on the AI connector now seals your account's key for the server with X-Wing, a post-quantum method, instead of X25519. A connector you turned on earlier changes over the next time you open Settings › AI Assistants › AI Connector.
 
 #### 1.0.7
 
