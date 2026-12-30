@@ -17,6 +17,7 @@ Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submissio
 
 #### 1.0 (in development)
 
+- **Fixed.** About › Privacy now describes the Blum account, sync and the Apple Contacts option; "My Contacts" appears in the app's language also after sign-in.
 - **New.** Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
 - **New.** Groups, smart groups (saved searches with conditions), favourites and My Card.
 - **New.** Search ignores case and accents and finds phone numbers by their digits.
@@ -47,6 +48,7 @@ Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submissio
 
 #### 1.0 (in development)
 
+- **Fixed.** About › Privacy now describes the Blum account, sync and the Apple Contacts option; "My Contacts" appears in the app's language also after sign-in.
 - **New.** Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
 - **New.** Groups, smart groups (saved searches with conditions), favourites and My Card.
 - **New.** Search ignores case and accents and finds phone numbers by their digits.
@@ -322,7 +324,7 @@ Uploaded 30.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (47)
+### Mac 1.0.6 (48)
 
 Uploaded 30.12.2026; on the App Store: 1.0.4.
 

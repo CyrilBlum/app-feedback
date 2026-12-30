@@ -5,6 +5,7 @@ Changes to Clean Contacts for iPhone, iPad and Mac, newest first. These entries 
 
 ## 1.0 (in development)
 
+- **Fixed.** About › Privacy now describes the Blum account, sync and the Apple Contacts option; "My Contacts" appears in the app's language also after sign-in.
 - **New.** Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
 - **New.** Groups, smart groups (saved searches with conditions), favourites and My Card.
 - **New.** Search ignores case and accents and finds phone numbers by their digits.
