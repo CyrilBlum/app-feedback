@@ -20,6 +20,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Fixed
 
+- **Large videos no longer end the app during an import.** Importing a server file or restoring a photo loaded the whole file into memory first, so a video of several gigabytes made iOS end Pixel Porter and the import failed without a reason. Files now go straight to storage. While one large file transfers, the progress shown by iOS keeps moving. *(Sync)*
 - **Lost import records no longer cause second uploads.** If Pixel Porter ended during an import, for example when the app was updated, the next sync now links the imported photos to their server file before it uploads anything, so they are not sent a second time. *(Sync)*
 - **The Sync screen shows imports from linked folders.** While a sync imports new files from a linked server folder, the Sync screen says "Importing from the Server…" with a bar and the file count instead of "Checking Server Manifest…". The progress shown by iOS while the iPhone is locked counts the files too. *(Sync)*
 - **Remove photos that came in twice.** Photos imported again after Pixel Porter ended during an import can be in Apple Photos more than once. Server Additions › Duplicates removes the extra copies (iOS asks first; they stay in Recently Deleted for 30 days) and moves their second uploads to the Server Bin. A linked folder no longer imports a file that is already in your library. *(Sync)*
