@@ -65,7 +65,7 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 - **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
 - **New (iPhone and iPad).** Print a card or the shown list.
 
-### Mac 1.0 (13)
+### Mac 1.0 (14)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -584,6 +584,7 @@ Uploaded 31.12.2026; on the App Store: 1.1.5.
 ##### Improved
 
 - Clearer pronunciation. Vocab Vault now speaks with the best voice installed for each language, Premium or Enhanced when you have downloaded one, and no longer reads layout marks such as dashes between word forms, slashes, ellipses or the tatweel of Arabic letter forms. Settings shows the voice of each language you learn, with a sample to listen to. (Settings › Audio and Speech)
+- Calmer look. Emojis gave way to clean symbols, languages show a short code such as AR or DE instead of a flag, and messages and achievements are worded plainly. (Throughout the app)
 
 #### 1.2 (2026-12-31)
 

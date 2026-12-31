@@ -12,6 +12,7 @@ Generated from the app's update history, also shown in Settings › About › Wh
 ### Improved
 
 - Clearer pronunciation. Vocab Vault now speaks with the best voice installed for each language, Premium or Enhanced when you have downloaded one, and no longer reads layout marks such as dashes between word forms, slashes, ellipses or the tatweel of Arabic letter forms. Settings shows the voice of each language you learn, with a sample to listen to. (Settings › Audio and Speech)
+- Calmer look. Emojis gave way to clean symbols, languages show a short code such as AR or DE instead of a flag, and messages and achievements are worded plainly. (Throughout the app)
 
 ## 1.2 (2026-12-31)
 
