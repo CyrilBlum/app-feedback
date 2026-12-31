@@ -25,12 +25,13 @@ Uploaded 31.12.2026; on the App Store: 1.6.2.
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (15)
+### iOS 1.0 (16)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
 #### 1.0 (in development)
 
+- **Fixed.** Cards Apple Contacts does not let Clean Contacts change no longer show as a sync problem. On the Mac, Apple Contacts refuses changes to cards that have a note there, because Clean Contacts has no permission for notes on the Mac yet. These cards stay as they are in Clean Contacts with all your changes, Settings › Apple Contacts lists them under "Not Changed in Apple Contacts" with the reason, and Clean Contacts tries again every 15 minutes.
 - **Fixed.** On the Mac, keeping Apple Contacts up to date failed with "Cocoa error 134092" and the first sync never finished. Clean Contacts no longer writes notes to Apple Contacts on the Mac, where macOS does not allow it for this app, and it saves in batches: a card Apple Contacts refuses no longer stops the others, it is tried again after 15 minutes, and the sync status says how many cards were not accepted.
 - **New.** Archive faster. Swipe left on a contact (with two fingers on the Mac trackpad) to archive it, or touch and hold it on iPhone and iPad and choose Archive; the Mac also has an Archive button in the toolbar above the list for the selected contacts and Card › Archive (Control-Command-A). In the Archive the same gestures and buttons unarchive. Each step can be undone. Tags whose contacts are all archived no longer appear in the sidebar; they show below the Archive while it is open, with the number of archived contacts, so you can filter the Archive by tag. A tag with at least one contact outside the Archive stays in the sidebar and counts only those.
 - **Fixed.** Continue on the welcome screen no longer waits for the first sync with Apple Contacts, which can take minutes with many cards; the screen closes at once and the sync shows in the sync status.
@@ -72,6 +73,7 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 
 #### 1.0 (in development)
 
+- **Fixed.** Cards Apple Contacts does not let Clean Contacts change no longer show as a sync problem. On the Mac, Apple Contacts refuses changes to cards that have a note there, because Clean Contacts has no permission for notes on the Mac yet. These cards stay as they are in Clean Contacts with all your changes, Settings › Apple Contacts lists them under "Not Changed in Apple Contacts" with the reason, and Clean Contacts tries again every 15 minutes.
 - **Fixed.** On the Mac, keeping Apple Contacts up to date failed with "Cocoa error 134092" and the first sync never finished. Clean Contacts no longer writes notes to Apple Contacts on the Mac, where macOS does not allow it for this app, and it saves in batches: a card Apple Contacts refuses no longer stops the others, it is tried again after 15 minutes, and the sync status says how many cards were not accepted.
 - **New.** Archive faster. Swipe left on a contact (with two fingers on the Mac trackpad) to archive it, or touch and hold it on iPhone and iPad and choose Archive; the Mac also has an Archive button in the toolbar above the list for the selected contacts and Card › Archive (Control-Command-A). In the Archive the same gestures and buttons unarchive. Each step can be undone. Tags whose contacts are all archived no longer appear in the sidebar; they show below the Archive while it is open, with the number of archived contacts, so you can filter the Archive by tag. A tag with at least one contact outside the Archive stays in the sidebar and counts only those.
 - **Fixed.** Continue on the welcome screen no longer waits for the first sync with Apple Contacts, which can take minutes with many cards; the screen closes at once and the sync shows in the sync status.
@@ -368,7 +370,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (55)
+### Mac 1.0.6 (56)
 
 Uploaded 31.12.2026; on the App Store: 1.0.4.
 
