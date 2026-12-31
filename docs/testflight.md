@@ -423,9 +423,9 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.2 (73)
+### iOS 1.5.2 (74)
 
-Uploaded 30.12.2026; on the App Store: 1.5.1.
+Uploaded 31.12.2026; on the App Store: 1.5.1.
 
 #### 1.5.2 (2026-12-30)
 
