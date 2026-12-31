@@ -11,6 +11,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### Improved
 
+- **Progress bars follow the data, not the file count.** Imports from the server, restores to this Mac and the checksum check of Free Up Space now move their bar by the megabytes transferred, with speed and time left, so a large video no longer holds the bar still for minutes.
 - **Pixel Porter says where it was ended.** If Pixel Porter is ended during a sync, an import, a move to the Server Bin or a restore, the app says so when it opens again: which step it was, the last file and the likely reason.
 - **Server Additions: keep or delete, on one page.** New files on the server: for each file you choose Keep, which downloads it into Pixel Porter and Apple Photos, or Delete, which moves it to the Server Bin; Keep on Server is gone. The download shows how much is done, the speed and the time left, and the result appears in the window instead of a message. *(Server Additions)*
 - **Server file imports and clean-ups show their progress.** Importing server files into Apple Photos or moving them to the Server Bin now shows a bar with file n of m and the current file name, instead of only a spinner. The help for Import also says that imported photos use iCloud Photos space only if you use iCloud Photos. *(Server Additions)*

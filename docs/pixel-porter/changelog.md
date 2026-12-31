@@ -13,6 +13,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Improved
 
+- **Progress bars follow the data, not the file count.** Imports from the server, linked folders, restores and the checksum check of Free Up Space now move their bar by the megabytes transferred, with speed and time left, so a large video no longer holds the bar still for minutes. The system progress while the iPhone is locked counts in megabytes too. *(Sync)*
 - **Progress on the Lock Screen for every transfer.** Freeing up space, restoring a photo from the Server Bin and applying edits from the Mac now also keep running when your iPhone locks and show their progress there, like syncs, imports and restores. *(Sync)*
 - **Pixel Porter says where it was ended.** If iOS, an update or you end Pixel Porter during a sync, an import, a move to the Server Bin or a restore, the app says so when it opens again: which step it was, the last file and the likely reason. Before, only the system showed "Import failed", without a reason. *(Sync)*
 - **Server Additions: keep or delete, on one page.** New files on the server now open on a page instead of a window that could close during an import. For each file you choose Keep, which downloads it into Pixel Porter and Apple Photos, or Delete, which moves it to the Server Bin; Keep on Server is gone. The download runs on the same page and shows how much is done, the speed and the time left. *(Server Additions)*

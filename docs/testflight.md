@@ -317,6 +317,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 
 ##### Improved
 
+- **Progress bars follow the data, not the file count.** Imports from the server, linked folders, restores and the checksum check of Free Up Space now move their bar by the megabytes transferred, with speed and time left, so a large video no longer holds the bar still for minutes. The system progress while the iPhone is locked counts in megabytes too. *(Sync)*
 - **Progress on the Lock Screen for every transfer.** Freeing up space, restoring a photo from the Server Bin and applying edits from the Mac now also keep running when your iPhone locks and show their progress there, like syncs, imports and restores. *(Sync)*
 - **Pixel Porter says where it was ended.** If iOS, an update or you end Pixel Porter during a sync, an import, a move to the Server Bin or a restore, the app says so when it opens again: which step it was, the last file and the likely reason. Before, only the system showed "Import failed", without a reason. *(Sync)*
 - **Server Additions: keep or delete, on one page.** New files on the server now open on a page instead of a window that could close during an import. For each file you choose Keep, which downloads it into Pixel Porter and Apple Photos, or Delete, which moves it to the Server Bin; Keep on Server is gone. The download runs on the same page and shows how much is done, the speed and the time left. *(Server Additions)*
@@ -354,6 +355,7 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 ##### Improved
 
+- **Progress bars follow the data, not the file count.** Imports from the server, restores to this Mac and the checksum check of Free Up Space now move their bar by the megabytes transferred, with speed and time left, so a large video no longer holds the bar still for minutes.
 - **Pixel Porter says where it was ended.** If Pixel Porter is ended during a sync, an import, a move to the Server Bin or a restore, the app says so when it opens again: which step it was, the last file and the likely reason.
 - **Server Additions: keep or delete, on one page.** New files on the server: for each file you choose Keep, which downloads it into Pixel Porter and Apple Photos, or Delete, which moves it to the Server Bin; Keep on Server is gone. The download shows how much is done, the speed and the time left, and the result appears in the window instead of a message. *(Server Additions)*
 - **Server file imports and clean-ups show their progress.** Importing server files into Apple Photos or moving them to the Server Bin now shows a bar with file n of m and the current file name, instead of only a spinner. The help for Import also says that imported photos use iCloud Photos space only if you use iCloud Photos. *(Server Additions)*
@@ -423,7 +425,7 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.2 (74)
+### iOS 1.5.2 (75)
 
 Uploaded 31.12.2026; on the App Store: 1.5.1.
 
