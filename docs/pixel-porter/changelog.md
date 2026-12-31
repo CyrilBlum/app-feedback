@@ -23,6 +23,8 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Fixed
 
+- **Imported photos keep the date they were taken.** Photos and videos imported from the server now get the capture date stored in the file instead of the date the file last changed on the server, so an old photo no longer shows up as the newest. WEBP pictures go into Apple Photos as JPEG; the file on the server stays as it is. *(Sync)*
+- **Large downloads continue after a dropped connection.** When the connection breaks off during a download, Pixel Porter now continues from where it stopped, up to eight times, instead of failing and starting from zero at the next sync. Large videos over the internet often never arrived before. *(Sync)*
 - **Large videos no longer end the app during an import.** Importing a server file or restoring a photo loaded the whole file into memory first, so a video of several gigabytes made iOS end Pixel Porter and the import failed without a reason. Files now go straight to storage. While one large file transfers, the progress shown by iOS keeps moving. *(Sync)*
 - **Lost import records no longer cause second uploads.** If Pixel Porter ended during an import, for example when the app was updated, the next sync now links the imported photos to their server file before it uploads anything, so they are not sent a second time. *(Sync)*
 - **The Sync screen shows imports from linked folders.** While a sync imports new files from a linked server folder, the Sync screen says "Importing from the Server…" with a bar and the file count instead of "Checking Server Manifest…". The progress shown by iOS while the iPhone is locked counts the files too. *(Sync)*

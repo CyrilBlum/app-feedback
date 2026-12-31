@@ -302,7 +302,7 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (172)
+### iOS 1.2.6 (174)
 
 Uploaded 31.12.2026; on the App Store: 1.2.5.
 
@@ -327,6 +327,8 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 
 ##### Fixed
 
+- **Imported photos keep the date they were taken.** Photos and videos imported from the server now get the capture date stored in the file instead of the date the file last changed on the server, so an old photo no longer shows up as the newest. WEBP pictures go into Apple Photos as JPEG; the file on the server stays as it is. *(Sync)*
+- **Large downloads continue after a dropped connection.** When the connection breaks off during a download, Pixel Porter now continues from where it stopped, up to eight times, instead of failing and starting from zero at the next sync. Large videos over the internet often never arrived before. *(Sync)*
 - **Large videos no longer end the app during an import.** Importing a server file or restoring a photo loaded the whole file into memory first, so a video of several gigabytes made iOS end Pixel Porter and the import failed without a reason. Files now go straight to storage. While one large file transfers, the progress shown by iOS keeps moving. *(Sync)*
 - **Lost import records no longer cause second uploads.** If Pixel Porter ended during an import, for example when the app was updated, the next sync now links the imported photos to their server file before it uploads anything, so they are not sent a second time. *(Sync)*
 - **The Sync screen shows imports from linked folders.** While a sync imports new files from a linked server folder, the Sync screen says "Importing from the Server…" with a bar and the file count instead of "Checking Server Manifest…". The progress shown by iOS while the iPhone is locked counts the files too. *(Sync)*
@@ -339,7 +341,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (50)
+### Mac 1.0.6 (52)
 
 Uploaded 31.12.2026; on the App Store: 1.0.4.
 
@@ -363,6 +365,8 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 ##### Fixed
 
+- **Imported photos keep the date they were taken.** Photos and videos imported from the server now get the capture date stored in the file instead of the date the file last changed on the server, so an old photo no longer shows up as the newest. WEBP pictures go into Apple Photos as JPEG; the file on the server stays as it is.
+- **Large downloads continue after a dropped connection.** When the connection breaks off during a download, Pixel Porter now continues from where it stopped, up to eight times, instead of failing and starting from zero at the next sync. Large videos over the internet often never arrived before.
 - **Large videos no longer end the app during an import.** Importing a server file or restoring a photo loaded the whole file into memory first, so a video of several gigabytes could end Pixel Porter. Files now go straight to storage.
 - **Imported server files show as backed up right away.** While Keep imports server files, the photos already in Apple Photos now show their "on server" badge during the import instead of "pending" until it ends, and their records are saved along the way, so ending the app during an import no longer makes the next sync upload them again. *(Gallery)*
 - **Kept server files stay in the gallery.** Server Additions: files you keep on the server now stay in the gallery as server photos, like offloaded ones, instead of disappearing. Sync › Server Additions stays reachable while kept files exist, so they can be listed again. A help button next to Import, Keep and Clean Up explains what each one does. *(Server Additions)*
@@ -439,6 +443,7 @@ Uploaded 30.12.2026; on the App Store: 1.5.1.
 - **Search right on the start screen.** The search field is always visible on the start screen of iPhone and iPad, so searching takes one tap. With a keyboard, ⌘F jumps into the search, also on the Mac (Edit › Find).
 - **Completed reminders in search.** Search has two separate options: Show Completed adds completed reminders that are not hidden, Show Hidden adds every hidden reminder.
 - **Share by e-mail address.** You invite people to a list with their e-mail address, as in Clever Calendar; user names are gone. Shared lists, invitations and the completion history show each person's name, else their address.
+- **Completed items in their sections.** When you show completed items in a list with sections on iPhone or iPad, each one now appears at the end of its own section instead of in one block at the bottom, as on the Mac.
 
 ### Mac 1.5.1 (53)
 
