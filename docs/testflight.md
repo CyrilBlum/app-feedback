@@ -25,7 +25,7 @@ Uploaded 31.12.2026; on the App Store: 1.6.2.
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (14)
+### iOS 1.0 (15)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -262,21 +262,6 @@ Uploaded 31.12.2026; on the App Store: 1.0.1.
 - **Fixed.** After deleting an event from the search results, the list could still show it (for example all coming occurrences after Delete All Future Events) until the search changed.
 - **Fixed.** Shortly before midnight, the current time's label in the day and week views was cut off at the bottom.
 
-## Cycloputer
-
-Guide: [Cycloputer](cycloputer/index.md)
-
-### iOS 1.6.4 (143)
-
-Uploaded 31.12.2026; on the App Store: 1.6.3, App Store: waiting for review.
-
-#### 1.6.4 (2026-12-30)
-
-##### Changed
-
-- Account in Settings. In Settings, the page Account & Sync is now called Account.
-- New colour: amber. Cycloputer now uses amber as its colour: the app icon shows the navigation arrow in amber on a light golden ground, and buttons, switches and highlights in the app are amber, in a lighter shade in dark mode. Vocab Vault takes the former red-brown.
-
 ## Muscle Monitor
 
 Guide: [Muscle Monitor](moremuscle/index.md)
@@ -411,6 +396,7 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 ##### Fixed
 
+- **Settings appears once in the app menu.** The Pixel Porter menu listed Settings twice.
 - **Items no longer on the server no longer stop Restore All.** Items whose file is no longer on the server, for example copies removed on the iPhone, are now listed separately: Restore All and Pull All to Mac skip them instead of failing for each one, and Remove Missing Items takes them off the list in one step after asking the server again. Nothing is deleted on the server or in Apple Photos.
 - **Imported photos keep the date they were taken.** Photos and videos imported from the server now get the capture date stored in the file instead of the date the file last changed on the server, so an old photo no longer shows up as the newest. WEBP pictures go into Apple Photos as JPEG; the file on the server stays as it is.
 - **Large downloads continue after a dropped connection.** When the connection breaks off during a download, Pixel Porter now continues from where it stopped, up to eight times, instead of failing and starting from zero at the next sync. Large videos over the internet often never arrived before.
