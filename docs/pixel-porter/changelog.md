@@ -6,6 +6,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### New
 
+- **Syncs and imports keep running when your iPhone locks.** On iOS 26 and later, a sync, an import from the server, a move to the Server Bin or a restore that you start keeps running when the iPhone locks or you switch to another app. iOS shows its progress; you can stop it there. *(Sync)*
 - **Link a server folder to your library.** On the Server Additions page you can link a folder on your server. At every sync, new files in that folder come into Pixel Porter and Apple Photos without asking, as if they came from another device. *(Sync)*
 - **The Server Bin empties itself.** Items in the Server Bin older than the days set in Settings › Server Bin Retention are now deleted automatically after a sync. To keep everything until you empty the Bin yourself, turn off Empty Server Bin Automatically. *(Settings)*
 
@@ -19,6 +20,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Fixed
 
+- **Remove photos that came in twice.** Photos imported again after Pixel Porter ended during an import can be in Apple Photos more than once. Server Additions › Duplicates removes the extra copies (iOS asks first; they stay in Recently Deleted for 30 days) and moves their second uploads to the Server Bin. A linked folder no longer imports a file that is already in your library. *(Sync)*
 - **Photos imported from the server are no longer uploaded twice.** If Pixel Porter ended during a Keep import, photos already imported could be uploaded again as new, and their server files came back under Server Additions. The next sync links these photos to their original file again and moves the second copies to the Server Bin, where you can restore them until it is emptied. *(Sync)*
 - **Imported server files show as backed up right away.** While Keep imports server files, the photos already in Apple Photos now show their "on server" badge during the import instead of "pending" until it ends, and their records are saved along the way, so ending the app during an import no longer makes the next sync upload them again. *(Gallery)*
 - **The screen stays on also while the server is checked.** The switch "Keep Screen On During Transfers" now also covers the server check when the Server Additions window opens, and it is set again when Pixel Porter returns to the foreground or a file of an import finishes, because iOS could drop it. *(Settings)*
