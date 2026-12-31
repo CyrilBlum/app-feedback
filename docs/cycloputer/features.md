@@ -2,7 +2,7 @@
 
 Control names below use the English interface. In German, the app follows the iPhone language.
 
-The numbered images are actual app screenshots, captured on new iPhone simulators with fictional data: the map, Go to, route details, 3D, navigation and climb images on 4 December 2026 with version 1.4 (build 107), the panorama on 11 December 2026 (build 119) and Saved Routes on 18 December 2026 with version 1.5.1 (build 122). The sample routes «Thunersee» and «Grosse Scheidegg» were calculated with the app's offline routing on OpenStreetMap ways, and their elevations come from the app's terrain model. The Go to proposals came from Apple Maps directions. Navigation and climb figures come from simulated rides. Newer builds can differ. Only the explanatory number markers have been added.
+The numbered images are actual app screenshots, captured on new iPhone simulators with fictional data: all images on 30 December 2026 with version 1.6.4 (build 142), in the amber app colour. The sample routes «Thunersee» and «Grosse Scheidegg» were calculated with the app's offline routing on OpenStreetMap ways, and their elevations come from the app's terrain model. The Go to proposals came from Apple Maps directions. Navigation and climb figures come from simulated rides. Newer builds can differ. Only the explanatory number markers have been added.
 
 ## Map and search
 

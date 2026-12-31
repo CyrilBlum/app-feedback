@@ -2,6 +2,12 @@
 
 The same changes are listed in the app under Settings › Feedback and Development › What's New (up to version 1.5: About › App Guide › What's New). Entries describe the app version shown; availability depends on the build installed.
 
+## 1.6.4 (2026-12-30)
+
+### Changed
+
+- New colour: amber. Cycloputer now uses amber as its colour: the app icon shows the navigation arrow in amber on a light golden ground, and buttons, switches and highlights in the app are amber, in a lighter shade in dark mode. Vocab Vault takes the former red-brown.
+
 ## 1.6.3 (2026-12-28)
 
 ### Fixed

@@ -4,6 +4,8 @@ Changes to the Android app of Cycloputer, newest first. The entries describe imp
 
 ## 1.0 (in development)
 
+- Changed (1.0 (3)): Cycloputer now uses amber as its colour: the app icon shows the navigation arrow in amber on a light golden ground, and buttons, switches, highlights and the Ride widget are amber, in a lighter shade in dark mode. Vocab Vault takes the former red-brown (like iPhone 1.6.4 (142)).
+- Fixed (1.0 (2)): The buttons below the mountain panorama show their whole label; "Sonne und Mond" was cut to "Sonne und" in German. A label that does not fit on one line now takes two, and the three buttons keep the same height.
 - New: When you leave the route during a navigation, Cycloputer reacts after a few seconds (3 positions or 6 seconds away from it), also when you stand still or the position is coarse. A "Go to" route is calculated again from where you are to the destination, through the waypoints still ahead; a planned or saved route stays and the way back to it is drawn as an orange dashed line that joins the route a little ahead. Both are calculated again when you have moved on 150 m or after 45 seconds. Time, distance and average speed go on (like iPhone 1.6.3 (141)).
 - Fixed: While you are away from the route, the next turn shows at least its straight-line distance instead of the last distance along the route (like iPhone 1.6.3 (141)).
 - Fixed: The mountain panorama no longer runs out of memory on phones that give apps little memory (48 MB, for example Android 10 devices): the terrain is kept in half the memory, the previous terrain is released before a new one loads, and if memory still runs short the panorama says so and suggests a shorter range instead of closing the app.

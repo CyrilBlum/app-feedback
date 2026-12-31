@@ -230,9 +230,13 @@ Guide: [Cycloputer](cycloputer/index.md)
 
 ### iOS 1.6.4 (142)
 
-Uploaded 30.12.2026; on the App Store: 1.6.3, App Store: prepare for submission.
+Uploaded 30.12.2026; on the App Store: 1.6.3, App Store: waiting for review.
 
-No changelog entry for this version yet.
+#### 1.6.4 (2026-12-30)
+
+##### Changed
+
+- New colour: amber. Cycloputer now uses amber as its colour: the app icon shows the navigation arrow in amber on a light golden ground, and buttons, switches and highlights in the app are amber, in a lighter shade in dark mode. Vocab Vault takes the former red-brown.
 
 ## Muscle Monitor
 
@@ -298,9 +302,9 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (167)
+### iOS 1.2.6 (168)
 
-Uploaded 30.12.2026; on the App Store: 1.2.5.
+Uploaded 31.12.2026; on the App Store: 1.2.5.
 
 #### 1.2.6 (2026-12-29)
 
