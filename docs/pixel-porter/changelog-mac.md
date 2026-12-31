@@ -8,6 +8,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 - **Download a selection to the Mac.** When selected photos include items kept only on the server, Download to Mac in the toolbar brings them all back into Apple Photos. Right-click a selected photo for the same actions as the toolbar: download, mark reviewed, favorites, hide, share, albums and delete. *(Gallery)*
 - **Add photos to an album by right-click.** In the gallery, right-click a photo and choose Add to Album to add it, or the whole selection if the photo is selected. *(Gallery)*
+- **Review photos with A and X.** In the gallery, A marks the photo under the pointer as reviewed and X marks it for deletion, without opening it; on a selected photo or with the pointer outside the photos, the keys act on the whole selection, and pressing a key again removes the mark. Marked photos are dimmed red with a trash badge, as on the iPhone. In the detail view, A now marks as reviewed; R still works. *(Gallery)*
 
 ### Improved
 
@@ -20,9 +21,11 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 - **No more empty folders on Synology servers.** Uploads now use a temporary name ending in .part before they move into place, so Synology Photos no longer indexes them and leaves no empty folders in its index.
 - **Self-signed certificates are checked.** With Allow Self-Signed Certificates on, Pixel Porter now accepts only a certificate whose fingerprint you checked and trusted with Test Connection, instead of any certificate. Settings from earlier versions keep the certificate the app meets first and refuse any other.
 - **Server and Sync explains the Blum account.** Settings › Server and Sync now says that Pixel Porter does not use a Blum account, the shared sign-in of Time Tracking Tool, Clever Calendar and Rapid Reminders, and links to a page that explains it. Pixel Porter still signs in only to your own server.
+- **All Settings tabs fit in the window.** The Settings window is wider, so every tab title shows in the toolbar, also in German, and About no longer hides behind the » button.
 
 ### Fixed
 
+- **Items no longer on the server no longer stop Restore All.** Items whose file is no longer on the server, for example copies removed on the iPhone, are now listed separately: Restore All and Pull All to Mac skip them instead of failing for each one, and Remove Missing Items takes them off the list in one step after asking the server again. Nothing is deleted on the server or in Apple Photos.
 - **Imported photos keep the date they were taken.** Photos and videos imported from the server now get the capture date stored in the file instead of the date the file last changed on the server, so an old photo no longer shows up as the newest. WEBP pictures go into Apple Photos as JPEG; the file on the server stays as it is.
 - **Large downloads continue after a dropped connection.** When the connection breaks off during a download, Pixel Porter now continues from where it stopped, up to eight times, instead of failing and starting from zero at the next sync. Large videos over the internet often never arrived before.
 - **Large videos no longer end the app during an import.** Importing a server file or restoring a photo loaded the whole file into memory first, so a video of several gigabytes could end Pixel Porter. Files now go straight to storage.
