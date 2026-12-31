@@ -27,6 +27,7 @@ Changes to the Windows app of Rapid Reminders, newest first, the same list as Wh
 - **Smoother with many reminders.** Changes are saved in the background, so editing stays smooth with thousands of reminders. Exiting the app saves everything still waiting.
 - **Confirm Rapid Reminders on a new device.** After a reset of the Blum account key, a device that is not signed in to Rapid Reminders can confirm it too: with the recovery key or a code sent by e-mail to the Rapid Reminders address. The device is signed in afterwards.
 - **Completed sections start folded.** When you show completed items, sections with nothing but completed items start folded; click the header to open one.
+- **Empty sections disappear.** A section is deleted by itself once its last item is gone; completed items keep it. Sections that were already empty are removed with the next sync, and a new section has a day to be filled. Undo brings a section back, and Recently Deleted keeps it for 30 days if you sync. The section can now be chosen right below the title in a reminder's details.
 
 ### Fixed
 
