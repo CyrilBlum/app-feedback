@@ -36,7 +36,7 @@ Synchronisation with your other devices, shared lists and the calendar feed need
 
 Passkeys are not available on Windows. The Windows app always signs in with the password.
 
-Signing in can upload lists that existed on the PC before and fetches the account's lists, as on the other platforms. Windows protects the sign-in and the keys of encrypted lists for your Windows user account (DPAPI). Settings › Account & Sync has the account page with sync, security, sharing, AI assistants, Recently Deleted and sign out. What is stored where is described in [Sync, sharing and data](sync-and-data.md) and in the [privacy policy](https://cblum.ch/en/projects/rapidreminders/privacy/).
+Signing in can upload lists that existed on the PC before and fetches the account's lists, as on the other platforms. Windows protects the sign-in and the keys of encrypted lists for your Windows user account (DPAPI). Settings › Account has the account page with sync, security, sharing, AI assistants, Recently Deleted and sign out. What is stored where is described in [Sync, sharing and data](sync-and-data.md) and in the [privacy policy](https://cblum.ch/en/projects/rapidreminders/privacy/).
 
 ## Differences from the Mac app
 
@@ -45,7 +45,7 @@ Signing in can upload lists that existed on the PC before and fetches the accoun
 - Shortcuts use Ctrl instead of ⌘, and the menus are in the window's menu bar (File, Reminder, View, List, Account, Help). About is in the Help menu.
 - There is no import from Apple Reminders and there are no widgets.
 - Connections do not use the post-quantum key exchange yet, because the included Java runtime does not offer it.
-- The local API for scripts and AI assistants, the `rr` command and the MCP server work as on the Mac and are off by default (**Settings › Account & Sync › Local API on This PC**). While the local API is on, the folder of the `rr` command is on your user PATH.
+- The local API for scripts and AI assistants, the `rr` command and the MCP server work as on the Mac and are off by default (**Settings › Account › Local API on This PC**). While the local API is on, the folder of the `rr` command is on your user PATH.
 
 ## Keyboard shortcuts
 

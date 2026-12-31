@@ -252,7 +252,7 @@ From version 1.0.3 the Settings tab has these sections, in this order:
 - **Feature Settings**: which Overview sections appear, rest timer, first day of the week, default gym, shortcuts, exercises and **Data Visibility**.
 - **Appearance**: system, light or dark.
 - **Privacy** (from version 1.0.4): **Hide in App Switcher** covers the screen in the app switcher and while the app is in the background. Off by default, this iPhone only.
-- **Account & Sync**: **Account** (see [Account, sync and data](account-and-data.md)).
+- **Account**: **Account** (see [Account, sync and data](account-and-data.md)).
 - **AI Assistants**: **AI Connector…** (see [AI connector](account-and-data.md#ai-connector)).
 - **Your Data**: **Data Export** and **Delete Data…**.
 - **Help**: **User Guide** (this site).

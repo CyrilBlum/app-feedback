@@ -30,7 +30,7 @@ If one sync would delete more than 20 events, the app asks first. Choose **Keep 
 - With the recovery key: **Use Recovery Key…** sets a new password and keeps your data.
 - Signed in on another device: **Reset with a Code on This Device…** sends a code by e-mail, and that device keeps all your services.
 - Without either: **I Have Neither…** rebuilds the Blum account. Enter every key you still have first. Without a key, the calendars on the server cannot be opened; the calendars on your devices stay and are uploaded again, and calendars shared with others have to be shared again.
-- If **Settings › Accounts › Blum Account › Services** (Mac: **Settings › Account & Sync › Services**) shows **Confirm…** afterwards, confirm with your recovery key or the code sent by e-mail.
+- If **Settings › Accounts › Blum Account › Services** (Mac: **Settings › Account › Services**) shows **Confirm…** afterwards, confirm with your recovery key or the code sent by e-mail.
 
 ## Rapid Reminders reminders are late or missing
 

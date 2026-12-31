@@ -2,6 +2,12 @@
 
 The same list is in the app under Einstellungen › Feedback und Entwicklung › Neuigkeiten (up to version 1.5.1: Profil › Feedback und Entwicklung › Neuigkeiten). The app is in German, so locations are given with the app's German labels. Availability depends on the version installed.
 
+## 1.6.3 (2026-12-31)
+
+### Improved
+
+- **Shorter name in Settings.** The section "Konto und Synchronisierung" (Account and sync) is now called "Konto" (Account). Its content and order stay the same. *(Einstellungen › Konto)*
+
 ## 1.6.2 (2026-12-27)
 
 ### Improved

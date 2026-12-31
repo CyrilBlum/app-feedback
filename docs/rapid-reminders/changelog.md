@@ -20,6 +20,12 @@ The same changes are listed in the app under Settings › Feedback and Developme
 - **Share by e-mail address.** You invite people to a list with their e-mail address, as in Clever Calendar; user names are gone. Shared lists, invitations and the completion history show each person's name, else their address.
 - **Completed items in their sections.** When you show completed items in a list with sections on iPhone or iPad, each one now appears at the end of its own section instead of in one block at the bottom, as on the Mac. Sections with nothing but completed items start folded, on the Mac too; click or tap the header to open one.
 - **Empty sections disappear.** A section is deleted by itself once its last item is gone; completed items keep it. Sections that were already empty are removed with the next sync, and a new section has a day to be filled. Undo brings a section back, and Recently Deleted keeps it for 30 days if you sync. The section can now be chosen right below the title in a reminder's details.
+- **Account instead of Account & Sync.** Settings: the page Account & Sync is now called Account. Its content and order stay the same.
+- **Route to an address.** Tap an address in the notes to get a route there from where you are, in Maps or, if it is installed, in Cycloputer.
+
+### Fixed
+
+- **Dock number on the Mac.** The number of overdue reminders now appears in the Dock also when the Mac app starts without its window, and the Mac asks for notification permission at launch, so the number stays after you quit.
 
 ## 1.5.1 (2026-12-27)
 

@@ -10,6 +10,7 @@ Generated from the iPhone app's release notes, also shown under Tools › What's
 
 ### Improved
 
+- Account instead of Account & Sync. The settings page Account & Sync is now called Account. What it contains stays the same. (Settings › Account)
 - Sign in with your passkey. Sign In with Passkey signs you in on the iPhone and iPad directly, without your password first (iOS 18 or later). (Settings › Account & Sync)
 - Swipe between days. In the calendar's day view, swipe left for the next day and right for the previous one. (Calendars › Browse Calendar › Day)
 - Signed out? The app says so. When your Blum account is signed out on this device from elsewhere, Time Tracking Tool shows a notification and asks you to sign in again each time you open it, until it syncs again. Your entries stay on this device. (Settings › Account & Sync)

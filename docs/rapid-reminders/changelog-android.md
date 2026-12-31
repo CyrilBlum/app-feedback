@@ -18,6 +18,7 @@ Changes to the Android app of Rapid Reminders, newest first, the same list as Wh
 - **Asks you to sign in again.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this device.
 - **Completed sections start folded.** When you show completed items, sections with nothing but completed items start folded; tap the header to open one.
 - **Empty sections disappear.** A section is deleted by itself once its last item is gone; completed items keep it. Sections that were already empty are removed with the next sync, and a new section has a day to be filled. Undo brings a section back, and Recently Deleted keeps it for 30 days if you sync. The section can now be chosen right below the title in a reminder's details.
+- **Account instead of Account & Sync.** Settings: the page Account & Sync is now called Account. Its content and order stay the same.
 
 ## 1.3.3 (28.12.2026)
 

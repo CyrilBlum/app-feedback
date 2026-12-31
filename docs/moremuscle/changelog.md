@@ -11,6 +11,7 @@ The same changes are listed in Settings › Feedback and Development › What's 
 
 ### Improved
 
+- **Account in Settings.** In Settings, the section Account & Sync is now called Account.
 - **AI connector with post-quantum keys.** Turning on the AI connector now seals your account's key for the server with X-Wing, a post-quantum method, instead of X25519. A connector you turned on earlier changes over the next time you open Settings › AI Assistants › AI Connector.
 
 ## 1.0.7

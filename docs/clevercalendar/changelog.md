@@ -5,6 +5,8 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.5 (in development)
 
+- **New.** Tap an address in an event's notes or its location and choose Route in Maps or, when it is installed, Route in Cycloputer: the app opens with a route to the address right away. In the editor, the button next to a filled location asks the same.
+- **Changed.** Settings: the page Account & Sync is now called Account (on the Mac the Settings tab too), so every tab, About included, fits in the Mac's Settings window.
 - **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
 - **Changed.** Calendars you share with the AI connector now also get post-quantum keys. Their key is sealed with X-Wing (ML-KEM-768 and X25519) for every member, the AI connector included, and signed by your account, once all your devices have this version. The server can still read the calendars you give the connector, as before.
 - **Changed.** A ticked-off entry or a later date of a repeating reminder opens the reminder's own form, where you change its title, date, repeat, notes and list, instead of only its details with "Open in Rapid Reminders". A note at the top says that the changes apply to the repeating reminder.

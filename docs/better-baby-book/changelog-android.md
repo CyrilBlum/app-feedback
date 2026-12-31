@@ -2,6 +2,10 @@
 
 Changes to the Android app of Better Baby Book, newest first. The app's texts are German; the entries are given here in English. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
+## 1.2.1 (4), 31.12.2026
+
+- Improved: Settings: the section Account and Sync is now called Account.
+
 ## 1.2 (3), 27.12.2026
 
 - Improved: The milestone search ignores upper and lower case, accents and umlauts: Mueller and Muller find Müller, Zoe finds Zoé.

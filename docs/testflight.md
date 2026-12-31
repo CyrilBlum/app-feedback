@@ -15,13 +15,17 @@ Guide: [Better Baby Book](better-baby-book/index.md)
 
 Uploaded 31.12.2026; on the App Store: 1.6.2.
 
-No changelog entry for this version yet.
+#### 1.6.3 (2026-12-31)
+
+##### Improved
+
+- **Shorter name in Settings.** The section "Konto und Synchronisierung" (Account and sync) is now called "Konto" (Account). Its content and order stay the same. *(Einstellungen › Konto)*
 
 ## Clean Contacts
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (8)
+### iOS 1.0 (9)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -56,7 +60,7 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 - **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
 - **New (iPhone and iPad).** Print a card or the shown list.
 
-### Mac 1.0 (8)
+### Mac 1.0 (9)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -101,6 +105,8 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (in development)
 
+- **New.** Tap an address in an event's notes or its location and choose Route in Maps or, when it is installed, Route in Cycloputer: the app opens with a route to the address right away. In the editor, the button next to a filled location asks the same.
+- **Changed.** Settings: the page Account & Sync is now called Account (on the Mac the Settings tab too), so every tab, About included, fits in the Mac's Settings window.
 - **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
 - **Changed.** Calendars you share with the AI connector now also get post-quantum keys. Their key is sealed with X-Wing (ML-KEM-768 and X25519) for every member, the AI connector included, and signed by your account, once all your devices have this version. The server can still read the calendars you give the connector, as before.
 - **Changed.** A ticked-off entry or a later date of a repeating reminder opens the reminder's own form, where you change its title, date, repeat, notes and list, instead of only its details with "Open in Rapid Reminders". A note at the top says that the changes apply to the repeating reminder.
@@ -121,6 +127,8 @@ Uploaded 31.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.5 (in development)
 
+- **New.** Tap an address in an event's notes or its location and choose Route in Maps or, when it is installed, Route in Cycloputer: the app opens with a route to the address right away. In the editor, the button next to a filled location asks the same.
+- **Changed.** Settings: the page Account & Sync is now called Account (on the Mac the Settings tab too), so every tab, About included, fits in the Mac's Settings window.
 - **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
 - **Changed.** Calendars you share with the AI connector now also get post-quantum keys. Their key is sealed with X-Wing (ML-KEM-768 and X25519) for every member, the AI connector included, and signed by your account, once all your devices have this version. The server can still read the calendars you give the connector, as before.
 - **Changed.** A ticked-off entry or a later date of a repeating reminder opens the reminder's own form, where you change its title, date, repeat, notes and list, instead of only its details with "Open in Rapid Reminders". A note at the top says that the changes apply to the repeating reminder.
@@ -254,6 +262,7 @@ Uploaded 31.12.2026; on the App Store: 1.6.3, App Store: waiting for review.
 
 ##### Changed
 
+- Account in Settings. In Settings, the page Account & Sync is now called Account.
 - New colour: amber. Cycloputer now uses amber as its colour: the app icon shows the navigation arrow in amber on a light golden ground, and buttons, switches and highlights in the app are amber, in a lighter shade in dark mode. Vocab Vault takes the former red-brown.
 
 ## Muscle Monitor
@@ -273,6 +282,7 @@ Uploaded 31.12.2026; on the App Store: 1.0.6.
 
 ##### Improved
 
+- **Account in Settings.** In Settings, the section Account & Sync is now called Account.
 - **AI connector with post-quantum keys.** Turning on the AI connector now seals your account's key for the server with X-Wing, a post-quantum method, instead of X25519. A connector you turned on earlier changes over the next time you open Settings › AI Assistants › AI Connector.
 
 #### 1.0.7
@@ -465,6 +475,12 @@ Uploaded 31.12.2026; on the App Store: 1.5.1.
 - **Share by e-mail address.** You invite people to a list with their e-mail address, as in Clever Calendar; user names are gone. Shared lists, invitations and the completion history show each person's name, else their address.
 - **Completed items in their sections.** When you show completed items in a list with sections on iPhone or iPad, each one now appears at the end of its own section instead of in one block at the bottom, as on the Mac. Sections with nothing but completed items start folded, on the Mac too; click or tap the header to open one.
 - **Empty sections disappear.** A section is deleted by itself once its last item is gone; completed items keep it. Sections that were already empty are removed with the next sync, and a new section has a day to be filled. Undo brings a section back, and Recently Deleted keeps it for 30 days if you sync. The section can now be chosen right below the title in a reminder's details.
+- **Account instead of Account & Sync.** Settings: the page Account & Sync is now called Account. Its content and order stay the same.
+- **Route to an address.** Tap an address in the notes to get a route there from where you are, in Maps or, if it is installed, in Cycloputer.
+
+##### Fixed
+
+- **Dock number on the Mac.** The number of overdue reminders now appears in the Dock also when the Mac app starts without its window, and the Mac asks for notification permission at launch, so the number stays after you quit.
 
 ### Mac 1.5.1 (56)
 
@@ -521,6 +537,7 @@ Uploaded 31.12.2026; on the App Store: 1.4.4.
 
 ##### Improved
 
+- Account instead of Account & Sync. The settings page Account & Sync is now called Account. What it contains stays the same. (Settings › Account)
 - Sign in with your passkey. Sign In with Passkey signs you in on the iPhone and iPad directly, without your password first (iOS 18 or later). (Settings › Account & Sync)
 - Swipe between days. In the calendar's day view, swipe left for the next day and right for the previous one. (Calendars › Browse Calendar › Day)
 - Signed out? The app says so. When your Blum account is signed out on this device from elsewhere, Time Tracking Tool shows a notification and asks you to sign in again each time you open it, until it syncs again. Your entries stay on this device. (Settings › Account & Sync)

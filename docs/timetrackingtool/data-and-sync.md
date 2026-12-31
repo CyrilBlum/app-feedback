@@ -12,7 +12,7 @@ Deleting a subscription asks for confirmation. It removes that subscription from
 
 ## Optional account and sync
 
-Sync uses a Blum account, one sign-in for Time Tracking Tool, Clever Calendar and Rapid Reminders. Each app keeps its own data. Open **Settings › Account & Sync** on iPhone or Mac and choose **Sign In…** or **Create Blum Account…**. When another Blum app on the same device is signed in, **Continue as …** uses that account. A new account confirms your e-mail address with an 8-digit code and then shows a recovery key: write it down or save it in a password manager, choose **I Have Saved It** and type back the two groups the app asks for. Under **Services**, choose **Turn On for Time Tracking Tool…** if it is not on yet. On another device, sign in to the same Blum account.
+Sync uses a Blum account, one sign-in for Time Tracking Tool, Clever Calendar and Rapid Reminders. Each app keeps its own data. Open **Settings › Account** on iPhone or Mac and choose **Sign In…** or **Create Blum Account…**. When another Blum app on the same device is signed in, **Continue as …** uses that account. A new account confirms your e-mail address with an 8-digit code and then shows a recovery key: write it down or save it in a password manager, choose **I Have Saved It** and type back the two groups the app asks for. Under **Services**, choose **Turn On for Time Tracking Tool…** if it is not on yet. On another device, sign in to the same Blum account.
 
 Projects, tags, tag categories and entries sync between signed-in devices. The app encrypts these records on the device before sending them to the service. See the [privacy policy](https://cblum.ch/en/projects/timetrackingtool/privacy/) for account metadata, retention and service processing.
 
@@ -26,13 +26,13 @@ If Clever Calendar uses the same Blum account, its calendars appear in Time Trac
 
 From iPhone version 1.4 and Mac version 1.0, an AI app such as Claude can read and change your projects, timers, entries and reports through an optional connector (iOS 26 and macOS 26 or later). It is off by default and does nothing until you turn it on.
 
-The connector works as one more synced device of your account. Open **Settings › AI Assistants › AI Connector…** on iPhone or **Settings › Account & Sync › AI Assistants › AI Connector…** on Mac while signed in and choose **Turn On…**. It asks for your Blum account password and shows the first connection code right away. The app hands over your account key sealed with the post-quantum method X-Wing (ML-KEM-768 with X25519). The screen shows whether the connector is on, off or interrupted, its address and the connected assistants with when they were last used; **What Claude Can See…** says what a connected assistant can do.
+The connector works as one more synced device of your account. Open **Settings › AI Assistants › AI Connector…** on iPhone or **Settings › Account › AI Assistants › AI Connector…** on Mac while signed in and choose **Turn On…**. It asks for your Blum account password and shows the first connection code right away. The app hands over your account key sealed with the post-quantum method X-Wing (ML-KEM-768 with X25519). The screen shows whether the connector is on, off or interrupted, its address and the connected assistants with when they were last used; **What Claude Can See…** says what a connected assistant can do.
 
 Since iPhone 1.4.2 and Mac 1.1, the connector server keeps your account key until you turn the connector off, so it keeps working after server restarts. While it is on, the connector server can read everything in your account, and what the AI app reads is also processed by its provider. **Turn Off AI Connector…** deletes the server's key and disconnects every assistant. A copy taken from the server before that would stay usable, because the account key does not change. Changes made through the connector reach your devices with the next sync. The [privacy policy](https://cblum.ch/en/projects/timetrackingtool/privacy/) describes the connector in its own section.
 
-## Account & Sync
+## Account
 
-Signed in, **Settings › Account & Sync** shows, from top to bottom:
+Signed in, **Settings › Account** shows, from top to bottom:
 
 - the account row with your e-mail address,
 - **Services**: the apps that are on for this Blum account,

@@ -51,9 +51,9 @@ The tabs at the bottom switch between "Übersicht" (Overview), "Meilensteine" (M
 
 </div>
 
-Further down, "Konto und Synchronisierung" (Account and sync) has "Familien-Synchronisierung (E2EE)" (Family sync) for sign-in, family and sharing, and "Ihre Daten" (Your data) has "Daten exportieren" (Export data) and "Kind aus Datei importieren" (Import child from file), which opens a ZIP or JSON backup. Up to version 1.5.1 these were in the tab "Profil".
+Further down, "Konto" (Account; up to version 1.6.2 "Konto und Synchronisierung") has "Familien-Synchronisierung (E2EE)" (Family sync) for sign-in, family and sharing, and "Ihre Daten" (Your data) has "Daten exportieren" (Export data) and "Kind aus Datei importieren" (Import child from file), which opens a ZIP or JSON backup. Up to version 1.5.1 these were in the tab "Profil".
 
-From version 1.5.2 the tab is called "Einstellungen" and its sections are "Kinder und Profile" (Children and profiles), "Gesundheit" (Health), "Konto und Synchronisierung" (Account and sync), "Ihre Daten" (Your data), "Hilfe" (Help), "Feedback und Entwicklung" (Feedback and development) and "Über" (About).
+From version 1.5.2 the tab is called "Einstellungen" and its sections are "Kinder und Profile" (Children and profiles), "Gesundheit" (Health), "Konto" (Account; up to version 1.6.2 "Konto und Synchronisierung"), "Ihre Daten" (Your data), "Hilfe" (Help), "Feedback und Entwicklung" (Feedback and development) and "Über" (About).
 
 Under "Einstellungen" (up to version 1.5.1 "Profil") you manage the children. You can edit name, date of birth and photo, add more children and switch between profiles. Events and daily logs always belong to the selected child, so check which profile is active before you add an entry.
 

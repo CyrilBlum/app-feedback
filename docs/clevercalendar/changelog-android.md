@@ -4,6 +4,7 @@ Changes to the Android app of Clever Calendar, newest first. The entries describ
 
 ## 1.1 (19, in development)
 
+- New: Tap an address in an event's notes or the location in its details and choose Route in Maps: Google Maps opens with a route to the address right away. Copy Address copies it instead.
 - New: Birthdays can come from Clean Contacts. With "Show Birthdays" on and Clean Contacts on your Blum account, Settings › Accounts › Birthdays From offers Clean Contacts next to the contacts on this device (on Windows, next to a contacts file). Birthdays and anniversaries then appear in the read-only Birthdays calendar, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
 
 ## 1.1 (18)

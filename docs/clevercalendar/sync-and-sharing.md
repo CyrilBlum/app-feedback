@@ -8,7 +8,7 @@ Calendars you create stay in one file on the device. Subscriptions, imported cal
 
 Sync uses a Blum account, one sign-in for Time Tracking Tool, Clever Calendar and Rapid Reminders. Each app keeps its own data.
 
-1. Open **Settings › Accounts › Blum Account** (also **More › Account…**; Mac: **Clever Calendar › Settings › Account & Sync**, ⇧⌘,; up to version 1.0.1 on iPhone and iPad: **Settings › Account & Sync**).
+1. Open **Settings › Accounts › Blum Account** (also **More › Account…**; Mac: **Clever Calendar › Settings › Account**, ⇧⌘,; up to version 1.0.1 on iPhone and iPad: **Settings › Account & Sync**).
 2. Choose **Sign In…**, or **Create Blum Account…** for a new account. When another Blum app on the device is signed in, **Continue as …** uses that account.
 3. A new account confirms your e-mail address with an 8-digit code. The app then shows the **recovery key**. Write it down or save it in a password manager, choose **I Have Saved It** and type back the two groups the app asks for.
 4. Under **Services**, choose **Turn On for Clever Calendar…** if Clever Calendar is not on yet.
@@ -17,7 +17,7 @@ Your password never leaves the device unencrypted, and your calendars stay end-t
 
 ## Blum account settings
 
-Signed in, **Settings › Accounts › Blum Account** (Mac: the **Account & Sync** tab) shows, from top to bottom:
+Signed in, **Settings › Accounts › Blum Account** (Mac: the **Account** tab) shows, from top to bottom:
 
 - the account row with your e-mail address,
 - **Services**: the apps that are on for this Blum account,
@@ -48,7 +48,7 @@ On iOS 26, iPadOS 26 and macOS 26 each account has post-quantum keys: calendar k
 
 ## Recently Deleted
 
-Events and calendars deleted from your account stay on the server, still encrypted, for 30 days. Open **Settings › Accounts › Blum Account › Recently Deleted** (Mac: **Settings › Account & Sync › Recently Deleted**) and restore them from there. An event can be restored while its calendar still exists. Owners restore calendars, owners and editors restore events.
+Events and calendars deleted from your account stay on the server, still encrypted, for 30 days. Open **Settings › Accounts › Blum Account › Recently Deleted** (Mac: **Settings › Account › Recently Deleted**) and restore them from there. An event can be restored while its calendar still exists. Owners restore calendars, owners and editors restore events.
 
 ## Share a calendar
 
@@ -62,7 +62,7 @@ The person gets an e-mail (in German and English, naming your e-mail address but
 
 ### Compare the safety code
 
-In the share list, each person's entry shows their **safety code** once their keys are known. The person sees the same code for themselves under **Settings › Accounts › Blum Account › Safety Code** (Mac: **Settings › Account & Sync**). Compare the two on the phone or in person, not through a message the server could change. If they match, only this person can read the calendar. If not, remove the person. Accounts with post-quantum keys have 20-digit codes, older ones 12 digits.
+In the share list, each person's entry shows their **safety code** once their keys are known. The person sees the same code for themselves under **Settings › Accounts › Blum Account › Safety Code** (Mac: **Settings › Account**). Compare the two on the phone or in person, not through a message the server could change. If they match, only this person can read the calendar. If not, remove the person. Accounts with post-quantum keys have 20-digit codes, older ones 12 digits.
 
 ### Proposals and the activity centre
 
@@ -88,13 +88,13 @@ Reminders with a due date appear as tasks and can be changed here. Changes reach
 
 ## Time Tracking Tool
 
-When Time Tracking Tool is on the same iPhone, iPad or Mac and signed in with the same Blum account, Clever Calendar shares your calendars with it automatically: Time Tracking Tool can show and log the events of the last 60 and the next 14 days. A status line under **Settings › Account & Sync** then says that your calendars are shared with Time Tracking Tool on this device. There is no switch. The copy stays on the device and is updated while Clever Calendar runs. Calendars of the device's accounts are left out, because Time Tracking Tool reads them itself. Signing out of the Blum account ends the sharing.
+When Time Tracking Tool is on the same iPhone, iPad or Mac and signed in with the same Blum account, Clever Calendar shares your calendars with it automatically: Time Tracking Tool can show and log the events of the last 60 and the next 14 days. A status line under **Settings › Account** then says that your calendars are shared with Time Tracking Tool on this device. There is no switch. The copy stays on the device and is updated while Clever Calendar runs. Calendars of the device's accounts are left out, because Time Tracking Tool reads them itself. Signing out of the Blum account ends the sharing.
 
 ## AI connector for Claude
 
 The connector lets an assistant such as Claude list, read, create, change and delete events in calendars you choose.
 
-1. Open **Settings › AI Assistants › AI Connector…** (Mac: **Settings › Account & Sync**; up to version 1.0: **Settings › AI Connector…**) and turn the connector on.
+1. Open **Settings › AI Assistants › AI Connector…** (Mac: **Settings › Account**; up to version 1.0: **Settings › AI Connector…**) and turn the connector on.
 2. For each calendar of your account choose **No Access**, **View Only** or **View and Edit**, and turn on the subscriptions the assistant may view. Calendars shared with you by others and calendars on this device only cannot be added.
 3. In Claude open Settings › Connectors, add a custom connector with the address shown in the app and choose Connect. On the page that opens, enter your e-mail address and the one-time **connection code** from the app (valid 10 minutes, once), then allow access.
 
@@ -104,8 +104,8 @@ The server can read the calendars you give to the connector, so that the assista
 
 - **Export as .ics** in a calendar's settings saves or shares the calendar as an iCalendar file.
 - **Export All Calendars** under **Settings › Your Data**, in the calendar list and in the **More** menu (Mac: **File › Export All Calendars**, ⇧⌘E) exports several calendars at once. Your own calendars and those shared with you are chosen, subscriptions can be added. Choose one .ics file per calendar or all of them in one .zip file. A progress bar shows how far the export is, and **Cancel** stops it. Then send the files by mail, save them to Files or pass them on with AirDrop; on the Mac, **Save…** puts them into a folder. Calendars of your account are exported decrypted, because the files are your own copy, so keep them safe.
-- **Delete All Data** under **Settings › Your Data** removes your calendars and their events, on this device and in your account, and your subscriptions. It lists what goes and what stays, offers to export first and, when you are signed in, asks for your password. Calendars of your account can be restored for 30 days under **Settings › Accounts › Blum Account › Recently Deleted** (Mac: **Settings › Account & Sync › Recently Deleted**). Calendars shared with you, the Birthdays calendar, the accounts on this device, your account and your settings stay.
-- **Delete Clever Calendar Data…** at the bottom of **Settings › Accounts › Blum Account** (Mac: **Settings › Account & Sync**) deletes your calendars on the server, including the ones you share; their members lose them. **Transfer Ownership…** first if others should keep them. Your Blum account and its other services stay.
+- **Delete All Data** under **Settings › Your Data** removes your calendars and their events, on this device and in your account, and your subscriptions. It lists what goes and what stays, offers to export first and, when you are signed in, asks for your password. Calendars of your account can be restored for 30 days under **Settings › Accounts › Blum Account › Recently Deleted** (Mac: **Settings › Account › Recently Deleted**). Calendars shared with you, the Birthdays calendar, the accounts on this device, your account and your settings stay.
+- **Delete Clever Calendar Data…** at the bottom of **Settings › Accounts › Blum Account** (Mac: **Settings › Account**) deletes your calendars on the server, including the ones you share; their members lose them. **Transfer Ownership…** first if others should keep them. Your Blum account and its other services stay.
 - **Delete Blum Account…** asks for your password and deletes the Blum account and the server data of every service in it. If another app still holds data, the screen names it and how to delete it, also on the web at cblum.ch/blum-account/delete. The calendars on your devices stay.
 - **Sign Out…** asks whether to sign out of Clever Calendar, sign out of the Blum account on this device (this also signs out the other Blum apps on it) or remove the account calendars from this device.
 

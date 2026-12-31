@@ -6,6 +6,7 @@ The same changes are listed in the app under Settings › Feedback and Developme
 
 ### Changed
 
+- Account in Settings. In Settings, the page Account & Sync is now called Account.
 - New colour: amber. Cycloputer now uses amber as its colour: the app icon shows the navigation arrow in amber on a light golden ground, and buttons, switches and highlights in the app are amber, in a lighter shade in dark mode. Vocab Vault takes the former red-brown.
 
 ## 1.6.3 (2026-12-28)

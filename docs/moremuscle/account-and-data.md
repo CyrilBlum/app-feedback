@@ -6,7 +6,7 @@ Muscle Monitor stores workouts, programs, gyms, body data, custom exercises and 
 
 ## Account and end-to-end encrypted sync
 
-The account is optional. Open **Settings › Account & Sync › Account** (up to version 1.0.2: **More › Account**).
+The account is optional. Open **Settings › Account** (up to version 1.0.2: **More › Account**).
 
 1. Choose **Create Account** and enter your e-mail address and a password of at least 8 characters.
 2. The app shows your **recovery key**. Copy it into a password manager or another safe place and confirm with **I Have Saved It**.
@@ -21,7 +21,7 @@ Sync runs a few seconds after a change, when the app comes to the foreground, an
 
 ### Sync problems
 
-From version 1.0.1, a short notice appears at the top of the app when an automatic sync runs into a problem. **Settings › Account & Sync › Account** (up to version 1.0.2: **More › Account**) lists the problems with what to do: confirm or keep held removals, records this iPhone could not read, and changes that were replaced by a newer version from another device. The Account screen also shows the date of the last sync.
+From version 1.0.1, a short notice appears at the top of the app when an automatic sync runs into a problem. **Settings › Account** (up to version 1.0.2: **More › Account**) lists the problems with what to do: confirm or keep held removals, records this iPhone could not read, and changes that were replaced by a newer version from another device. The Account screen also shows the date of the last sync.
 
 ### Password and recovery
 
@@ -63,7 +63,7 @@ Files open in the share sheet. Weights are in kilograms and lengths in centimetr
 
 **Settings › Your Data › Delete Data…** (up to version 1.0.2: **More › Delete Account and Data**) deletes one kind of data or everything. Deleting everything removes workouts, the running workout, programs, gyms, body data, custom exercises and progress photos, and asks twice. Your settings stay. Deleting cannot be undone. When you are signed in, the data is also deleted from the server and from your other devices at the next sync. Export what you want to keep first.
 
-Deleting the account is a separate step under **Account › Delete Account…** (Settings › Account & Sync › Account).
+Deleting the account is a separate step under **Account › Delete Account…** (Settings › Account).
 
 ## Apple Health
 

@@ -4,7 +4,7 @@
 
 Without an account, lists and reminders are stored locally in the app. The app reads Apple Reminders only when you use [Import from Apple Reminders](features.md#import-from-apple-reminders). Removing the app's local data can lose your lists, so keep separate copies of information you need.
 
-Sync works through a Blum account, one sign-in for Time Tracking Tool, Clever Calendar and Rapid Reminders. Each app keeps its own data. Open **Settings › Account & Sync** on the iPhone or the Mac and choose **Sign In…** or **Create Blum Account…**. When another Blum app on the same device is signed in, **Continue as …** uses that account. A new Blum account confirms your e-mail address with an 8-digit code and then shows a recovery key: save it, choose **I Have Saved It** and type back the two groups the app asks for. Then choose **Turn On for Rapid Reminders…** under **Services**. Your user name stays your name for sharing.
+Sync works through a Blum account, one sign-in for Time Tracking Tool, Clever Calendar and Rapid Reminders. Each app keeps its own data. Open **Settings › Account** on the iPhone or the Mac and choose **Sign In…** or **Create Blum Account…**. When another Blum app on the same device is signed in, **Continue as …** uses that account. A new Blum account confirms your e-mail address with an 8-digit code and then shows a recovery key: save it, choose **I Have Saved It** and type back the two groups the app asks for. Then choose **Turn On for Rapid Reminders…** under **Services**. Your user name stays your name for sharing.
 
 Signing in can upload existing local lists and reminders as well as fetch the account's server data. Review what is on the device before signing in. Sign in with the same Blum account on the iPhone and the Mac to keep both in sync.
 
@@ -14,9 +14,9 @@ If you sign in with a different account, your own lists from the previous accoun
 
 The optional online features are experimental. HTTPS protects data in transit. The content of ordinary lists is stored readable on the server and can be read by the service operator; only lists you [encrypt end to end](#end-to-end-encrypted-lists) are not. Avoid confidential, health-related or business-critical content. See the [privacy policy](https://cblum.ch/en/projects/rapidreminders/privacy/) for processing and retention details.
 
-## Account & Sync
+## Account
 
-Signed in, **Settings › Account & Sync** shows, from top to bottom:
+Signed in, **Settings › Account** shows, from top to bottom:
 
 - the account row with your e-mail address,
 - **Services**: whether Rapid Reminders is on for this Blum account,
@@ -65,7 +65,7 @@ This actual app view uses a fictional sharing preview from version 1.1 (6), capt
 4. The other person sees the invitation on their main screen and chooses **Accept** or **Decline**. The list appears for them only after they accept. Until then the sharing sheet shows them as **Invited**.
 5. Review the people with access in the sharing sheet. The owner can change access or remove a collaborator after confirmation.
 
-If you close the sharing sheet with a typed user name that was not invited yet, the app asks first. Under **Settings › Account & Sync › Invite Code** you can require a code, so that only people you gave it to can invite you.
+If you close the sharing sheet with a typed user name that was not invited yet, the app asks first. Under **Settings › Account › Invite Code** you can require a code, so that only people you gave it to can invite you.
 
 An editor can change the shared content. A view-only participant can read it. Share only information the participants are entitled to see. Removing access cannot erase copies they already saved.
 
@@ -75,7 +75,7 @@ Participants can open **People & Leave List...** and choose **Leave List…**, t
 
 From version 1.3, with iOS 26 or macOS 26, the owner of a list can encrypt it so that the server cannot read its content.
 
-1. Open **Settings › Account & Sync** and choose **Encrypted Lists Key…**. Create your keys. The app shows the Encrypted Lists Key once and also saves it in your iCloud Keychain. Save or print it.
+1. Open **Settings › Account** and choose **Encrypted Lists Key…**. Create your keys. The app shows the Encrypted Lists Key once and also saves it in your iCloud Keychain. Save or print it.
 2. Open the list's menu and choose **Encrypt List...**. Confirm that you saved the Encrypted Lists Key, then start the encryption and keep the app open until it has finished.
 3. Everyone the list is shared with needs encryption keys of their own first.
 
@@ -85,7 +85,7 @@ On a new device, enter the Encrypted Lists Key to open your encrypted lists. Wit
 
 ## Device tokens and Clever Calendar
 
-Devices such as a wall display can stay signed in with a device token instead of your password. **Device Tokens** under **Settings › Account & Sync** lists them; **Revoke** signs that device out at once.
+Devices such as a wall display can stay signed in with a device token instead of your password. **Device Tokens** under **Settings › Account** lists them; **Revoke** signs that device out at once.
 
 Clever Calendar shows your Rapid Reminders lists through the same Blum account: sign in to Clever Calendar with it and leave **Show Rapid Reminders** on in its settings. It needs no device token and no link in Rapid Reminders. Signing out of the Blum account in Clever Calendar ends it.
 
@@ -102,13 +102,13 @@ Anyone with the link can read the included calendar data without signing into th
 
 ## Recently Deleted
 
-From version 1.3, deleted lists, sections and reminders stay on the server for 30 days. **Recently Deleted** under **Settings › Account & Sync** lists them, also when they were deleted on another device, and **Restore** brings them back. To restore a reminder of a deleted list, restore the list first. After 30 days they are removed for good.
+From version 1.3, deleted lists, sections and reminders stay on the server for 30 days. **Recently Deleted** under **Settings › Account** lists them, also when they were deleted on another device, and **Restore** brings them back. To restore a reminder of a deleted list, restore the list first. After 30 days they are removed for good.
 
 When one device is about to delete more than 25 lists, sections or reminders on the server at once, the app asks first: **Delete on Server** or **Keep on Server**.
 
 ## Sync History
 
-**Settings › Account & Sync › Sync History** (up to version 1.3: **About & Usage › Sync History**) records changes that came from the server, not your own uploads. It keeps the newest 20 saved versions, and you can restore an earlier version as an independent list.
+**Settings › Account › Sync History** (up to version 1.3: **About & Usage › Sync History**) records changes that came from the server, not your own uploads. It keeps the newest 20 saved versions, and you can restore an earlier version as an independent list.
 
 ## Export your data
 
@@ -116,7 +116,7 @@ From version 1.3, **About & Usage › Your Data: Export or Delete All** (from ve
 
 ## Delete your data or your account
 
-At the bottom of **Settings › Account & Sync**:
+At the bottom of **Settings › Account**:
 
 - **Delete Rapid Reminders Data…** deletes your lists on the server, including the ones you share. Collaborators lose access to those lists. Other people's lists stay with their owners. Your Blum account and its other services stay.
 - **Delete Blum Account…** deletes the Blum account and the server data of every service in it, after you enter your password. If another app still holds data, the screen names it and how to delete it, also on the web at cblum.ch/blum-account/delete.

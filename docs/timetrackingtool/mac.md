@@ -32,6 +32,6 @@ Open **Settings › Your Data › Export Backup (JSON)…** (up to version 1.0: 
 
 ## Scripts and agents
 
-**Settings › Account & Sync › AI Assistants › Local API on This Mac** (up to version 1.0: **Settings › General › Scripts and agents**) is off by default. When enabled, authorised local scripts can list projects, create sub-projects, start or stop timers and add completed entries. This can modify time records. Enable it only when you intend to use a local integration. Requests from web pages are refused. The companion command is called `ttt` where it has been installed separately.
+**Settings › Account › AI Assistants › Local API on This Mac** (up to version 1.0: **Settings › General › Scripts and agents**) is off by default. When enabled, authorised local scripts can list projects, create sub-projects, start or stop timers and add completed entries. This can modify time records. Enable it only when you intend to use a local integration. Requests from web pages are refused. The companion command is called `ttt` where it has been installed separately.
 
-Account setup, sync, sign-out and deletion work through **Settings › Account & Sync**. See [Calendars, sync and data](data-and-sync.md).
+Account setup, sync, sign-out and deletion work through **Settings › Account**. See [Calendars, sync and data](data-and-sync.md).

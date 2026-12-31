@@ -6,7 +6,7 @@ From version 1.2. The iPhone app works without an account; everything on this pa
 
 A Vocab Vault account keeps your words, learning progress, XP, streaks, achievements and daily goal the same on all your iPhones. It is used for this app only.
 
-1. Open **Settings › Account & Sync › Account** and choose **Create Account**. Enter your e-mail address and a password of at least 8 characters.
+1. Open **Settings › Account** and choose **Create Account**. Enter your e-mail address and a password of at least 8 characters.
 2. The app shows your **recovery key**. Copy it into a password manager or another safe place and confirm with **I Have Saved It**.
 3. Open the activation link in the e-mail, then sign in.
 

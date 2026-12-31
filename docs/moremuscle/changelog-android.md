@@ -4,6 +4,7 @@ Changes to the Android app of Muscle Monitor, newest first. The entries describe
 
 ## 1.1 (in development)
 
+- Changed: In Settings, the section Account & Sync is now called Account (as iPhone 1.0.8 (39)).
 - New: Weight goals in the Overview. Plan phases to build up, cut or hold your weight, each with a start and end date and the weight to reach. The app shows today's target with a range of ± 0.5 kg, the weekly change and whether the mean of your last 7 weigh-ins is within the range, plus a chart of your weight against the targets. Weight goals sync with your account and the iPhone app (as iPhone 1.0.8 (37)).
 - New: Your account can hold DXA body composition scans and a nutrition log, for example imported from other apps. They sync and can be deleted under Settings › Your Data, and are shown in the web view of your progress (as iPhone 1.0.8 (37)).
 - Changed: Turning on the AI connector seals your account's key for the server with X-Wing, a post-quantum method, instead of X25519. A connector you turned on earlier changes over the next time you open the AI Connector page (as iPhone 1.0.8 (38)).

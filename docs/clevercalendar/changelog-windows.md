@@ -2,7 +2,11 @@
 
 Changes to the Windows app of Clever Calendar, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
-## 1.0 (15, in development)
+## 1.0 (16, in development)
+
+- Changed: Settings: the page Account & Sync is now called Account, as in the other Blum apps.
+
+## 1.0 (15)
 
 - New: Birthdays can come from Clean Contacts. With Clean Contacts on your Blum account, Settings › Birthdays › Birthdays From offers Clean Contacts next to a contacts file. Birthdays and anniversaries then appear in the read-only Birthdays calendar, read end-to-end encrypted through your Blum account, and the window of one offers "Open in Clean Contacts".
 

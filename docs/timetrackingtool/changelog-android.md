@@ -4,6 +4,7 @@ Changes to the Android and Windows apps of Time Tracking Tool, newest first. The
 
 ## In development (after Android 1.0 (2) and Windows 1.0.0 (6)), 27.12.2026
 
+- Settings: the page Account & Sync is now called Account, German "Konto"; the texts that name it follow. Deutsch: Einstellungen: Die Seite "Konto und Synchronisierung" heisst jetzt "Konto".
 - Account & Sync › Blum Account has a "Name" field under your e-mail. The name is kept in your Blum account and is the same in every Blum app.
 - When your Blum account is signed out on this device from elsewhere, the app shows a notification and asks "Sign In Again" at every opening until it syncs again; your entries stay.
 - The sign-in screen closes as soon as you are signed in, not after the first sync.
