@@ -4,7 +4,7 @@ The account is optional. Without it, Clean Contacts keeps everything on the devi
 
 ## Blum account
 
-Clean Contacts signs in only with the Blum account, the shared sign-in of Time Tracking Tool, Clever Calendar, Rapid Reminders and Clean Contacts. Open **Settings › Account & Sync** (Mac: the **Account & Sync** tab of Settings).
+Clean Contacts signs in only with the Blum account, the shared sign-in of Time Tracking Tool, Clever Calendar, Rapid Reminders and Clean Contacts. Open **Settings › Account** (Mac: the **Account** tab of Settings).
 
 - **Continue as …** appears when another Blum app is already signed in on the device. One tap is enough.
 - **Sign In…** takes the e-mail address and password of an existing Blum account, and the authentication code if two-factor authentication is on.
@@ -48,7 +48,7 @@ A shared group is an address book of its own that other people with a Blum accou
 
 In the group's share sheet you change roles, send an invitation again or remove someone. Removing a person gives the group a new key, so they cannot read later changes; what they already saw or exported, they keep. People who are not the owner can **Leave** the group. The owner can delete it for everyone.
 
-**Safety codes.** Each person's row shows a safety code, and your own is at the end of Account & Sync. Compare them in person or on a call: the same digits on both devices mean nobody slipped in a wrong key.
+**Safety codes.** Each person's row shows a safety code, and your own is at the end of Account. Compare them in person or on a call: the same digits on both devices mean nobody slipped in a wrong key.
 
 **Post-Quantum Key Exchange.** The keys of every address book are sealed with X-Wing (ML-KEM-768 and X25519) and signed. A group moves to such a key by itself once every member uses a version that can open it. Until then the share sheet shows **Post-Quantum Key Exchange: Waiting** and names who it waits for; the cards stay encrypted with AES-256 either way.
 
@@ -80,7 +80,7 @@ While an address book is given to the connector, the server can read it so that 
 
 ## Birthdays in Clever Calendar
 
-When Clever Calendar uses the same Blum account, Clean Contacts sends it an end-to-end encrypted list of birthdays and anniversaries (name, date and kind, no other fields). **Services** in Account & Sync shows whether Clever Calendar is on. Clever Calendar versions that support it offer Clean Contacts as the source of their birthdays calendar. When Clever Calendar is not on for the account, Clean Contacts sends nothing and deletes the list.
+When Clever Calendar uses the same Blum account, Clean Contacts sends it an end-to-end encrypted list of birthdays and anniversaries (name, date and kind, no other fields). **Services** in Account shows whether Clever Calendar is on. Clever Calendar versions that support it offer Clean Contacts as the source of their birthdays calendar. When Clever Calendar is not on for the account, Clean Contacts sends nothing and deletes the list.
 
 ## Deleting
 

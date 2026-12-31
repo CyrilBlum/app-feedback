@@ -172,7 +172,7 @@ The Mac window has three columns: lists, contacts and the card. The keyboard sho
 
 | # | Control | Use |
 | --- | --- | --- |
-| 1 | Account & Sync | Blum account, sync and security. |
+| 1 | Account | Blum account, sync and security. |
 | 2 | AI Connector | Only when signed in. See [Account, sync and sharing](sync-and-sharing.md#ai-connector). |
 | 3 | Your Data | Import, export, duplicates and Delete All Data. |
 | 4 | Help | Opens this guide. |

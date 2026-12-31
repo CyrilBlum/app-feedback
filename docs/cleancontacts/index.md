@@ -21,11 +21,11 @@ Clean Contacts is in development and not on the App Store yet. This guide descri
 
 1. Open Clean Contacts. A new installation starts without contacts. Tap **+** to create one.
 2. To bring existing contacts in, open **Settings › Your Data** and choose **Import from Apple Contacts…** (the app asks for access to Contacts only then) or **Import vCard File…**. On the Mac the File menu has **Import…** (vCard files), **Import from Apple Contacts…** and **Import Apple Contacts Backup…** (a .vcf with its group list).
-3. To sync between devices, open **Settings › Account & Sync** (Mac: the **Account & Sync** tab of Settings) and sign in with your Blum account or create one. The contacts of the device move into **My Contacts** of the account. See [Account, sync and sharing](sync-and-sharing.md).
+3. To sync between devices, open **Settings › Account** (Mac: the **Account** tab of Settings) and sign in with your Blum account or create one. The contacts of the device move into **My Contacts** of the account. See [Account, sync and sharing](sync-and-sharing.md).
 
 On the iPhone the app opens on **All Contacts**; the back button leads to **Lists** with your groups, shared groups, smart groups, Recently Deleted and Settings. On the iPad lists, contacts and the card stand side by side. On the Mac the window has three columns like Apple Contacts.
 
-This guide names the English labels. On a device set to German the app shows German ones, for example **Einstellungen** (Settings), **Listen** (Lists), **Alle Kontakte** (All Contacts), **Ihre Daten** (Your Data), **Zuletzt gelöscht** (Recently Deleted), **Konto und Synchronisierung** (Account & Sync) and **Über** (About).
+This guide names the English labels. On a device set to German the app shows German ones, for example **Einstellungen** (Settings), **Listen** (Lists), **Alle Kontakte** (All Contacts), **Ihre Daten** (Your Data), **Zuletzt gelöscht** (Recently Deleted), **Konto** (Account) and **Über** (About).
 
 ## Clean Contacts and the Phone app
 

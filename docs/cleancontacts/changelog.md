@@ -5,6 +5,9 @@ Changes to Clean Contacts for iPhone, iPad and Mac, newest first. These entries 
 
 ## 1.0 (in development)
 
+- **New.** The sync state is always in view, as in Clever Calendar: at the bottom of the sidebar on the Mac and of the Lists screen on iPhone and iPad, with an icon and "Synced 2 min. ago", "Changes not synced", "Offline, changes kept" or "Sync problem". Click or tap it to sync and see the details of the Blum account, My Contacts, each shared group, the settings and Apple Contacts. Settings › Account shows the status too, and while the server cannot be reached the app tries again every minute.
+- **Fixed.** Turn On for Clean Contacts, Change Password and Add Passkey now ask for the two-factor code when your Blum account uses two-factor authentication. Settings › Account & Sync is now called Account, and on the Mac every Settings tab, About included, fits in the window.
+- **Fixed.** Signing in with two-factor authentication no longer looks like an error: after the password, the code field appears with a short explanation. A wrong code gets its own message. On the Mac, the pages inside Settings › Account (Passkeys, Two-Factor, Recovery Key, Devices, AI Connector) and Apple Contacts › Changes have a Back button.
 - **Fixed.** About › Privacy now describes the Blum account, sync and the Apple Contacts option; "My Contacts" appears in the app's language also after sign-in.
 - **New.** Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
 - **New.** Groups, smart groups (saved searches with conditions), favourites and My Card.

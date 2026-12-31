@@ -4,6 +4,12 @@ Changes to the Android app of Clean Contacts, newest first. The entries describe
 
 ## 1.0 (in development)
 
+- Fixed: Signing in with two-factor authentication no longer looks like an error: after the password, the code field appears with a short explanation, and a wrong code gets its own message. Turn On for Clean Contacts, Change Password, Sign Out All Other Devices, the AI connector and the delete steps ask for the two-factor code too when your Blum account uses it. Settings › Account & Sync is now called Account.
+- New (Android): Keep Android Contacts Up to Date: Clean Contacts writes your cards into its own account in the contacts of this device, so the phone app shows their names on calls, and takes back changes made there. New cards from other accounts come in only from the accounts you choose, a change log keeps every change for 30 days with Undo, and nothing is deleted there without your confirmation.
+- New: Account security: change your password, turn two-factor authentication on or off with backup codes, check your recovery key, see the devices signed in to your Blum account and sign out the others, set the name people see in shared groups, and delete the Blum account.
+- Fixed: The privacy summary in About now describes the Blum account and what its server stores, instead of saying the app has no account and no sync.
+- Fixed: "My Contacts" is shown in the app's language also after signing in.
+- Fixed: One contact is counted as "1 contact", not "1 contacts".
 - New: Blum account: sign in or create one, then your contacts sync end-to-end encrypted with your iPhone, iPad, Mac and other devices; the contacts on this device go into My Contacts.
 - New: Shared groups: invite people by e-mail as viewer, editor or admin, accept or decline invitations, change roles, remove people (the group gets a new key) and compare safety codes. Group keys use post-quantum X-Wing keys.
 - New: AI connector: let an AI assistant such as Claude read or change the address books you choose.
