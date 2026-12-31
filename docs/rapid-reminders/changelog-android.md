@@ -16,6 +16,7 @@ Changes to the Android app of Rapid Reminders, newest first, the same list as Wh
 - **Share by e-mail address.** Sharing a list asks for the person's e-mail address instead of a user name, as in Clever Calendar. People, owners, invitations and the completion history show the person's Blum name, otherwise their e-mail address. Turning on Rapid Reminders no longer asks for a user name.
 - **Search right on the start screen.** A search bar at the top of the start screen opens the search with the keyboard up. Search has two separate options: completed reminders that are not hidden, and hidden reminders.
 - **Asks you to sign in again.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Rapid Reminders shows a notification and asks you to sign in again each time you open it, until it syncs again. Your reminders stay on this device.
+- **Completed sections start folded.** When you show completed items, sections with nothing but completed items start folded; tap the header to open one.
 
 ## 1.3.3 (28.12.2026)
 

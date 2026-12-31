@@ -445,11 +445,11 @@ Uploaded 31.12.2026; on the App Store: 1.5.1.
 - **Search right on the start screen.** The search field is always visible on the start screen of iPhone and iPad, so searching takes one tap. With a keyboard, ⌘F jumps into the search, also on the Mac (Edit › Find).
 - **Completed reminders in search.** Search has two separate options: Show Completed adds completed reminders that are not hidden, Show Hidden adds every hidden reminder.
 - **Share by e-mail address.** You invite people to a list with their e-mail address, as in Clever Calendar; user names are gone. Shared lists, invitations and the completion history show each person's name, else their address.
-- **Completed items in their sections.** When you show completed items in a list with sections on iPhone or iPad, each one now appears at the end of its own section instead of in one block at the bottom, as on the Mac.
+- **Completed items in their sections.** When you show completed items in a list with sections on iPhone or iPad, each one now appears at the end of its own section instead of in one block at the bottom, as on the Mac. Sections with nothing but completed items start folded, on the Mac too; click or tap the header to open one.
 
-### Mac 1.5.1 (53)
+### Mac 1.5.1 (54)
 
-Uploaded 30.12.2026; on the App Store: not yet.
+Uploaded 31.12.2026; on the App Store: not yet.
 
 #### 1.5.1 (2026-12-27)
 

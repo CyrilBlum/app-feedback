@@ -26,6 +26,7 @@ Changes to the Windows app of Rapid Reminders, newest first, the same list as Wh
 - **Encryption keeps going.** Turning encryption on for lists continues when you leave its page.
 - **Smoother with many reminders.** Changes are saved in the background, so editing stays smooth with thousands of reminders. Exiting the app saves everything still waiting.
 - **Confirm Rapid Reminders on a new device.** After a reset of the Blum account key, a device that is not signed in to Rapid Reminders can confirm it too: with the recovery key or a code sent by e-mail to the Rapid Reminders address. The device is signed in afterwards.
+- **Completed sections start folded.** When you show completed items, sections with nothing but completed items start folded; click the header to open one.
 
 ### Fixed
 
