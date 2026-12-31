@@ -5,6 +5,7 @@ These entries describe the current implementation and do not confirm App Store a
 
 ## 1.0.5 (in development)
 
+- **Fixed.** Reminders appeared only some time after the calendars when the app opened. Rapid Reminders' lists now show at once, and the calendars of the accounts on this device no longer wait until Apple Reminders has delivered its reminders.
 - **New.** Tap an address in an event's notes or its location and choose Route in Maps or, when it is installed, Route in Cycloputer: the app opens with a route to the address right away. In the editor, the button next to a filled location asks the same.
 - **Changed.** Settings: the page Account & Sync is now called Account (on the Mac the Settings tab too), so every tab, About included, fits in the Mac's Settings window.
 - **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".

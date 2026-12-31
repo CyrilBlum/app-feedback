@@ -67,7 +67,7 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 - **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
 - **New (iPhone and iPad).** Print a card or the shown list.
 
-### Mac 1.0 (15)
+### Mac 1.0 (16)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -113,12 +113,13 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.5 (150)
+### iOS 1.0.5 (152)
 
 Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (in development)
 
+- **Fixed.** Reminders appeared only some time after the calendars when the app opened. Rapid Reminders' lists now show at once, and the calendars of the accounts on this device no longer wait until Apple Reminders has delivered its reminders.
 - **New.** Tap an address in an event's notes or its location and choose Route in Maps or, when it is installed, Route in Cycloputer: the app opens with a route to the address right away. In the editor, the button next to a filled location asks the same.
 - **Changed.** Settings: the page Account & Sync is now called Account (on the Mac the Settings tab too), so every tab, About included, fits in the Mac's Settings window.
 - **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
@@ -135,12 +136,13 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
-### Mac 1.0.5 (150)
+### Mac 1.0.5 (152)
 
 Uploaded 31.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.5 (in development)
 
+- **Fixed.** Reminders appeared only some time after the calendars when the app opened. Rapid Reminders' lists now show at once, and the calendars of the accounts on this device no longer wait until Apple Reminders has delivered its reminders.
 - **New.** Tap an address in an event's notes or its location and choose Route in Maps or, when it is installed, Route in Cycloputer: the app opens with a route to the address right away. In the editor, the button next to a filled location asks the same.
 - **Changed.** Settings: the page Account & Sync is now called Account (on the Mac the Settings tab too), so every tab, About included, fits in the Mac's Settings window.
 - **New.** Birthdays can come from Clean Contacts. With a Blum account that uses Clean Contacts, Settings › Subscriptions and Birthdays › Source offers "Clean Contacts" next to "Contacts on This Device". The Birthdays calendar then shows the birthdays and anniversaries from Clean Contacts, read end-to-end encrypted through your Blum account, and a tap on one offers "Open in Clean Contacts".
