@@ -513,3 +513,18 @@ Uploaded 30.12.2026; on the App Store: 1.4.4.
 Uploaded 30.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.
+
+## Vocab Vault
+
+Guide: [Vocab Vault](vocab-vault/index.md)
+
+### iOS 1.2 (27)
+
+Uploaded 31.12.2026; on the App Store: 1.1.5.
+
+#### 1.2 (2026-12-31)
+
+##### New
+
+- Optional account with encrypted sync. With a Vocab Vault account, your words, learning progress, XP, streaks and achievements are the same on all your iPhones. Everything is end-to-end encrypted on the iPhone before upload, with a post-quantum method for the account key, so the server cannot read it. Without an account the app works as before. (Settings › Account & Sync)
+- AI connector for Claude. Let Claude look through your words, quiz you and add new ones. You turn the connector on yourself, choose view only or view and edit, and approve each assistant with a one-time code. While it is on, the server holds a key to your account so that it can answer. Turning it off deletes that key. (Settings › AI Assistants › AI Connector…)

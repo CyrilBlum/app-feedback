@@ -51,7 +51,7 @@ From version 1.1.1, **Settings â€º All Data** (from version 1.1.2: **Settings â€
 
 ## Local data and storage problems
 
-The app has no account or app-operated vocabulary sync. Vocabulary and scheduling live in its local database. Device or cloud backups and destinations chosen for exports have their own behaviour. See the [privacy policy](https://cblum.ch/en/projects/vocabvault/privacy/) for processing details.
+Vocabulary and scheduling live in the app's local database. From version 1.2, an [optional account](account-and-sync.md) also syncs them end-to-end encrypted; without it nothing is uploaded. Device or cloud backups and destinations chosen for exports have their own behaviour. See the [privacy policy](https://cblum.ch/en/projects/vocabvault/privacy/) for processing details.
 
 Deleting a word asks for confirmation. Resetting XP and streaks is a separate Settings action and keeps your vocabulary. From version 1.1.1, a word, edit or import that cannot be saved shows an error instead of continuing silently. Copies in exported files and device backups are independent of those actions.
 

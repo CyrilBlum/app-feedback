@@ -6,7 +6,7 @@ Vocab Vault is an iPhone vocabulary trainer for your own word pairs. Build a lib
 | --- | --- |
 | Platform | iPhone, iOS 26.2 or later in the current source |
 | Interface languages | English, German, French, Spanish and Italian |
-| Account | No app account required |
+| Account | Not required. From version 1.2, an [optional account](account-and-sync.md) syncs end-to-end encrypted |
 | Storage | Vocabulary and scheduling data in the local app database, learning preferences and XP on the device |
 | Offline | Library editing and practice work offline. Scan recognition runs on the device. Selected cloud files, system features and feedback can need a connection |
 
@@ -25,6 +25,7 @@ This guide describes the current implementation of version 1.1.1. Version 1.1 is
 
 - [Features](features.md) explains learning, vocabulary and statistics.
 - [Scanning, CSV and data](import-and-data.md) explains import review, storage and recovery.
+- [Account, sync and AI connector](account-and-sync.md) covers the optional account and Claude (from version 1.2).
 - [Changelog](changelog.md) and [feedback](feedback.md) cover updates and support.
 
 [Product page](https://cblum.ch/apps/vocabvault/) and [privacy policy](https://cblum.ch/en/projects/vocabvault/privacy/).
