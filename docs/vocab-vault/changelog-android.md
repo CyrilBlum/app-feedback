@@ -2,6 +2,13 @@
 
 Changes to the Android app of Vocab Vault, newest first. The entries describe implemented changes and do not confirm that a version is available. Versions for Apple devices: [changelog](changelog.md).
 
+## 1.2 (31.12.2026)
+
+In step with iOS 1.3 (29) and 1.3 (30). Account and sync are not ported yet.
+- New: Collections for books and chapters. Words go into collections such as a book and its lessons; each chapter can be seen on its own and practised alone, also only the words to use actively. Chapter files (format vocabvault-import-v1) can be imported several at once in Settings.
+- New: Sentences, conversations, texts and grammar. Besides words the app keeps sentences, conversations shown as a chat that can be played aloud, reading texts and grammar pages with tables and examples; translation and transliteration can be shown or hidden, and the lines of a page can be practised as cards.
+- Improved: Clearer pronunciation. The app speaks with the best voice on the device for each language and no longer reads layout marks such as dashes between word forms, slashes, ellipses or the tatweel of Arabic letter forms. Settings shows the voice quality of each learned language with a sample and, for a basic voice, opens the text-to-speech settings.
+
 ## 1.1.3 (30.12.2026)
 
 In step with iOS 1.1.5 (26).
