@@ -2,11 +2,18 @@
 
 Generated from the app's update history, also shown in Settings › About › What's New. Entries describe implemented changes and do not confirm App Store availability.
 
+## 1.3 (2026-12-31)
+
+### New
+
+- Collections for books and chapters. Sort your words into collections such as a book and its lessons, see each chapter on its own and practise only its words, also only the words to use actively. Chapter files can be imported several at once, and an assistant can fill collections over the AI connector. (Learn › Collections)
+- Sentences, conversations, texts and grammar. Besides words, Vocab Vault now keeps sentences, conversations shown as a chat that can be played aloud, reading texts and grammar pages with tables and examples. Transliteration and translation can be shown or hidden, and the lines of a page can be practised as cards. (Learn › Collections)
+
 ## 1.2 (2026-12-31)
 
 ### New
 
-- Optional account with encrypted sync. With a Vocab Vault account, your words, learning progress, XP, streaks and achievements are the same on all your iPhones. Everything is end-to-end encrypted on the iPhone before upload, with a post-quantum method for the account key, so the server cannot read it. Without an account the app works as before. (Settings › Account & Sync)
+- Optional account with encrypted sync. With a Vocab Vault account, your words, learning progress, XP, streaks and achievements are the same on all your iPhones. Everything is end-to-end encrypted on the iPhone before upload, with a post-quantum method for the account key, so the server cannot read it. Without an account the app works as before. (Settings › Account)
 - AI connector for Claude. Let Claude look through your words, quiz you and add new ones. You turn the connector on yourself, choose view only or view and edit, and approve each assistant with a one-time code. While it is on, the server holds a key to your account so that it can answer. Turning it off deletes that key. (Settings › AI Assistants › AI Connector…)
 
 ## 1.1.5 (2026-12-30)

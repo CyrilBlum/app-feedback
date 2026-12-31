@@ -7,16 +7,29 @@ search:
 
 Changes in the builds that testers get through TestFlight and that are not on the App Store yet. State of 31.12.2026.
 
+## Better Baby Book
+
+Guide: [Better Baby Book](better-baby-book/index.md)
+
+### iOS 1.6.3 (49)
+
+Uploaded 31.12.2026; on the App Store: 1.6.2.
+
+No changelog entry for this version yet.
+
 ## Clean Contacts
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (7)
+### iOS 1.0 (8)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
 #### 1.0 (in development)
 
+- **New.** The sync state is always in view, as in Clever Calendar: at the bottom of the sidebar on the Mac and of the Lists screen on iPhone and iPad, with an icon and "Synced 2 min. ago", "Changes not synced", "Offline, changes kept" or "Sync problem". Click or tap it to sync and see the details of the Blum account, My Contacts, each shared group, the settings and Apple Contacts. Settings › Account shows the status too, and while the server cannot be reached the app tries again every minute.
+- **Fixed.** Turn On for Clean Contacts, Change Password and Add Passkey now ask for the two-factor code when your Blum account uses two-factor authentication. Settings › Account & Sync is now called Account, and on the Mac every Settings tab, About included, fits in the window.
+- **Fixed.** Signing in with two-factor authentication no longer looks like an error: after the password, the code field appears with a short explanation. A wrong code gets its own message. On the Mac, the pages inside Settings › Account (Passkeys, Two-Factor, Recovery Key, Devices, AI Connector) and Apple Contacts › Changes have a Back button.
 - **Fixed.** About › Privacy now describes the Blum account, sync and the Apple Contacts option; "My Contacts" appears in the app's language also after sign-in.
 - **New.** Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
 - **New.** Groups, smart groups (saved searches with conditions), favourites and My Card.
@@ -42,12 +55,15 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 - **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
 - **New (iPhone and iPad).** Print a card or the shown list.
 
-### Mac 1.0 (7)
+### Mac 1.0 (8)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
 #### 1.0 (in development)
 
+- **New.** The sync state is always in view, as in Clever Calendar: at the bottom of the sidebar on the Mac and of the Lists screen on iPhone and iPad, with an icon and "Synced 2 min. ago", "Changes not synced", "Offline, changes kept" or "Sync problem". Click or tap it to sync and see the details of the Blum account, My Contacts, each shared group, the settings and Apple Contacts. Settings › Account shows the status too, and while the server cannot be reached the app tries again every minute.
+- **Fixed.** Turn On for Clean Contacts, Change Password and Add Passkey now ask for the two-factor code when your Blum account uses two-factor authentication. Settings › Account & Sync is now called Account, and on the Mac every Settings tab, About included, fits in the window.
+- **Fixed.** Signing in with two-factor authentication no longer looks like an error: after the password, the code field appears with a short explanation. A wrong code gets its own message. On the Mac, the pages inside Settings › Account (Passkeys, Two-Factor, Recovery Key, Devices, AI Connector) and Apple Contacts › Changes have a Back button.
 - **Fixed.** About › Privacy now describes the Blum account, sync and the Apple Contacts option; "My Contacts" appears in the app's language also after sign-in.
 - **New.** Contacts with every field of Apple Contacts: names with prefix, suffix, nickname, maiden name, phonetic names and pronouns, company, phones, e-mail addresses, postal addresses in the format of their country, URLs, birthdays with or without year, other dates, related names, social profiles, messaging, custom fields, notes and photos.
 - **New.** Groups, smart groups (saved searches with conditions), favourites and My Card.
@@ -77,9 +93,9 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 
 Guide: [Clever Calendar](clevercalendar/index.md)
 
-### iOS 1.0.5 (149)
+### iOS 1.0.5 (150)
 
-Uploaded 30.12.2026; on the App Store: 1.0.4.
+Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 #### 1.0.5 (in development)
 
@@ -97,9 +113,9 @@ Uploaded 30.12.2026; on the App Store: 1.0.4.
 - **Changed.** When your Blum account is signed out on this device from elsewhere (the device was removed, "Sign Out All Other Devices", or a sign-out in another Blum app), Clever Calendar shows a notification and asks you to sign in again each time you open it, until it syncs again. Your calendars stay on this device.
 - **Fixed.** After such a sign-out the settings no longer show the Blum account as signed in while Clever Calendar is "Not Connected".
 
-### Mac 1.0.5 (149)
+### Mac 1.0.5 (150)
 
-Uploaded 30.12.2026; on the App Store: 1.0.1.
+Uploaded 31.12.2026; on the App Store: 1.0.1.
 
 #### 1.0.5 (in development)
 
@@ -228,9 +244,9 @@ Uploaded 30.12.2026; on the App Store: 1.0.1.
 
 Guide: [Cycloputer](cycloputer/index.md)
 
-### iOS 1.6.4 (142)
+### iOS 1.6.4 (143)
 
-Uploaded 30.12.2026; on the App Store: 1.6.3, App Store: waiting for review.
+Uploaded 31.12.2026; on the App Store: 1.6.3, App Store: waiting for review.
 
 #### 1.6.4 (2026-12-30)
 
@@ -242,9 +258,9 @@ Uploaded 30.12.2026; on the App Store: 1.6.3, App Store: waiting for review.
 
 Guide: [Muscle Monitor](moremuscle/index.md)
 
-### iOS 1.0.8 (38)
+### iOS 1.0.8 (39)
 
-Uploaded 30.12.2026; on the App Store: 1.0.6.
+Uploaded 31.12.2026; on the App Store: 1.0.6.
 
 #### 1.0.8
 
@@ -425,7 +441,7 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.2 (76)
+### iOS 1.5.2 (77)
 
 Uploaded 31.12.2026; on the App Store: 1.5.1.
 
@@ -448,7 +464,7 @@ Uploaded 31.12.2026; on the App Store: 1.5.1.
 - **Completed items in their sections.** When you show completed items in a list with sections on iPhone or iPad, each one now appears at the end of its own section instead of in one block at the bottom, as on the Mac. Sections with nothing but completed items start folded, on the Mac too; click or tap the header to open one.
 - **Empty sections disappear.** A section is deleted by itself once its last item is gone; completed items keep it. Sections that were already empty are removed with the next sync, and a new section has a day to be filled. Undo brings a section back, and Recently Deleted keeps it for 30 days if you sync. The section can now be chosen right below the title in a reminder's details.
 
-### Mac 1.5.1 (55)
+### Mac 1.5.1 (56)
 
 Uploaded 31.12.2026; on the App Store: not yet.
 
@@ -491,9 +507,9 @@ Uploaded 22.12.2026; on the App Store: 1.1.3.
 
 Guide: [Time Tracking Tool](timetrackingtool/index.md)
 
-### iOS 1.4.5 (78)
+### iOS 1.4.5 (79)
 
-Uploaded 30.12.2026; on the App Store: 1.4.4.
+Uploaded 31.12.2026; on the App Store: 1.4.4.
 
 #### 1.4.5 (2026-12-30)
 
@@ -511,9 +527,9 @@ Uploaded 30.12.2026; on the App Store: 1.4.4.
 
 - The sign-in window closes. The sign-in window closes as soon as you are signed in. The first sync runs in the background. (Settings › Account & Sync)
 
-### Mac 1.1.1 (70)
+### Mac 1.1.1 (71)
 
-Uploaded 30.12.2026; on the App Store: not yet.
+Uploaded 31.12.2026; on the App Store: not yet.
 
 No changelog entry for this version yet.
 
@@ -521,13 +537,20 @@ No changelog entry for this version yet.
 
 Guide: [Vocab Vault](vocab-vault/index.md)
 
-### iOS 1.2 (27)
+### iOS 1.3 (29)
 
 Uploaded 31.12.2026; on the App Store: 1.1.5.
+
+#### 1.3 (2026-12-31)
+
+##### New
+
+- Collections for books and chapters. Sort your words into collections such as a book and its lessons, see each chapter on its own and practise only its words, also only the words to use actively. Chapter files can be imported several at once, and an assistant can fill collections over the AI connector. (Learn › Collections)
+- Sentences, conversations, texts and grammar. Besides words, Vocab Vault now keeps sentences, conversations shown as a chat that can be played aloud, reading texts and grammar pages with tables and examples. Transliteration and translation can be shown or hidden, and the lines of a page can be practised as cards. (Learn › Collections)
 
 #### 1.2 (2026-12-31)
 
 ##### New
 
-- Optional account with encrypted sync. With a Vocab Vault account, your words, learning progress, XP, streaks and achievements are the same on all your iPhones. Everything is end-to-end encrypted on the iPhone before upload, with a post-quantum method for the account key, so the server cannot read it. Without an account the app works as before. (Settings › Account & Sync)
+- Optional account with encrypted sync. With a Vocab Vault account, your words, learning progress, XP, streaks and achievements are the same on all your iPhones. Everything is end-to-end encrypted on the iPhone before upload, with a post-quantum method for the account key, so the server cannot read it. Without an account the app works as before. (Settings › Account)
 - AI connector for Claude. Let Claude look through your words, quiz you and add new ones. You turn the connector on yourself, choose view only or view and edit, and approve each assistant with a one-time code. While it is on, the server holds a key to your account so that it can answer. Turning it off deletes that key. (Settings › AI Assistants › AI Connector…)
