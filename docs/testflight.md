@@ -11,9 +11,9 @@ Changes in the builds that testers get through TestFlight and that are not on th
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (6)
+### iOS 1.0 (7)
 
-Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submission.
+Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
 #### 1.0 (in development)
 
@@ -42,9 +42,9 @@ Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submissio
 - **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
 - **New (iPhone and iPad).** Print a card or the shown list.
 
-### Mac 1.0 (6)
+### Mac 1.0 (7)
 
-Uploaded 30.12.2026; on the App Store: not yet, App Store: prepare for submission.
+Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
 #### 1.0 (in development)
 
@@ -302,7 +302,7 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (174)
+### iOS 1.2.6 (175)
 
 Uploaded 31.12.2026; on the App Store: 1.2.5.
 
@@ -342,7 +342,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (52)
+### Mac 1.0.6 (53)
 
 Uploaded 31.12.2026; on the App Store: 1.0.4.
 
@@ -425,7 +425,7 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 Guide: [Rapid Reminders](rapid-reminders/index.md)
 
-### iOS 1.5.2 (75)
+### iOS 1.5.2 (76)
 
 Uploaded 31.12.2026; on the App Store: 1.5.1.
 
@@ -446,8 +446,9 @@ Uploaded 31.12.2026; on the App Store: 1.5.1.
 - **Completed reminders in search.** Search has two separate options: Show Completed adds completed reminders that are not hidden, Show Hidden adds every hidden reminder.
 - **Share by e-mail address.** You invite people to a list with their e-mail address, as in Clever Calendar; user names are gone. Shared lists, invitations and the completion history show each person's name, else their address.
 - **Completed items in their sections.** When you show completed items in a list with sections on iPhone or iPad, each one now appears at the end of its own section instead of in one block at the bottom, as on the Mac. Sections with nothing but completed items start folded, on the Mac too; click or tap the header to open one.
+- **Empty sections disappear.** A section is deleted by itself once its last item is gone; completed items keep it. Sections that were already empty are removed with the next sync, and a new section has a day to be filled. Undo brings a section back, and Recently Deleted keeps it for 30 days if you sync. The section can now be chosen right below the title in a reminder's details.
 
-### Mac 1.5.1 (54)
+### Mac 1.5.1 (55)
 
 Uploaded 31.12.2026; on the App Store: not yet.
 
