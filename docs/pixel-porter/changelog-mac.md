@@ -6,6 +6,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### New
 
+- **AI assistants can work with your photos.** Settings › General › AI Assistants › MCP Server on This Mac lets AI assistants on this Mac, such as Claude Code, read and look at your photos and videos, list and change albums, set favorites and hidden photos, mark photos as reviewed or for deletion, change capture dates, restore offloaded items and start a sync. It is off until you turn it on, accepts only programs on this Mac with its token, and deleting still asks you on the Mac first.
 - **Download a selection to the Mac.** When selected photos include items kept only on the server, Download to Mac in the toolbar brings them all back into Apple Photos. Right-click a selected photo for the same actions as the toolbar: download, mark reviewed, favorites, hide, share, albums and delete. *(Gallery)*
 - **Add photos to an album by right-click.** In the gallery, right-click a photo and choose Add to Album to add it, or the whole selection if the photo is selected. *(Gallery)*
 - **Review photos with A and X.** In the gallery, A marks the photo under the pointer as reviewed and X marks it for deletion, without opening it; on a selected photo or with the pointer outside the photos, the keys act on the whole selection, and pressing a key again removes the mark. Marked photos are dimmed red with a trash badge, as on the iPhone. In the detail view, A now marks as reviewed; R still works. *(Gallery)*

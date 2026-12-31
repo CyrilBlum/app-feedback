@@ -381,7 +381,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (54)
+### Mac 1.0.6 (55)
 
 Uploaded 31.12.2026; on the App Store: 1.0.4.
 
@@ -389,6 +389,7 @@ Uploaded 31.12.2026; on the App Store: 1.0.4.
 
 ##### New
 
+- **AI assistants can work with your photos.** Settings › General › AI Assistants › MCP Server on This Mac lets AI assistants on this Mac, such as Claude Code, read and look at your photos and videos, list and change albums, set favorites and hidden photos, mark photos as reviewed or for deletion, change capture dates, restore offloaded items and start a sync. It is off until you turn it on, accepts only programs on this Mac with its token, and deleting still asks you on the Mac first.
 - **Download a selection to the Mac.** When selected photos include items kept only on the server, Download to Mac in the toolbar brings them all back into Apple Photos. Right-click a selected photo for the same actions as the toolbar: download, mark reviewed, favorites, hide, share, albums and delete. *(Gallery)*
 - **Add photos to an album by right-click.** In the gallery, right-click a photo and choose Add to Album to add it, or the whole selection if the photo is selected. *(Gallery)*
 - **Review photos with A and X.** In the gallery, A marks the photo under the pointer as reviewed and X marks it for deletion, without opening it; on a selected photo or with the pointer outside the photos, the keys act on the whole selection, and pressing a key again removes the mark. Marked photos are dimmed red with a trash badge, as on the iPhone. In the detail view, A now marks as reviewed; R still works. *(Gallery)*
@@ -570,7 +571,7 @@ No changelog entry for this version yet.
 
 Guide: [Vocab Vault](vocab-vault/index.md)
 
-### iOS 1.3 (30)
+### iOS 1.3 (31)
 
 Uploaded 31.12.2026; on the App Store: 1.1.5.
 
