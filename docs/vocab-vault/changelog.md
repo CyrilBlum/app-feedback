@@ -9,6 +9,10 @@ Generated from the app's update history, also shown in Settings › About › Wh
 - Collections for books and chapters. Sort your words into collections such as a book and its lessons, see each chapter on its own and practise only its words, also only the words to use actively. Chapter files can be imported several at once, and an assistant can fill collections over the AI connector. (Learn › Collections)
 - Sentences, conversations, texts and grammar. Besides words, Vocab Vault now keeps sentences, conversations shown as a chat that can be played aloud, reading texts and grammar pages with tables and examples. Transliteration and translation can be shown or hidden, and the lines of a page can be practised as cards. (Learn › Collections)
 
+### Improved
+
+- Clearer pronunciation. Vocab Vault now speaks with the best voice installed for each language, Premium or Enhanced when you have downloaded one, and no longer reads layout marks such as dashes between word forms, slashes, ellipses or the tatweel of Arabic letter forms. Settings shows the voice of each language you learn, with a sample to listen to. (Settings › Audio and Speech)
+
 ## 1.2 (2026-12-31)
 
 ### New
