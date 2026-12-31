@@ -6,6 +6,7 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### New
 
+- **Pinch to open and close photos.** In the gallery, pinch in on a day with two columns to open the photo under your fingers, and pinch out of a photo shown at its full size to go back to the grid.
 - **Linked folders move into your library folders.** After a linked folder's files are in your library, the sync moves them into the year and month folders under Pixel Porter names, moves copies of photos already in your library to the Server Bin and removes the emptied folder. Photos that are in Apple Photos twice wait until you remove the duplicates. *(Sync)*
 - **Syncs and imports keep running when your iPhone locks.** On iOS 26 and later, a sync, an import from the server, a move to the Server Bin or a restore that you start keeps running when the iPhone locks or you switch to another app. iOS shows its progress; you can stop it there. *(Sync)*
 - **Link a server folder to your library.** On the Server Additions page you can link a folder on your server. At every sync, new files in that folder come into Pixel Porter and Apple Photos without asking, as if they came from another device. *(Sync)*

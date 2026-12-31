@@ -25,7 +25,7 @@ Uploaded 31.12.2026; on the App Store: 1.6.2.
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (18)
+### iOS 1.0 (21)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -72,7 +72,7 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 - **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
 - **New (iPhone and iPad).** Print a card or the shown list.
 
-### Mac 1.0 (18)
+### Mac 1.0 (21)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -349,6 +349,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 
 ##### New
 
+- **Pinch to open and close photos.** In the gallery, pinch in on a day with two columns to open the photo under your fingers, and pinch out of a photo shown at its full size to go back to the grid.
 - **Linked folders move into your library folders.** After a linked folder's files are in your library, the sync moves them into the year and month folders under Pixel Porter names, moves copies of photos already in your library to the Server Bin and removes the emptied folder. Photos that are in Apple Photos twice wait until you remove the duplicates. *(Sync)*
 - **Syncs and imports keep running when your iPhone locks.** On iOS 26 and later, a sync, an import from the server, a move to the Server Bin or a restore that you start keeps running when the iPhone locks or you switch to another app. iOS shows its progress; you can stop it there. *(Sync)*
 - **Link a server folder to your library.** On the Server Additions page you can link a folder on your server. At every sync, new files in that folder come into Pixel Porter and Apple Photos without asking, as if they came from another device. *(Sync)*
@@ -383,7 +384,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (56)
+### Mac 1.0.6 (58)
 
 Uploaded 31.12.2026; on the App Store: 1.0.4.
 
