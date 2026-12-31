@@ -25,7 +25,7 @@ Uploaded 31.12.2026; on the App Store: 1.6.2.
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (9)
+### iOS 1.0 (10)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
@@ -60,7 +60,7 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 - **New (Mac).** Print with Apple's styles: Mailing Labels (Avery and Zweckform sheets or your own layout), Envelopes (with your address from My Card), Lists with the fields you choose, and Pocket Address Book. Large Type shows a phone number across the screen.
 - **New (iPhone and iPad).** Print a card or the shown list.
 
-### Mac 1.0 (9)
+### Mac 1.0 (10)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
