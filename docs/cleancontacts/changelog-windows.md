@@ -4,6 +4,7 @@ Changes to the Windows app of Clean Contacts, newest first. The entries describe
 
 ## 1.0 (1, in development)
 
+- New: Sort the contact list A–Z or Z–A, by first or last name: Settings › Contacts has Sort By and Order. The section letters follow the order, companies sort by their name, and a card without the chosen name sorts by the other one.
 - Fixed: Signing in with two-factor authentication no longer looks like an error: after the password, the code field appears with a short explanation, and a wrong code gets its own message. Turn On for Clean Contacts, Change Password, Sign Out All Other Devices, the AI connector and the delete steps ask for the two-factor code too when your Blum account uses it. Settings › Account & Sync is now called Account, and every Settings entry fits in the window: a long e-mail address is shortened instead of pushing the title aside.
 - New: Account security: change your password, turn two-factor authentication on or off with backup codes, check your recovery key, see the devices signed in to your Blum account and sign out the others, set the name people see in shared groups, and delete the Blum account.
 - Fixed: The privacy summary in About now describes the Blum account and what its server stores, instead of saying the app has no account and no sync.
