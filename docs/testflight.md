@@ -25,12 +25,14 @@ Uploaded 31.12.2026; on the App Store: 1.6.2.
 
 Guide: [Clean Contacts](cleancontacts/index.md)
 
-### iOS 1.0 (13)
+### iOS 1.0 (14)
 
 Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submission.
 
 #### 1.0 (in development)
 
+- **New.** Archive faster. Swipe left on a contact (with two fingers on the Mac trackpad) to archive it, or touch and hold it on iPhone and iPad and choose Archive; the Mac also has an Archive button in the toolbar above the list for the selected contacts and Card › Archive (Control-Command-A). In the Archive the same gestures and buttons unarchive. Each step can be undone. Tags whose contacts are all archived no longer appear in the sidebar; they show below the Archive while it is open, with the number of archived contacts, so you can filter the Archive by tag. A tag with at least one contact outside the Archive stays in the sidebar and counts only those.
+- **Fixed.** Continue on the welcome screen no longer waits for the first sync with Apple Contacts, which can take minutes with many cards; the screen closes at once and the sync shows in the sync status.
 - **New.** The AI connector reaches everything in the app: tags (create, rename, colour, sub-tags, tick and untick on cards, also shared tags), the Archive, smart groups, favourites, emergency contacts, My Card, display settings, photos and linked cards. Settings › AI Assistants › AI Connector has a new row, Tags and Settings, which decides whether the assistant sees your private tags, smart groups, favourites and My Card; it is on when you turn the connector on, and a connector turned on before keeps its access until you turn the row on.
 - **Fixed.** The Mac app no longer quits while it keeps Apple Contacts up to date when notes may not be written there.
 - **New.** Tags instead of groups. A card can have any number of tags, and when you create or edit a card every tag is listed near the top: tick the ones you want, or make a new tag right there. The card shows its tags, and the sidebar lists them under Tags with their sub-tags. Your groups became tags with the same members, and smart groups now ask for a tag. Shared groups are shared tags: ticking one on a card of My Contacts puts a linked copy into it, which the people you share it with see; Share Tag… turns a tag into a shared tag. Archive: archive a card from its menu, by swiping or on the card to take it out of All Contacts, the tags, smart groups, search, birthdays and Apple Contacts without deleting it; the Archive in the sidebar lists it, and Unarchive brings it back, also to Apple Contacts.
@@ -69,6 +71,8 @@ Uploaded 31.12.2026; on the App Store: not yet, App Store: prepare for submissio
 
 #### 1.0 (in development)
 
+- **New.** Archive faster. Swipe left on a contact (with two fingers on the Mac trackpad) to archive it, or touch and hold it on iPhone and iPad and choose Archive; the Mac also has an Archive button in the toolbar above the list for the selected contacts and Card › Archive (Control-Command-A). In the Archive the same gestures and buttons unarchive. Each step can be undone. Tags whose contacts are all archived no longer appear in the sidebar; they show below the Archive while it is open, with the number of archived contacts, so you can filter the Archive by tag. A tag with at least one contact outside the Archive stays in the sidebar and counts only those.
+- **Fixed.** Continue on the welcome screen no longer waits for the first sync with Apple Contacts, which can take minutes with many cards; the screen closes at once and the sync shows in the sync status.
 - **New.** The AI connector reaches everything in the app: tags (create, rename, colour, sub-tags, tick and untick on cards, also shared tags), the Archive, smart groups, favourites, emergency contacts, My Card, display settings, photos and linked cards. Settings › AI Assistants › AI Connector has a new row, Tags and Settings, which decides whether the assistant sees your private tags, smart groups, favourites and My Card; it is on when you turn the connector on, and a connector turned on before keeps its access until you turn the row on.
 - **Fixed.** The Mac app no longer quits while it keeps Apple Contacts up to date when notes may not be written there.
 - **New.** Tags instead of groups. A card can have any number of tags, and when you create or edit a card every tag is listed near the top: tick the ones you want, or make a new tag right there. The card shows its tags, and the sidebar lists them under Tags with their sub-tags. Your groups became tags with the same members, and smart groups now ask for a tag. Shared groups are shared tags: ticking one on a card of My Contacts puts a linked copy into it, which the people you share it with see; Share Tag… turns a tag into a shared tag. Archive: archive a card from its menu, by swiping or on the card to take it out of All Contacts, the tags, smart groups, search, birthdays and Apple Contacts without deleting it; the Archive in the sidebar lists it, and Unarchive brings it back, also to Apple Contacts.
@@ -566,7 +570,7 @@ No changelog entry for this version yet.
 
 Guide: [Vocab Vault](vocab-vault/index.md)
 
-### iOS 1.3 (29)
+### iOS 1.3 (30)
 
 Uploaded 31.12.2026; on the App Store: 1.1.5.
 
