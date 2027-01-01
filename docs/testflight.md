@@ -343,9 +343,9 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.2.6 (178)
+### iOS 1.2.6 (179)
 
-Uploaded 31.12.2026; on the App Store: 1.2.5.
+Uploaded 01.01.2027; on the App Store: 1.2.5.
 
 #### 1.2.6 (2026-12-29)
 
@@ -370,6 +370,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 
 ##### Fixed
 
+- **The viewer moves on when a photo leaves the filter.** With the Unreviewed filter, marking the shown photo as reviewed now moves to the next photo instead of keeping the reviewed one on screen. On the Mac, the thumbnail strip keeps the photo until you close the viewer, so you can go back to it.
 - **The latest review mark wins on the iPhone and the Mac.** A photo marked as reviewed on the Mac now stays reviewed after syncing the Mac and then the iPhone, and the iPhone takes it over. Marks set while the Mac was busy with the server, for example during a sync or right after another mark, were lost before. When a photo is marked on both devices, the later change wins on both.
 - **Edits made on both the iPhone and the Mac.** When a photo is edited on the iPhone and on the Mac, the newer edit now wins on both. Before, the Mac could replace its own newer edit with the older one from the iPhone. An iPhone edit the Mac cannot apply is no longer tried at every sync, only again once it changes.
 - **Photos deleted on the Mac are offered for deletion after a sync.** Photos deleted in Pixel Porter on the Mac now show as Deleted on the Mac after each sync, also when inbound sync is off, so you can delete them from Apple Photos or keep them. Review marks from the Mac that failed to reach the server before are sent again.
@@ -388,7 +389,7 @@ Uploaded 31.12.2026; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.0.6 (60)
+### Mac 1.0.6 (61)
 
 Uploaded 01.01.2027; on the App Store: 1.0.4.
 
@@ -396,6 +397,7 @@ Uploaded 01.01.2027; on the App Store: 1.0.4.
 
 ##### New
 
+- **Shortcuts show what they did.** After A, R, X, Space, ⌘I or a zoom shortcut, a short message at the bottom of the window says what happened, for example “Reviewed” or “Marked for Deletion (3)”. Hold the Option key to see the shortcut on each button, and in the gallery a list of the keys without a button.
 - **Fold days, months and years.** Click a day, month or year in the gallery to fold it away, as on the iPhone. The button next to Years, Months, Days and All folds or unfolds every section at once.
 - **See which items are only on the server.** In Sync and Backup, click the line about items only on the server, or Show, to list them in the gallery.
 - **Thumbnail strip below the photo.** A slim strip of thumbnails below the photo shows the neighbouring photos with the same dots as on the iPhone (reviewed, server state, marked for deletion). Click a thumbnail to jump to it or drag the strip to scrub.
@@ -420,6 +422,7 @@ Uploaded 01.01.2027; on the App Store: 1.0.4.
 
 ##### Fixed
 
+- **The viewer moves on when a photo leaves the filter.** With the Unreviewed filter, marking the shown photo as reviewed now moves to the next photo instead of keeping the reviewed one on screen. On the Mac, the thumbnail strip keeps the photo until you close the viewer, so you can go back to it.
 - **The latest review mark wins on the iPhone and the Mac.** A photo marked as reviewed on the Mac now stays reviewed after syncing the Mac and then the iPhone, and the iPhone takes it over. Marks set while the Mac was busy with the server, for example during a sync or right after another mark, were lost before. When a photo is marked on both devices, the later change wins on both.
 - **Edits made on both the iPhone and the Mac.** When a photo is edited on the iPhone and on the Mac, the newer edit now wins on both. Before, the Mac could replace its own newer edit with the older one from the iPhone. An iPhone edit the Mac cannot apply is no longer tried at every sync, only again once it changes.
 - **Smoother scrolling in the gallery.** Thumbnails load from the library the gallery already holds and stop loading once they scroll away, so scrolling, especially through Years, stays smooth. Thumbnails loaded small in Years are loaded again sharply in Days.

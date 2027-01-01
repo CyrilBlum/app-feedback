@@ -6,6 +6,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### New
 
+- **Shortcuts show what they did.** After A, R, X, Space, ⌘I or a zoom shortcut, a short message at the bottom of the window says what happened, for example “Reviewed” or “Marked for Deletion (3)”. Hold the Option key to see the shortcut on each button, and in the gallery a list of the keys without a button.
 - **Fold days, months and years.** Click a day, month or year in the gallery to fold it away, as on the iPhone. The button next to Years, Months, Days and All folds or unfolds every section at once.
 - **See which items are only on the server.** In Sync and Backup, click the line about items only on the server, or Show, to list them in the gallery.
 - **Thumbnail strip below the photo.** A slim strip of thumbnails below the photo shows the neighbouring photos with the same dots as on the iPhone (reviewed, server state, marked for deletion). Click a thumbnail to jump to it or drag the strip to scrub.
@@ -30,6 +31,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### Fixed
 
+- **The viewer moves on when a photo leaves the filter.** With the Unreviewed filter, marking the shown photo as reviewed now moves to the next photo instead of keeping the reviewed one on screen. On the Mac, the thumbnail strip keeps the photo until you close the viewer, so you can go back to it.
 - **The latest review mark wins on the iPhone and the Mac.** A photo marked as reviewed on the Mac now stays reviewed after syncing the Mac and then the iPhone, and the iPhone takes it over. Marks set while the Mac was busy with the server, for example during a sync or right after another mark, were lost before. When a photo is marked on both devices, the later change wins on both.
 - **Edits made on both the iPhone and the Mac.** When a photo is edited on the iPhone and on the Mac, the newer edit now wins on both. Before, the Mac could replace its own newer edit with the older one from the iPhone. An iPhone edit the Mac cannot apply is no longer tried at every sync, only again once it changes.
 - **Smoother scrolling in the gallery.** Thumbnails load from the library the gallery already holds and stop loading once they scroll away, so scrolling, especially through Years, stays smooth. Thumbnails loaded small in Years are loaded again sharply in Days.
