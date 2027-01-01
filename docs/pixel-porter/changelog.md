@@ -6,6 +6,9 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### New
 
+- **Choose the slow part of slow-motion videos.** In Edit, slow-motion videos now have a bar below the filmstrip that shows which part plays slowly, as in Apple Photos. Drag its two handles to choose another part, and pick the speed below it. The play button shows the result before you save, together with trimming, crop and filters. You can change the slow part again later, because the original stays in Apple Photos. *(Viewer › Edit)*
+- **Correct the perspective of photos.** In Edit, the new Perspective tool makes leaning buildings upright. Draw a line along two edges that should be vertical or horizontal, and the photo is corrected at once. Two lines in the other direction correct both directions. You can move a line or its ends with the help of a magnifier, or delete it. The photo is cut so that no empty corners remain. *(Viewer › Edit)*
+- **Live Photos play in the viewer.** Live Photos carry a LIVE badge in the viewer. Touch and hold the photo, or tap the badge, to play it, as in Apple Photos. The sound follows silent mode.
 - **Pinch to open and close photos.** In the gallery, pinch in on a day with two columns to open the photo under your fingers, and pinch out of a photo shown at its full size to go back to the grid.
 - **Linked folders move into your library folders.** After a linked folder's files are in your library, the sync moves them into the year and month folders under Pixel Porter names, moves copies of photos already in your library to the Server Bin and removes the emptied folder. Photos that are in Apple Photos twice wait until you remove the duplicates. *(Sync)*
 - **Syncs and imports keep running when your iPhone locks.** On iOS 26 and later, a sync, an import from the server, a move to the Server Bin or a restore that you start keeps running when the iPhone locks or you switch to another app. iOS shows its progress; you can stop it there. *(Sync)*
@@ -14,6 +17,9 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Improved
 
+- **Change video edits later.** When you edit a video again, the editor opens with the trimming, crop, rotation, filter and adjustments you saved last, and it works on the original recording. Before, each new edit was made on the already edited version. *(Viewer › Edit)*
+- **Videos on the server play at once.** The preview of a video that is only on the server, in the Server Bin or under Server Additions now plays while the video arrives, instead of after the whole download. If the server can send only whole files, the video is downloaded first and the progress is shown.
+- **Pictures for videos on the server.** Videos that are only on the server show a picture of the video in the gallery instead of a placeholder. Only a small part of the file is read for it.
 - **Progress bars follow the data, not the file count.** Imports from the server, linked folders, restores and the checksum check of Free Up Space now move their bar by the megabytes transferred, with speed and time left, so a large video no longer holds the bar still for minutes. The system progress while the iPhone is locked counts in megabytes too. *(Sync)*
 - **Progress on the Lock Screen for every transfer.** Freeing up space, restoring a photo from the Server Bin and applying edits from the Mac now also keep running when your iPhone locks and show their progress there, like syncs, imports and restores. *(Sync)*
 - **Pixel Porter says where it was ended.** If iOS, an update or you end Pixel Porter during a sync, an import, a move to the Server Bin or a restore, the app says so when it opens again: which step it was, the last file and the likely reason. Before, only the system showed "Import failed", without a reason. *(Sync)*
@@ -25,6 +31,9 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 ### Fixed
 
+- **Trimming slow-motion videos.** Trimming a slow-motion video cut it at the wrong place and removed its slow part. It is now cut where you set it, and the slow part stays. *(Viewer › Edit)*
+- **Edited photos keep their full size.** Edits of photos larger than 4096 pixels were saved at 4096 pixels. They are now saved in the full size of the photo. To get the full size for a photo you edited before, reset the edit and make it again.
+- **Previews of server videos no longer start over.** The preview of a video in the Server Bin or under Server Additions started again whenever something else changed in the app, for example during a sync. It now plays through.
 - **The viewer moves on when a photo leaves the filter.** With the Unreviewed filter, marking the shown photo as reviewed now moves to the next photo instead of keeping the reviewed one on screen. On the Mac, the thumbnail strip keeps the photo until you close the viewer, so you can go back to it.
 - **The latest review mark wins on the iPhone and the Mac.** A photo marked as reviewed on the Mac now stays reviewed after syncing the Mac and then the iPhone, and the iPhone takes it over. Marks set while the Mac was busy with the server, for example during a sync or right after another mark, were lost before. When a photo is marked on both devices, the later change wins on both.
 - **Edits made on both the iPhone and the Mac.** When a photo is edited on the iPhone and on the Mac, the newer edit now wins on both. Before, the Mac could replace its own newer edit with the older one from the iPhone. An iPhone edit the Mac cannot apply is no longer tried at every sync, only again once it changes.
