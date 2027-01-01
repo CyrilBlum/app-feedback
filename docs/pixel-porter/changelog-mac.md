@@ -30,6 +30,8 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### Fixed
 
+- **The latest review mark wins on the iPhone and the Mac.** A photo marked as reviewed on the Mac now stays reviewed after syncing the Mac and then the iPhone, and the iPhone takes it over. Marks set while the Mac was busy with the server, for example during a sync or right after another mark, were lost before. When a photo is marked on both devices, the later change wins on both.
+- **Edits made on both the iPhone and the Mac.** When a photo is edited on the iPhone and on the Mac, the newer edit now wins on both. Before, the Mac could replace its own newer edit with the older one from the iPhone. An iPhone edit the Mac cannot apply is no longer tried at every sync, only again once it changes.
 - **Smoother scrolling in the gallery.** Thumbnails load from the library the gallery already holds and stop loading once they scroll away, so scrolling, especially through Years, stays smooth. Thumbnails loaded small in Years are loaded again sharply in Days.
 - **Review marks and deletions on the Mac reach the iPhone.** Review marks set on the Mac are kept until the server has them and are sent again at the next sync if a write fails; before, the next sync could undo them. A photo deleted in Pixel Porter on the Mac now goes to the Server Bin, and the iPhone asks whether to delete it there too. A photo deleted in Apple Photos itself still only leaves the Mac.
 - **Settings appears once in the app menu.** The Pixel Porter menu listed Settings twice.
