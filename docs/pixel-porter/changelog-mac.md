@@ -6,6 +6,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### New
 
+- **Fold days, months and years.** Click a day, month or year in the gallery to fold it away, as on the iPhone. The button next to Years, Months, Days and All folds or unfolds every section at once.
 - **See which items are only on the server.** In Sync and Backup, click the line about items only on the server, or Show, to list them in the gallery.
 - **Thumbnail strip below the photo.** A slim strip of thumbnails below the photo shows the neighbouring photos with the same dots as on the iPhone (reviewed, server state, marked for deletion). Click a thumbnail to jump to it or drag the strip to scrub.
 - **Photos open in the whole window.** A photo now fills the window, with Back (Esc) to return to the same place in the gallery. Every action and editing sit in the sidebar on the right (⌘I hides it). Pinch on the trackpad or press ⌘+ and ⌘− to move between years, months, days and a single photo; the photo grows out of its thumbnail and shrinks back into it.
@@ -29,6 +30,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 
 ### Fixed
 
+- **Smoother scrolling in the gallery.** Thumbnails load from the library the gallery already holds and stop loading once they scroll away, so scrolling, especially through Years, stays smooth. Thumbnails loaded small in Years are loaded again sharply in Days.
 - **Review marks and deletions on the Mac reach the iPhone.** Review marks set on the Mac are kept until the server has them and are sent again at the next sync if a write fails; before, the next sync could undo them. A photo deleted in Pixel Porter on the Mac now goes to the Server Bin, and the iPhone asks whether to delete it there too. A photo deleted in Apple Photos itself still only leaves the Mac.
 - **Settings appears once in the app menu.** The Pixel Porter menu listed Settings twice.
 - **Items no longer on the server no longer stop Restore All.** Items whose file is no longer on the server, for example copies removed on the iPhone, are now listed separately: Restore All and Pull All to Mac skip them instead of failing for each one, and Remove Missing Items takes them off the list in one step after asking the server again. Nothing is deleted on the server or in Apple Photos.
