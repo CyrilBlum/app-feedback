@@ -343,7 +343,7 @@ Uploaded 27.12.2026; on the App Store: not yet.
 
 Guide: [Pixel Porter](pixel-porter/index.md)
 
-### iOS 1.3.0 (184)
+### iOS 1.3.0 (185)
 
 Uploaded 02.01.2027; on the App Store: 1.2.5.
 
@@ -422,7 +422,7 @@ Uploaded 02.01.2027; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.1.0 (65)
+### Mac 1.1.0 (66)
 
 Uploaded 02.01.2027; on the App Store: 1.0.4.
 
