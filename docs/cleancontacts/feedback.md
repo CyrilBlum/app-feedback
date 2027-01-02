@@ -9,4 +9,4 @@ You can also write to [apps@cblum.ch](mailto:apps@cblum.ch). Reports in German a
 - [Changelog](changelog.md)
 
 !!! note "The tracker is public"
-    Anyone can read it. Do not post e-mail addresses, names or numbers of your contacts, names of people you share groups with, passwords, recovery keys, safety codes or screenshots with real contacts. Reading needs no account; posting on GitHub needs a GitHub account.
+    Anyone can read it. Do not post e-mail addresses, names or numbers of your contacts, names of people you share tags with, passwords, recovery keys, safety codes or screenshots with real contacts. Reading needs no account; posting on GitHub needs a GitHub account.
