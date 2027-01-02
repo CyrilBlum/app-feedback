@@ -10,6 +10,7 @@ All changes to Pixel Porter for Mac, newest first. The same list is in the Mac a
 - **Setup shows what is added.** Before the first sync with a server folder, Pixel Porter finds identical photos by their content and shows which photos would be added to this device and to the server, and where they come from. Nothing happens before you agree.
 - **Choose which photos a device keeps.** Photos on This Device in Settings limits the download to the photos of the last years. Older ones stay on the server. If you want, Pixel Porter asks once a month whether to remove older photos from the device.
 - **Delete only the video of a Live Photo.** Delete Video, Keep Photo removes the movie of a Live Photo and keeps the picture. Live Photos that arrived as a separate photo and video can be combined again on the Sync page.
+- **Sync when Pixel Porter opens.** Pixel Porter starts a sync by itself when you open it. You can turn this off in Settings.
 
 ### Improved
 

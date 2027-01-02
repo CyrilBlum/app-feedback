@@ -355,6 +355,7 @@ Uploaded 02.01.2027; on the App Store: 1.2.5.
 - **Setup shows what is added.** Before the first sync with a server folder, Pixel Porter finds identical photos by their content and shows which photos would be added to this device and to the server, and where they come from. Nothing happens before you agree.
 - **Choose which photos a device keeps.** Photos on This Device in Settings limits the download to the photos of the last years. Older ones stay on the server. If you want, Pixel Porter asks once a month whether to remove older photos from the device.
 - **Delete only the video of a Live Photo.** Delete Video, Keep Photo removes the movie of a Live Photo and keeps the picture. Live Photos that arrived as a separate photo and video can be combined again on the Sync page.
+- **Sync when Pixel Porter opens.** Pixel Porter starts a sync by itself when you open it. You can turn this off in Settings.
 
 ##### Improved
 
@@ -421,7 +422,7 @@ Uploaded 02.01.2027; on the App Store: 1.2.5.
 - **Items only on the server can be opened and deleted.** In the gallery, a tap on a file that another device or app put into the backup folder now opens Server Additions with this file selected, instead of doing nothing. Offloaded photos and such files can be selected and moved to the Server Bin together, and a tap on another offloaded photo while one is still loading opens the new one. *(Gallery)*
 - **Gallery stays responsive when photos arrive.** When photos arrive in Apple Photos while the gallery is open, for example through AirDrop or iCloud, the gallery no longer stalls, also in selection mode and in large libraries. Sharing selected photos now prepares the files in the background. *(Gallery)*
 
-### Mac 1.1.0 (64)
+### Mac 1.1.0 (65)
 
 Uploaded 02.01.2027; on the App Store: 1.0.4.
 
@@ -433,6 +434,7 @@ Uploaded 02.01.2027; on the App Store: 1.0.4.
 - **Setup shows what is added.** Before the first sync with a server folder, Pixel Porter finds identical photos by their content and shows which photos would be added to this device and to the server, and where they come from. Nothing happens before you agree.
 - **Choose which photos a device keeps.** Photos on This Device in Settings limits the download to the photos of the last years. Older ones stay on the server. If you want, Pixel Porter asks once a month whether to remove older photos from the device.
 - **Delete only the video of a Live Photo.** Delete Video, Keep Photo removes the movie of a Live Photo and keeps the picture. Live Photos that arrived as a separate photo and video can be combined again on the Sync page.
+- **Sync when Pixel Porter opens.** Pixel Porter starts a sync by itself when you open it. You can turn this off in Settings.
 
 ##### Improved
 
