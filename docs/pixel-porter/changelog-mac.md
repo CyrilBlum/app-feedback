@@ -2,6 +2,20 @@
 
 All changes to Pixel Porter for Mac, newest first. The same list is in the Mac app under Help › What's New in Pixel Porter (up to Mac 1.0.2: Help › What's New). iPhone versions: [changelog](changelog.md).
 
+## 1.1.0 (2027-01-02)
+
+### New
+
+- **Every device is equal.** Any number of iPhones, iPads and Macs sync with the same server folder. New photos, edits and review marks reach the other devices at their next sync, without a separate confirmation, and the latest change wins. Install this version on all your devices: older versions stop at the updated server folder and change nothing.
+- **Setup shows what is added.** Before the first sync with a server folder, Pixel Porter finds identical photos by their content and shows which photos would be added to this device and to the server, and where they come from. Nothing happens before you agree.
+- **Choose which photos a device keeps.** Photos on This Device in Settings limits the download to the photos of the last years. Older ones stay on the server. If you want, Pixel Porter asks once a month whether to remove older photos from the device.
+- **Delete only the video of a Live Photo.** Delete Video, Keep Photo removes the movie of a Live Photo and keeps the picture. Live Photos that arrived as a separate photo and video can be combined again on the Sync page.
+
+### Improved
+
+- **Deletions are asked about once.** Photos deleted in Pixel Porter or in Apple Photos wait under Local Deletions. The next sync asks once, names their number and your other devices, and moves them to the Server Bin. Apple Photos still asks before copies on your other devices are removed.
+- **Faster sync with clear progress.** A sync only reads what changed in Apple Photos since the last one. Every step has its own title and progress, and the Sync page shows how many photos are reviewed on this device and on the server.
+
 ## 1.0.6 (2026-12-29)
 
 ### New
