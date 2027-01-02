@@ -15,10 +15,15 @@ All changes to Pixel Porter, newest first. The same list is in the app under Set
 
 - **Deletions are asked about once.** Photos deleted in Pixel Porter or in Apple Photos wait under Local Deletions. The next sync asks once, names their number and your other devices, and moves them to the Server Bin. Apple Photos still asks before copies on your other devices are removed.
 - **Faster sync with clear progress.** A sync only reads what changed in Apple Photos since the last one. Every step has its own title and progress, and the Sync page shows how many photos are reviewed on this device and on the server.
+- **Crop freely after a perspective correction.** The crop can now be made larger than the suggested one, up to the edges of the corrected photo. Corners without a picture become white. Avoid Empty Corners keeps the crop inside the photo.
+- **Change photo edits later.** Editing a photo again shows the settings of the last edit, including the guide lines of the perspective correction, so that you can change them. A photo that was edited several times with an earlier version starts from the saved picture.
+- **Free up photos older than 2 or 3 years.** Free Up Space also offers photos and videos older than 2 and 3 years. Each choice, also under Photos on This Device, shows how much storage it saves.
+- **Pull down to check the Server Bin.** Pulling down in Deletions asks the server right away and shows what your other devices restored or deleted for good.
 
 ### Fixed
 
 - **Shake to Undo works on iOS 27.** On iOS 27, tapping Undo after shaking the iPhone did nothing. It takes back the last review mark, deletion mark or setting again.
+- **The next photo only when you want it.** Marking a photo as reviewed moves on to the next one only if Auto-advance on review is turned on, also while a filter is active.
 
 ## 1.2.6 (2026-12-29)
 
